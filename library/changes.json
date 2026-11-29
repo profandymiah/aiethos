@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-11-28T15:35:57.102Z",
+  "run_at": "2026-11-29T15:37:20.572Z",
   "changed": [
     {
       "id": "cn-cac",
@@ -7,8 +7,8 @@
       "url": "https://www.cac.gov.cn/",
       "jurisdiction": "CN",
       "priority": "medium",
-      "chars_before": 2955,
-      "chars_after": 5340
+      "chars_before": 5340,
+      "chars_after": 2944
     },
     {
       "id": "vn-gov",
@@ -16,17 +16,8 @@
       "url": "https://xaydungchinhsach.chinhphu.vn/",
       "jurisdiction": "VN",
       "priority": "low",
-      "chars_before": 30811,
-      "chars_after": 30001
-    },
-    {
-      "id": "ca-legisinfo",
-      "title": "LEGISinfo: Parliament of Canada bills",
-      "url": "https://www.parl.ca/legisinfo/en/bills",
-      "jurisdiction": "CA",
-      "priority": "medium",
-      "chars_before": 54797,
-      "chars_after": 54773
+      "chars_before": 30001,
+      "chars_after": 30304
     },
     {
       "id": "br-pl2338",
@@ -45,16 +36,25 @@
       "priority": "high",
       "chars_before": 13783,
       "chars_after": 13783
-    }
-  ],
-  "new": [
+    },
     {
-      "id": "jp-ai-promotion-act",
-      "title": "AI Promotion Act (English translation)",
-      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/4551"
+      "id": "kr-ai-basic-act",
+      "title": "AI Basic Act (English translation)",
+      "url": "https://elaw.klri.re.kr/eng_service/main.do",
+      "jurisdiction": "KR",
+      "priority": "high",
+      "chars_before": 2129,
+      "chars_after": 2139
     }
   ],
+  "new": [],
   "failed": [
+    {
+      "id": "coe-treaty-page",
+      "title": "CETS 225 treaty status page (signatures and ratifications)",
+      "url": "https://www.coe.int/en/web/conventions/full-list?module=treaty-detail&treatynum=225",
+      "error": "HTTP 403"
+    },
     {
       "id": "unesco-rec",
       "title": "UNESCO Recommendation on the Ethics of Artificial Intelligence",
@@ -110,21 +110,21 @@
       "error": "HTTP 403"
     },
     {
-      "id": "ae-uae-ai",
-      "title": "UAE Government portal: Artificial Intelligence",
-      "url": "https://u.ae/en/about-the-uae/digital-uae/digital-technology/artificial-intelligence",
-      "error": "fetch failed"
-    },
-    {
       "id": "ch-federal-council",
       "title": "Federal Council: AI regulatory approach",
       "url": "https://www.bj.admin.ch/bj/en/home/aktuell/mm.msg-id-104110.html",
       "error": "HTTP 404"
     },
     {
-      "id": "us-tx-traiga",
-      "title": "Texas HB 149 (Responsible AI Governance Act)",
-      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB149",
+      "id": "us-ny-raise",
+      "title": "New York RAISE Act (frontier AI safety)",
+      "url": "https://www.nysenate.gov/legislation/bills/2025/S6953",
+      "error": "empty response"
+    },
+    {
+      "id": "jp-ai-promotion-act",
+      "title": "AI Promotion Act (English translation)",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/4551",
       "error": "empty response"
     },
     {

@@ -1,17 +1,6 @@
 {
-  "run_at": "2026-11-28T15:46:21.067Z",
-  "new_items": [
-    {
-      "source": "fr-ai",
-      "label": "US Federal Register: artificial intelligence",
-      "jurisdiction": "US",
-      "id": "2026-24266",
-      "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Fraud.gov Tip Intake and Referral Form",
-      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24266/agency-information-collection-activities-submission-for-omb-review-comment-request-fraudgov-tip",
-      "date": "2026-11-30",
-      "extra": "Notice"
-    }
-  ],
+  "run_at": "2026-11-29T15:48:40.604Z",
+  "new_items": [],
   "page_changes": [
     {
       "source": "regulations-ai",
