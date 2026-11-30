@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-11-29T15:37:20.572Z",
+  "run_at": "2026-11-30T19:19:23.108Z",
   "changed": [
     {
       "id": "cn-cac",
@@ -7,8 +7,8 @@
       "url": "https://www.cac.gov.cn/",
       "jurisdiction": "CN",
       "priority": "medium",
-      "chars_before": 5340,
-      "chars_after": 2944
+      "chars_before": 2944,
+      "chars_after": 2922
     },
     {
       "id": "vn-gov",
@@ -16,8 +16,8 @@
       "url": "https://xaydungchinhsach.chinhphu.vn/",
       "jurisdiction": "VN",
       "priority": "low",
-      "chars_before": 30001,
-      "chars_after": 30304
+      "chars_before": 30304,
+      "chars_after": 27469
     },
     {
       "id": "br-pl2338",
@@ -29,13 +29,22 @@
       "chars_after": 230248
     },
     {
+      "id": "ke-ict",
+      "title": "Kenya Ministry of ICT",
+      "url": "https://www.ict.go.ke/",
+      "jurisdiction": "KE",
+      "priority": "low",
+      "chars_before": 3043,
+      "chars_after": 3103
+    },
+    {
       "id": "us-eo-14179",
       "title": "Executive Order 14179: Removing Barriers to American Leadership in AI",
       "url": "https://www.federalregister.gov/documents/2025/01/31/2025-02172/removing-barriers-to-american-leadership-in-artificial-intelligence",
       "jurisdiction": "US",
       "priority": "high",
       "chars_before": 13783,
-      "chars_after": 13783
+      "chars_after": 13782
     },
     {
       "id": "kr-ai-basic-act",
@@ -43,8 +52,17 @@
       "url": "https://elaw.klri.re.kr/eng_service/main.do",
       "jurisdiction": "KR",
       "priority": "high",
-      "chars_before": 2129,
-      "chars_after": 2139
+      "chars_before": 2139,
+      "chars_after": 2193
+    },
+    {
+      "id": "paris-statement",
+      "title": "Statement on Inclusive and Sustainable AI (Paris AI Action Summit)",
+      "url": "https://www.elysee.fr/en/emmanuel-macron/2025/02/11/statement-on-inclusive-and-sustainable-artificial-intelligence-for-people-and-the-planet",
+      "jurisdiction": "INT",
+      "priority": "high",
+      "chars_before": 7523,
+      "chars_after": 7522
     }
   ],
   "new": [],

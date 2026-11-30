@@ -60,7 +60,7 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-11-29T15:48:40.604Z"
+    "last_checked": "2026-11-30T19:31:17.196Z"
   },
   "uk-bills": {
     "ids": [
@@ -71,10 +71,20 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-11-29T15:48:40.604Z"
+    "last_checked": "2026-11-30T19:31:17.196Z"
   },
   "govuk-ai": {
     "ids": [
+      "https://www.gov.uk/government/news/education-secretary-sets-out-plans-to-give-new-life-and-prominence-to-creative-vocational-and-technical-subjects-as-part-of-tomorrows-curriculum-overh",
+      "https://www.gov.uk/government/consultations/uk-emissions-trading-scheme-treatment-of-sustainable-aviation-fuel",
+      "https://www.gov.uk/guidance/opportunities-for-patients-and-the-public-to-be-involved-in-the-work-of-the-mhra",
+      "https://www.gov.uk/government/consultations/changes-to-gcses-from-2029",
+      "https://www.gov.uk/government/publications/education-for-all-extending-excellence-to-vocational-and-technical-education-at-key-stage-4",
+      "https://www.gov.uk/government/publications/dbs-disclosure-services-privacy-notice",
+      "https://www.gov.uk/government/publications/dbs-barring-privacy-notice",
+      "https://www.gov.uk/employment-tribunal-decisions/mr-k-owens-v-ministry-of-defence-1811425-slash-2024",
+      "https://www.gov.uk/government/publications/overhauling-the-local-audit-system-from-strategy-to-delivery",
+      "https://www.gov.uk/government/consultations/local-audit-account-publication-requirements-and-psaa-surplus-funds",
       "https://www.gov.uk/government/speeches/partnership-with-europe-not-separation-the-answer-for-britain",
       "https://www.gov.uk/guidance/case-management-guidance/how-to-work-with-children",
       "https://www.gov.uk/government/publications/slc-board-meeting-minutes-2026",
@@ -331,10 +341,11 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-11-29T15:48:40.604Z"
+    "last_checked": "2026-11-30T19:31:17.196Z"
   },
   "ec-ai-news": {
     "ids": [
+      "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging",
       "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial",
       "https://digital-strategy.ec.europa.eu/en/news/european-digital-infrastructure-consortium-launches-today-strengthen-digital-sovereignty-education",
       "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-temu-breach-digital-services-act-failure-tackle-sale-illegal",
@@ -357,13 +368,13 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-11-29T15:48:40.604Z"
+    "last_checked": "2026-11-30T19:31:17.196Z"
   },
   "oecd-ai-news": {
     "ids": [],
     "page_hash": "023ec3c5663d959e4420e80985be31873fc2a0ca6060b1b42d24bb56361fc0ff",
     "initialised": true,
-    "last_checked": "2026-11-29T15:48:40.604Z"
+    "last_checked": "2026-11-30T19:31:17.196Z"
   },
   "coe-ai-news": {
     "ids": [],
@@ -374,18 +385,18 @@
     "ids": [],
     "page_hash": "c232424ff1b625418fe33a867535c0fdabcbdee7a66fff76844bbbdfa8ac584a",
     "initialised": true,
-    "last_checked": "2026-11-29T15:48:40.604Z"
+    "last_checked": "2026-11-30T19:31:17.196Z"
   },
   "nist-ai-news": {
     "ids": [],
     "page_hash": "f28e2e14faeae98badc2eb06687cbe6a14958a0dbe3945047e828dc355ee2bfb",
     "initialised": true,
-    "last_checked": "2026-11-29T15:48:40.604Z"
+    "last_checked": "2026-11-30T19:31:17.196Z"
   },
   "regulations-ai": {
     "ids": [],
-    "page_hash": "88f5e46d0b10cbe3150cc5f210f4e4e9fbac6fb29eae4a7c19ad70ecc449fb1c",
+    "page_hash": "01d28690276ee574fba877f267235bf9ce9d187176f44645bcb87baaaa6b8c6c",
     "initialised": true,
-    "last_checked": "2026-11-29T15:48:40.604Z"
+    "last_checked": "2026-11-30T19:31:17.196Z"
   }
 }
