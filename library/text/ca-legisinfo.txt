@@ -94,7 +94,7 @@ All
 All 
 
  Senate
- 62 results 
+ 63 results 
 
  House of Commons
  142 results 
@@ -108,7 +108,7 @@ All
  7 results 
 
  Senate Public Bill
- 54 results 
+ 55 results 
 
  Senate Private Bill
  1 result 
@@ -157,28 +157,28 @@ All
 All 
 
  At consideration in committee in the House of Commons
- 18 results 
+ 16 results 
 
  At consideration in committee in the Senate
- 15 results 
+ 13 results 
 
  At report stage in the House of Commons
- 8 results 
+ 9 results 
 
  At report stage in the Senate
- 2 results 
+ 1 result 
 
  At second reading in the House of Commons
  21 results 
 
  At second reading in the Senate
- 19 results 
+ 21 results 
 
  At third reading in the House of Commons
  4 results 
 
  At third reading in the Senate
- 2 results 
+ 5 results 
 
  Awaiting royal assent
  1 result 
@@ -211,7 +211,7 @@ All
 All 
 
  30th - Carney, Mark
- 204 results 
+ 205 results 
 
  (March 14, 2025 to present) 
 
@@ -238,6 +238,9 @@ All
  2 results 
 
  Cardozo, Andrew
+ 1 result 
+
+ Cormier, René
  1 result 
 
  Coyle, Mary
@@ -713,9 +716,9 @@ All
  Show more 
  Show less 
 
- Results 1-60 of 204 
+ Results 1-60 of 205 
 
- Results 1-60 of 204 
+ Results 1-60 of 205 
 
  Relevance
 
@@ -1390,7 +1393,7 @@ All
  An Act to amend the National Capital Act (Gatineau Park)
 
  Current status 
- At consideration in committee in the Senate 
+ At report stage in the Senate 
 
  Last major stage completed 
  Second reading in the Senate 
@@ -1498,7 +1501,7 @@ All
  An Act respecting the National Strategy to Combat Human Trafficking
 
  Current status 
- At report stage in the Senate 
+ At third reading in the Senate 
 
  Last major stage completed 
  Second reading in the Senate 
@@ -2768,11 +2771,11 @@ All
 
  Current status
 
- At consideration in committee in the Senate
+ At report stage in the Senate
 
  Latest activity
 
- Referral to committee on April 15, 2026 (Senate)
+ Committee report presented with amendments on December 1, 2026 (Senate)
 
  S-230
 
@@ -2924,11 +2927,11 @@ All
 
  Current status
 
- At report stage in the Senate
+ At third reading in the Senate
 
  Latest activity
 
- Committee report presented with an amendment on November 25, 2026 (Senate)
+ Committee report adopted on December 1, 2026 (Senate)
 
  S-236
 

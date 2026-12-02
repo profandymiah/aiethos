@@ -1,6 +1,7 @@
 {
   "fr-ai": {
     "ids": [
+      "2026-24372",
       "2026-24266",
       "2026-24107",
       "2026-23960",
@@ -60,7 +61,7 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-11-30T19:31:17.196Z"
+    "last_checked": "2026-12-02T02:52:52.228Z"
   },
   "uk-bills": {
     "ids": [
@@ -71,10 +72,20 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-11-30T19:31:17.196Z"
+    "last_checked": "2026-12-02T02:52:52.228Z"
   },
   "govuk-ai": {
     "ids": [
+      "https://www.gov.uk/government/publications/call-for-outline-proposals-space-clusters-infrastructure-fund",
+      "https://www.gov.uk/government/publications/cac-outcome-rmt-irish-ferries-uk-services-limited",
+      "https://www.gov.uk/employment-tribunal-decisions/ms-a-lacatus-v-barclays-execution-services-ltd-and-others-3201295-slash-2019-and-3201137-slash-2020",
+      "https://www.gov.uk/government/publications/standards-for-official-statistics-published-by-desnz",
+      "https://www.gov.uk/government/publications/bovine-tb-historical-compensation-value-tables",
+      "https://www.gov.uk/government/publications/examining-local-plans-procedural-practice",
+      "https://www.gov.uk/government/publications/list-of-cabinet-committees",
+      "https://www.gov.uk/government/organisations/cabinet-office/about/personal-information-charter",
+      "https://www.gov.uk/government/publications/privacy-notice-test-learn-grow-regional-capability-fund-recipients",
+      "https://www.gov.uk/government/publications/privacy-notice-test-learn-grow-regional-capability-fund-comparators",
       "https://www.gov.uk/government/news/education-secretary-sets-out-plans-to-give-new-life-and-prominence-to-creative-vocational-and-technical-subjects-as-part-of-tomorrows-curriculum-overh",
       "https://www.gov.uk/government/consultations/uk-emissions-trading-scheme-treatment-of-sustainable-aviation-fuel",
       "https://www.gov.uk/guidance/opportunities-for-patients-and-the-public-to-be-involved-in-the-work-of-the-mhra",
@@ -113,7 +124,6 @@
       "https://www.gov.uk/government/organisations/food-standards-agency/about/recruitment",
       "https://www.gov.uk/government/publications/dptac-main-committee-meeting-minutes",
       "https://www.gov.uk/government/publications/employment-rights-bill-factsheets",
-      "https://www.gov.uk/government/publications/standards-for-official-statistics-published-by-desnz",
       "https://www.gov.uk/government/publications/updates-to-the-illegal-content-and-protection-of-children-codes-of-practice",
       "https://www.gov.uk/government/publications/pearson-investigation-into-supported-exempt-accommodation-in-birmingham-terms-of-reference",
       "https://www.gov.uk/guidance/called-in-planning-applications",
@@ -222,7 +232,6 @@
       "https://www.gov.uk/government/publications/dwp-procurement-security-policies-and-standards",
       "https://www.gov.uk/government/publications/rough-sleeping-actions-for-the-health-and-care-sector",
       "https://www.gov.uk/government/publications/innovative-licensing-and-access-pathway-ilap",
-      "https://www.gov.uk/government/organisations/cabinet-office/about/personal-information-charter",
       "https://www.gov.uk/government/collections/defence-export-support",
       "https://www.gov.uk/administrative-appeals-tribunal-decisions/z-and-z-v-norfolk-county-council-sen-2026-ukut-401-aac",
       "https://www.gov.uk/guidance/check-genuine-hmrc-contact-that-uses-more-than-one-communication-method",
@@ -284,7 +293,6 @@
       "https://www.gov.uk/guidance/about-foreign-commonwealth-development-office-travel-advice",
       "https://www.gov.uk/government/publications/enterprise-customer-relationship-management-programme-summary-business-case",
       "https://www.gov.uk/government/publications/care-act-2014-supporting-implementation",
-      "https://www.gov.uk/government/publications/bovine-tb-historical-compensation-value-tables",
       "https://www.gov.uk/government/publications/the-national-archives-framework-document-2026-to-2029",
       "https://www.gov.uk/government/publications/october-2026-economic-and-fiscal-outlook",
       "https://www.gov.uk/administrative-appeals-tribunal-decisions/john-robert-james-rawlings-v-secretary-of-state-for-work-and-pensions-ii-2026-ukut-389-aac",
@@ -341,7 +349,7 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-11-30T19:31:17.196Z"
+    "last_checked": "2026-12-02T02:52:52.228Z"
   },
   "ec-ai-news": {
     "ids": [
@@ -368,13 +376,13 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-11-30T19:31:17.196Z"
+    "last_checked": "2026-12-02T02:52:52.228Z"
   },
   "oecd-ai-news": {
     "ids": [],
-    "page_hash": "023ec3c5663d959e4420e80985be31873fc2a0ca6060b1b42d24bb56361fc0ff",
+    "page_hash": "e2c2f43756f5132270a0d6e901884f9dc361e823bedebecf0ec75e0069fa3c93",
     "initialised": true,
-    "last_checked": "2026-11-30T19:31:17.196Z"
+    "last_checked": "2026-12-02T02:52:52.228Z"
   },
   "coe-ai-news": {
     "ids": [],
@@ -385,18 +393,18 @@
     "ids": [],
     "page_hash": "c232424ff1b625418fe33a867535c0fdabcbdee7a66fff76844bbbdfa8ac584a",
     "initialised": true,
-    "last_checked": "2026-11-30T19:31:17.196Z"
+    "last_checked": "2026-12-02T02:52:52.228Z"
   },
   "nist-ai-news": {
     "ids": [],
     "page_hash": "f28e2e14faeae98badc2eb06687cbe6a14958a0dbe3945047e828dc355ee2bfb",
     "initialised": true,
-    "last_checked": "2026-11-30T19:31:17.196Z"
+    "last_checked": "2026-12-02T02:52:52.228Z"
   },
   "regulations-ai": {
     "ids": [],
-    "page_hash": "01d28690276ee574fba877f267235bf9ce9d187176f44645bcb87baaaa6b8c6c",
+    "page_hash": "35745baffcda10645627fb8de3699f52c0ce6bc6e08d5593ff05d6407ef46e4f",
     "initialised": true,
-    "last_checked": "2026-11-30T19:31:17.196Z"
+    "last_checked": "2026-12-02T02:52:52.228Z"
   }
 }
