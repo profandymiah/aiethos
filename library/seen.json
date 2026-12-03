@@ -61,7 +61,7 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-02T02:52:52.228Z"
+    "last_checked": "2026-12-03T07:42:04.341Z"
   },
   "uk-bills": {
     "ids": [
@@ -72,10 +72,20 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-02T02:52:52.228Z"
+    "last_checked": "2026-12-03T07:42:04.341Z"
   },
   "govuk-ai": {
     "ids": [
+      "https://www.gov.uk/employment-tribunal-decisions/ms-j-taylor-v-hm-revenue-and-customs-6009115-slash-2024",
+      "https://www.gov.uk/government/speeches/2026-indo-pacific-conference-minister-winterton-keynote-speech",
+      "https://www.gov.uk/guidance/govuk-app-terms-and-conditions",
+      "https://www.gov.uk/guidance/agri-tech-crop-scouting-and-monitoring",
+      "https://www.gov.uk/guidance/agri-tech-harvesting-and-logistics",
+      "https://www.gov.uk/guidance/agri-tech-planting-and-establishment",
+      "https://www.gov.uk/guidance/agri-tech-weeding-and-mechanical-intervention",
+      "https://www.gov.uk/guidance/agri-tech-application-technologies",
+      "https://www.gov.uk/government/publications/committee-on-radioactive-waste-management-corwm-programme-of-work-2026",
+      "https://www.gov.uk/government/statistics/uk-armed-forces-equipment-and-formations-2026",
       "https://www.gov.uk/government/publications/call-for-outline-proposals-space-clusters-infrastructure-fund",
       "https://www.gov.uk/government/publications/cac-outcome-rmt-irish-ferries-uk-services-limited",
       "https://www.gov.uk/employment-tribunal-decisions/ms-a-lacatus-v-barclays-execution-services-ltd-and-others-3201295-slash-2019-and-3201137-slash-2020",
@@ -349,10 +359,12 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-02T02:52:52.228Z"
+    "last_checked": "2026-12-03T07:42:04.341Z"
   },
   "ec-ai-news": {
     "ids": [
+      "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+      "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
       "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging",
       "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial",
       "https://digital-strategy.ec.europa.eu/en/news/european-digital-infrastructure-consortium-launches-today-strengthen-digital-sovereignty-education",
@@ -376,13 +388,13 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-02T02:52:52.228Z"
+    "last_checked": "2026-12-03T07:42:04.341Z"
   },
   "oecd-ai-news": {
     "ids": [],
     "page_hash": "e2c2f43756f5132270a0d6e901884f9dc361e823bedebecf0ec75e0069fa3c93",
     "initialised": true,
-    "last_checked": "2026-12-02T02:52:52.228Z"
+    "last_checked": "2026-12-03T07:42:04.341Z"
   },
   "coe-ai-news": {
     "ids": [],
@@ -393,18 +405,18 @@
     "ids": [],
     "page_hash": "c232424ff1b625418fe33a867535c0fdabcbdee7a66fff76844bbbdfa8ac584a",
     "initialised": true,
-    "last_checked": "2026-12-02T02:52:52.228Z"
+    "last_checked": "2026-12-03T07:42:04.341Z"
   },
   "nist-ai-news": {
     "ids": [],
     "page_hash": "f28e2e14faeae98badc2eb06687cbe6a14958a0dbe3945047e828dc355ee2bfb",
     "initialised": true,
-    "last_checked": "2026-12-02T02:52:52.228Z"
+    "last_checked": "2026-12-03T07:42:04.341Z"
   },
   "regulations-ai": {
     "ids": [],
-    "page_hash": "35745baffcda10645627fb8de3699f52c0ce6bc6e08d5593ff05d6407ef46e4f",
+    "page_hash": "a9c6f1b9df3d59f75489cbaef00baca37f10772d2315f4cc5eebc91a3b30f4b7",
     "initialised": true,
-    "last_checked": "2026-12-02T02:52:52.228Z"
+    "last_checked": "2026-12-03T07:42:04.341Z"
   }
 }

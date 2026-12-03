@@ -1,14 +1,14 @@
 {
-  "run_at": "2026-12-02T02:41:06.444Z",
+  "run_at": "2026-12-03T07:30:38.422Z",
   "changed": [
     {
-      "id": "us-co-sb205",
-      "title": "Colorado SB24-205 (Consumer Protections for AI)",
-      "url": "https://leg.colorado.gov/bills/sb24-205",
-      "jurisdiction": "US",
+      "id": "eu-ai-act-consolidated",
+      "title": "AI Act: Commission regulatory framework page",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "jurisdiction": "EU",
       "priority": "high",
-      "chars_before": 6845,
-      "chars_after": 12329
+      "chars_before": 17848,
+      "chars_after": 17828
     },
     {
       "id": "cn-cac",
@@ -16,8 +16,8 @@
       "url": "https://www.cac.gov.cn/",
       "jurisdiction": "CN",
       "priority": "medium",
-      "chars_before": 2922,
-      "chars_after": 5361
+      "chars_before": 5361,
+      "chars_after": 2867
     },
     {
       "id": "vn-gov",
@@ -25,8 +25,8 @@
       "url": "https://xaydungchinhsach.chinhphu.vn/",
       "jurisdiction": "VN",
       "priority": "low",
-      "chars_before": 27469,
-      "chars_after": 26951
+      "chars_before": 26951,
+      "chars_after": 28573
     },
     {
       "id": "ca-legisinfo",
@@ -34,8 +34,8 @@
       "url": "https://www.parl.ca/legisinfo/en/bills",
       "jurisdiction": "CA",
       "priority": "medium",
-      "chars_before": 54773,
-      "chars_after": 54777
+      "chars_before": 54777,
+      "chars_after": 54811
     },
     {
       "id": "br-pl2338",
@@ -45,6 +45,15 @@
       "priority": "high",
       "chars_before": 230248,
       "chars_after": 230248
+    },
+    {
+      "id": "eu-ai-office",
+      "title": "European AI Office",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/ai-office",
+      "jurisdiction": "EU",
+      "priority": "high",
+      "chars_before": 9991,
+      "chars_after": 10094
     },
     {
       "id": "us-eo-14179",
@@ -70,8 +79,8 @@
       "url": "https://www.elysee.fr/en/emmanuel-macron/2025/02/11/statement-on-inclusive-and-sustainable-artificial-intelligence-for-people-and-the-planet",
       "jurisdiction": "INT",
       "priority": "high",
-      "chars_before": 7522,
-      "chars_after": 7548
+      "chars_before": 7548,
+      "chars_after": 7616
     }
   ],
   "new": [],
@@ -99,6 +108,18 @@
       "title": "Energy and AI (IEA report on data centre electricity demand)",
       "url": "https://www.iea.org/reports/energy-and-ai",
       "error": "HTTP 403"
+    },
+    {
+      "id": "eu-ai-act",
+      "title": "Regulation (EU) 2024/1689 (AI Act), Official Journal",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202401689",
+      "error": "empty response"
+    },
+    {
+      "id": "eu-eed",
+      "title": "Directive (EU) 2023/1791 Energy Efficiency Directive (data centre reporting)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023L1791",
+      "error": "empty response"
     },
     {
       "id": "us-ca-sb53",

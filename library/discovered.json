@@ -1,88 +1,116 @@
 {
-  "run_at": "2026-12-02T02:52:52.228Z",
+  "run_at": "2026-12-03T07:42:04.341Z",
   "new_items": [
     {
-      "source": "fr-ai",
-      "label": "US Federal Register: artificial intelligence",
-      "jurisdiction": "US",
-      "id": "2026-24372",
-      "title": "Request for Information Regarding Information Technology Exams",
-      "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24372/request-for-information-regarding-information-technology-exams",
-      "date": "2026-12-01",
-      "extra": "Notice"
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/employment-tribunal-decisions/ms-j-taylor-v-hm-revenue-and-customs-6009115-slash-2024",
+      "title": "Ms J Taylor v HM Revenue and Customs: 6009115/2024",
+      "url": "https://www.gov.uk/employment-tribunal-decisions/ms-j-taylor-v-hm-revenue-and-customs-6009115-slash-2024",
+      "date": "2026-12-02T17:00:03+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/call-for-outline-proposals-space-clusters-infrastructure-fund",
-      "title": "Call for Outline Proposals: Space Clusters Infrastructure Fund",
-      "url": "https://www.gov.uk/government/publications/call-for-outline-proposals-space-clusters-infrastructure-fund",
-      "date": "2026-12-01T16:46:25+00:00"
+      "id": "https://www.gov.uk/government/speeches/2026-indo-pacific-conference-minister-winterton-keynote-speech",
+      "title": "2026 Indo-Pacific Conference: Minister Winterton keynote speech",
+      "url": "https://www.gov.uk/government/speeches/2026-indo-pacific-conference-minister-winterton-keynote-speech",
+      "date": "2026-12-02T16:49:12+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/cac-outcome-rmt-irish-ferries-uk-services-limited",
-      "title": "CAC Outcome: RMT &amp; Irish Ferries (U.K.) Services Limited",
-      "url": "https://www.gov.uk/government/publications/cac-outcome-rmt-irish-ferries-uk-services-limited",
-      "date": "2026-12-01T16:26:25+00:00"
+      "id": "https://www.gov.uk/guidance/govuk-app-terms-and-conditions",
+      "title": "GOV.UK app: terms and conditions",
+      "url": "https://www.gov.uk/guidance/govuk-app-terms-and-conditions",
+      "date": "2026-12-02T16:39:29+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/employment-tribunal-decisions/ms-a-lacatus-v-barclays-execution-services-ltd-and-others-3201295-slash-2019-and-3201137-slash-2020",
-      "title": "Ms A Lacatus v Barclays Execution Services Ltd and others: 3201295/2019 and 3201137/2020",
-      "url": "https://www.gov.uk/employment-tribunal-decisions/ms-a-lacatus-v-barclays-execution-services-ltd-and-others-3201295-slash-2019-and-3201137-slash-2020",
-      "date": "2026-12-01T16:03:42+00:00"
+      "id": "https://www.gov.uk/guidance/agri-tech-crop-scouting-and-monitoring",
+      "title": "Agri-tech: crop scouting and monitoring",
+      "url": "https://www.gov.uk/guidance/agri-tech-crop-scouting-and-monitoring",
+      "date": "2026-12-02T16:37:03+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/examining-local-plans-procedural-practice",
-      "title": "Procedure Guide for Local Plan Examinations (legacy system)",
-      "url": "https://www.gov.uk/government/publications/examining-local-plans-procedural-practice",
-      "date": "2026-12-01T13:44:26+00:00"
+      "id": "https://www.gov.uk/guidance/agri-tech-harvesting-and-logistics",
+      "title": "Agri-tech: harvesting and logistics",
+      "url": "https://www.gov.uk/guidance/agri-tech-harvesting-and-logistics",
+      "date": "2026-12-02T16:36:58+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/list-of-cabinet-committees",
-      "title": "List of Cabinet Committees",
-      "url": "https://www.gov.uk/government/publications/list-of-cabinet-committees",
-      "date": "2026-12-01T13:15:07+00:00"
+      "id": "https://www.gov.uk/guidance/agri-tech-planting-and-establishment",
+      "title": "Agri-tech: planting and establishment",
+      "url": "https://www.gov.uk/guidance/agri-tech-planting-and-establishment",
+      "date": "2026-12-02T16:36:54+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/privacy-notice-test-learn-grow-regional-capability-fund-recipients",
-      "title": "Privacy Notice: Test, Learn &amp; Grow Regional Capability Fund – Recipients",
-      "url": "https://www.gov.uk/government/publications/privacy-notice-test-learn-grow-regional-capability-fund-recipients",
-      "date": "2026-12-01T13:14:05+00:00"
+      "id": "https://www.gov.uk/guidance/agri-tech-weeding-and-mechanical-intervention",
+      "title": "Agri-tech: weeding and mechanical intervention",
+      "url": "https://www.gov.uk/guidance/agri-tech-weeding-and-mechanical-intervention",
+      "date": "2026-12-02T16:36:51+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/privacy-notice-test-learn-grow-regional-capability-fund-comparators",
-      "title": "Privacy Notice: Test, Learn &amp; Grow Regional Capability Fund – Comparators",
-      "url": "https://www.gov.uk/government/publications/privacy-notice-test-learn-grow-regional-capability-fund-comparators",
-      "date": "2026-12-01T13:13:55+00:00"
+      "id": "https://www.gov.uk/guidance/agri-tech-application-technologies",
+      "title": "Agri-tech: application technologies",
+      "url": "https://www.gov.uk/guidance/agri-tech-application-technologies",
+      "date": "2026-12-02T16:36:47+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/publications/committee-on-radioactive-waste-management-corwm-programme-of-work-2026",
+      "title": "Committee on Radioactive Waste Management (CoRWM): programme of work 2026",
+      "url": "https://www.gov.uk/government/publications/committee-on-radioactive-waste-management-corwm-programme-of-work-2026",
+      "date": "2026-12-02T15:45:35+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/statistics/uk-armed-forces-equipment-and-formations-2026",
+      "title": "UK armed forces equipment and formations 2026",
+      "url": "https://www.gov.uk/government/statistics/uk-armed-forces-equipment-and-formations-2026",
+      "date": "2026-12-02T15:41:48+00:00"
+    },
+    {
+      "source": "ec-ai-news",
+      "label": "European Commission digital strategy news",
+      "jurisdiction": "EU",
+      "id": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+      "title": "EU ban on AI ‘nudification' apps starts to apply",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+      "date": "Wed, 02 Dec 2026 08:58:00 +0000"
+    },
+    {
+      "source": "ec-ai-news",
+      "label": "European Commission digital strategy news",
+      "jurisdiction": "EU",
+      "id": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+      "title": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material",
+      "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+      "date": "Wed, 02 Dec 2026 01:00:00 +0000"
     }
   ],
   "page_changes": [
-    {
-      "source": "oecd-ai-news",
-      "label": "OECD.AI news",
-      "jurisdiction": "INT",
-      "url": "https://oecd.ai/en/wonk",
-      "signal": false
-    },
     {
       "source": "regulations-ai",
       "label": "regulations.ai global tracker (secondary signal)",

@@ -94,10 +94,10 @@ All
 All 
 
  Senate
- 63 results 
+ 64 results 
 
  House of Commons
- 142 results 
+ 143 results 
 
  Bill type 
  selected 
@@ -108,7 +108,7 @@ All
  7 results 
 
  Senate Public Bill
- 55 results 
+ 56 results 
 
  Senate Private Bill
  1 result 
@@ -117,7 +117,7 @@ All
  43 results 
 
  Private Member’s Bill
- 99 results 
+ 100 results 
 
  Political affiliation 
  selected 
@@ -131,7 +131,7 @@ All
  6 results 
 
  Conservative
- 56 results 
+ 57 results 
 
  Green Party
  1 result 
@@ -140,7 +140,7 @@ All
  23 results 
 
  Liberal
- 61 results 
+ 62 results 
 
  NDP
  28 results 
@@ -157,43 +157,46 @@ All
 All 
 
  At consideration in committee in the House of Commons
- 16 results 
+ 15 results 
 
  At consideration in committee in the Senate
- 13 results 
+ 15 results 
 
  At report stage in the House of Commons
- 9 results 
+ 7 results 
 
  At report stage in the Senate
  1 result 
 
  At second reading in the House of Commons
- 21 results 
+ 19 results 
 
  At second reading in the Senate
- 21 results 
+ 20 results 
 
  At third reading in the House of Commons
- 4 results 
+ 5 results 
 
  At third reading in the Senate
  5 results 
 
  Awaiting royal assent
- 1 result 
+ 2 results 
 
  Bill defeated
- 15 results 
+ 17 results 
 
  Bill not proceeded with
+ 1 result 
+
+ House of Commons bill awaiting first reading in the Senate
  1 result 
 
  Introduced as pro forma bill
  2 results 
 
  Outside the Order of Precedence
- 57 results 
+ 58 results 
 
  Royal assent received
  34 results 
@@ -211,7 +214,7 @@ All
 All 
 
  30th - Carney, Mark
- 205 results 
+ 207 results 
 
  (March 14, 2025 to present) 
 
@@ -277,7 +280,7 @@ All
  1 result 
 
  Housakos, Leo
- 4 results 
+ 5 results 
 
  Klyne, Martin
  1 result 
@@ -441,7 +444,7 @@ All
  1 result 
 
  Coteau, Michael
- 1 result 
+ 2 results 
 
  Dancho, Raquel
  1 result 
@@ -625,7 +628,7 @@ All
  1 result 
 
  Energy, the Environment and Natural Resources
- 2 results 
+ 3 results 
 
  Foreign Affairs and International Trade
  4 results 
@@ -716,9 +719,9 @@ All
  Show more 
  Show less 
 
- Results 1-60 of 205 
+ Results 1-60 of 207 
 
- Results 1-60 of 205 
+ Results 1-60 of 207 
 
  Relevance
 
@@ -1069,7 +1072,7 @@ All
  An Act respecting a national framework on sports betting advertising
 
  Current status 
- At report stage in the House of Commons 
+ At third reading in the House of Commons 
 
  Last major stage completed 
  Second reading in the House of Commons 
@@ -1701,10 +1704,10 @@ All
  An Act respecting the recognition of wartime service
 
  Current status 
- At report stage in the House of Commons 
+ Awaiting royal assent 
 
  Last major stage completed 
- Second reading in the House of Commons 
+ Third reading in the House of Commons 
 
  S-247
 
@@ -2303,11 +2306,11 @@ All
 
  Current status
 
- At report stage in the House of Commons
+ At third reading in the House of Commons
 
  Latest activity
 
- Committee report presented with amendments on November 4, 2026 (House of Commons)
+ Debate at third reading on December 1, 2026 (House of Commons)
 
  S-212
 
@@ -3215,11 +3218,11 @@ All
 
  Current status
 
- At report stage in the House of Commons
+ Awaiting royal assent
 
  Latest activity
 
- Committee report presented with amendments on November 27, 2026 (House of Commons)
+ Concurrence in the motion respecting House of Commons Amendments on December 2, 2026 (Senate)
 
  S-247
 
