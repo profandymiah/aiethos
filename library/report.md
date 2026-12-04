@@ -1,32 +1,33 @@
 ## Tracked documents that changed
 
-- **eu-ai-act-consolidated** (EU, high): [AI Act: Commission regulatory framework page](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai), 17848 to 17828 characters
-- **cn-cac** (CN, medium): [Cyberspace Administration of China (English site)](https://www.cac.gov.cn/), 5361 to 2867 characters
-- **vn-gov** (VN, low): [Vietnam Government portal (legal documents)](https://xaydungchinhsach.chinhphu.vn/), 26951 to 28573 characters
-- **ca-legisinfo** (CA, medium): [LEGISinfo: Parliament of Canada bills](https://www.parl.ca/legisinfo/en/bills), 54777 to 54811 characters
+- **eu-ai-act-consolidated** (EU, high): [AI Act: Commission regulatory framework page](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai), 17828 to 17837 characters
+- **cn-cac** (CN, medium): [Cyberspace Administration of China (English site)](https://www.cac.gov.cn/), 2867 to 5332 characters
+- **vn-gov** (VN, low): [Vietnam Government portal (legal documents)](https://xaydungchinhsach.chinhphu.vn/), 28573 to 29367 characters
+- **ca-legisinfo** (CA, medium): [LEGISinfo: Parliament of Canada bills](https://www.parl.ca/legisinfo/en/bills), 54811 to 54955 characters
 - **br-pl2338** (BR, high): [PL 2338/2023 (AI Legal Framework): Senate bill page](https://www25.senado.leg.br/web/atividade/materias/-/materia/157233), 230248 to 230248 characters
-- **eu-ai-office** (EU, high): [European AI Office](https://digital-strategy.ec.europa.eu/en/policies/ai-office), 9991 to 10094 characters
+- **ke-ict** (KE, low): [Kenya Ministry of ICT](https://www.ict.go.ke/), 3103 to 3094 characters
+- **eu-ai-office** (EU, high): [European AI Office](https://digital-strategy.ec.europa.eu/en/policies/ai-office), 10094 to 10037 characters
 - **us-eo-14179** (US, high): [Executive Order 14179: Removing Barriers to American Leadership in AI](https://www.federalregister.gov/documents/2025/01/31/2025-02172/removing-barriers-to-american-leadership-in-artificial-intelligence), 13782 to 13782 characters
-- **kr-ai-basic-act** (KR, high): [AI Basic Act (English translation)](https://elaw.klri.re.kr/eng_service/main.do), 2193 to 2193 characters
-- **paris-statement** (INT, high): [Statement on Inclusive and Sustainable AI (Paris AI Action Summit)](https://www.elysee.fr/en/emmanuel-macron/2025/02/11/statement-on-inclusive-and-sustainable-artificial-intelligence-for-people-and-the-planet), 7548 to 7616 characters
+- **kr-ai-basic-act** (KR, high): [AI Basic Act (English translation)](https://elaw.klri.re.kr/eng_service/main.do), 2193 to 2202 characters
+- **paris-statement** (INT, high): [Statement on Inclusive and Sustainable AI (Paris AI Action Summit)](https://www.elysee.fr/en/emmanuel-macron/2025/02/11/statement-on-inclusive-and-sustainable-artificial-intelligence-for-people-and-the-planet), 7616 to 7531 characters
 
 ## New items found
 
-- UK: [Ms J Taylor v HM Revenue and Customs: 6009115/2024](https://www.gov.uk/employment-tribunal-decisions/ms-j-taylor-v-hm-revenue-and-customs-6009115-slash-2024) (GOV.UK updates on artificial intelligence, 2026-12-02T17:00:03+00:00)
-- UK: [2026 Indo-Pacific Conference: Minister Winterton keynote speech](https://www.gov.uk/government/speeches/2026-indo-pacific-conference-minister-winterton-keynote-speech) (GOV.UK updates on artificial intelligence, 2026-12-02T16:49:12+00:00)
-- UK: [GOV.UK app: terms and conditions](https://www.gov.uk/guidance/govuk-app-terms-and-conditions) (GOV.UK updates on artificial intelligence, 2026-12-02T16:39:29+00:00)
-- UK: [Agri-tech: crop scouting and monitoring](https://www.gov.uk/guidance/agri-tech-crop-scouting-and-monitoring) (GOV.UK updates on artificial intelligence, 2026-12-02T16:37:03+00:00)
-- UK: [Agri-tech: harvesting and logistics](https://www.gov.uk/guidance/agri-tech-harvesting-and-logistics) (GOV.UK updates on artificial intelligence, 2026-12-02T16:36:58+00:00)
-- UK: [Agri-tech: planting and establishment](https://www.gov.uk/guidance/agri-tech-planting-and-establishment) (GOV.UK updates on artificial intelligence, 2026-12-02T16:36:54+00:00)
-- UK: [Agri-tech: weeding and mechanical intervention](https://www.gov.uk/guidance/agri-tech-weeding-and-mechanical-intervention) (GOV.UK updates on artificial intelligence, 2026-12-02T16:36:51+00:00)
-- UK: [Agri-tech: application technologies](https://www.gov.uk/guidance/agri-tech-application-technologies) (GOV.UK updates on artificial intelligence, 2026-12-02T16:36:47+00:00)
-- UK: [Committee on Radioactive Waste Management (CoRWM): programme of work 2026](https://www.gov.uk/government/publications/committee-on-radioactive-waste-management-corwm-programme-of-work-2026) (GOV.UK updates on artificial intelligence, 2026-12-02T15:45:35+00:00)
-- UK: [UK armed forces equipment and formations 2026](https://www.gov.uk/government/statistics/uk-armed-forces-equipment-and-formations-2026) (GOV.UK updates on artificial intelligence, 2026-12-02T15:41:48+00:00)
-- EU: [EU ban on AI ‘nudification' apps starts to apply](https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply) (European Commission digital strategy news, Wed, 02 Dec 2026 08:58:00 +0000)
-- EU: [Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material](https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate) (European Commission digital strategy news, Wed, 02 Dec 2026 01:00:00 +0000)
+- US: [Notice of the Rescission of Guidance Documents](https://www.federalregister.gov/documents/2026/12/04/2026-24677/notice-of-the-rescission-of-guidance-documents) (US Federal Register: artificial intelligence, 2026-12-04)
+- UK: [F Alzahra v Suffolk County Council: 3306352/2024](https://www.gov.uk/employment-tribunal-decisions/f-alzahra-v-suffolk-county-council-3306352-slash-2024) (GOV.UK updates on artificial intelligence, 2026-12-04T14:41:34+00:00)
+- UK: [Egypt travel advice](https://www.gov.uk/foreign-travel-advice/egypt) (GOV.UK updates on artificial intelligence, 2026-12-04T14:25:02+00:00)
+- UK: [Working for MOD](https://www.gov.uk/government/organisations/ministry-of-defence/about/recruitment) (GOV.UK updates on artificial intelligence, 2026-12-04T13:59:24+00:00)
+- UK: [Border Target Operating Model: information leaflets for businesses](https://www.gov.uk/government/publications/border-target-operating-model-information-leaflets-for-businesses) (GOV.UK updates on artificial intelligence, 2026-12-04T12:27:26+00:00)
+- UK: [Check risk categories for animals and animal products imported from the EU to Great Britain](https://www.gov.uk/government/publications/risk-categories-for-animal-and-animal-product-imports-to-great-britain) (GOV.UK updates on artificial intelligence, 2026-12-04T12:24:56+00:00)
+- UK: [Check import risk categories, inspection rates and related rules for animals and animal products imported from non-EU countries to Great Britain](https://www.gov.uk/government/publications/risk-categories-for-animal-and-animal-product-imports-from-non-eu-countries-to-great-britain) (GOV.UK updates on artificial intelligence, 2026-12-04T12:24:49+00:00)
+- UK: [Joint statement: UK and South Africa agree ambitious new programme of cooperation at the 14th Session of the UK-SA Bilateral Forum - 26 November 2026](https://www.gov.uk/government/news/joint-statement-uk-and-south-africa-agree-ambitious-new-programme-of-cooperation-at-the-14th-session-of-the-uk-sa-bilateral-forum-26-november-2026) (GOV.UK updates on artificial intelligence, 2026-12-04T12:07:53+00:00)
+- UK: [Environment Agency organisation structure chart](https://www.gov.uk/government/publications/environment-agency-organisation-structure-chart) (GOV.UK updates on artificial intelligence, 2026-12-04T11:24:40+00:00)
+- UK: [Ms Y Jackson v London Ambulance Service NHS Trust: 2303840/2024](https://www.gov.uk/employment-tribunal-decisions/ms-y-jackson-v-london-ambulance-service-nhs-trust-2303840-slash-2024) (GOV.UK updates on artificial intelligence, 2026-12-04T10:57:41+00:00)
+- EU: [Call for evidence on the Digital Services Act evaluation](https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-digital-services-act-evaluation) (European Commission digital strategy news, Fri, 04 Dec 2026 08:13:00 +0000)
 
 ## Watched pages that changed
 
+- US: [NIST AI news](https://www.nist.gov/artificial-intelligence)
 - INT: [regulations.ai global tracker (secondary signal)](https://regulations.ai/) (secondary signal)
 
 ## Documents that could not be fetched

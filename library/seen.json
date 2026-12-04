@@ -1,6 +1,7 @@
 {
   "fr-ai": {
     "ids": [
+      "2026-24677",
       "2026-24372",
       "2026-24266",
       "2026-24107",
@@ -61,7 +62,7 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-03T07:42:04.341Z"
+    "last_checked": "2026-12-04T15:06:30.411Z"
   },
   "uk-bills": {
     "ids": [
@@ -72,10 +73,20 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-03T07:42:04.341Z"
+    "last_checked": "2026-12-04T15:06:30.411Z"
   },
   "govuk-ai": {
     "ids": [
+      "https://www.gov.uk/employment-tribunal-decisions/f-alzahra-v-suffolk-county-council-3306352-slash-2024",
+      "https://www.gov.uk/foreign-travel-advice/egypt",
+      "https://www.gov.uk/government/organisations/ministry-of-defence/about/recruitment",
+      "https://www.gov.uk/government/publications/company-names-tribunal-undefended-decisions-and-orders",
+      "https://www.gov.uk/government/publications/border-target-operating-model-information-leaflets-for-businesses",
+      "https://www.gov.uk/government/publications/risk-categories-for-animal-and-animal-product-imports-to-great-britain",
+      "https://www.gov.uk/government/publications/risk-categories-for-animal-and-animal-product-imports-from-non-eu-countries-to-great-britain",
+      "https://www.gov.uk/government/news/joint-statement-uk-and-south-africa-agree-ambitious-new-programme-of-cooperation-at-the-14th-session-of-the-uk-sa-bilateral-forum-26-november-2026",
+      "https://www.gov.uk/government/publications/environment-agency-organisation-structure-chart",
+      "https://www.gov.uk/employment-tribunal-decisions/ms-y-jackson-v-london-ambulance-service-nhs-trust-2303840-slash-2024",
       "https://www.gov.uk/employment-tribunal-decisions/ms-j-taylor-v-hm-revenue-and-customs-6009115-slash-2024",
       "https://www.gov.uk/government/speeches/2026-indo-pacific-conference-minister-winterton-keynote-speech",
       "https://www.gov.uk/guidance/govuk-app-terms-and-conditions",
@@ -153,7 +164,6 @@
       "https://www.gov.uk/government/publications/directory-of-academic-and-policy-exchange-schemes",
       "https://www.gov.uk/employment-tribunal-decisions/mrs-s-noreen-v-polo-foods-ltd-8000793-slash-2026",
       "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary",
-      "https://www.gov.uk/government/publications/company-names-tribunal-undefended-decisions-and-orders",
       "https://www.gov.uk/government/speeches/chief-of-defence-intelligence-speech-at-cambridge-intelligence-seminar-20-november-2026",
       "https://www.gov.uk/service-manual/communities/data-and-artificial-intelligence-ethics-community",
       "https://www.gov.uk/guidance/food-and-drink-changes-preparing-your-businesses",
@@ -359,10 +369,11 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-03T07:42:04.341Z"
+    "last_checked": "2026-12-04T15:06:30.411Z"
   },
   "ec-ai-news": {
     "ids": [
+      "https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-digital-services-act-evaluation",
       "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
       "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
       "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging",
@@ -388,13 +399,13 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-03T07:42:04.341Z"
+    "last_checked": "2026-12-04T15:06:30.411Z"
   },
   "oecd-ai-news": {
     "ids": [],
     "page_hash": "e2c2f43756f5132270a0d6e901884f9dc361e823bedebecf0ec75e0069fa3c93",
     "initialised": true,
-    "last_checked": "2026-12-03T07:42:04.341Z"
+    "last_checked": "2026-12-04T15:06:30.411Z"
   },
   "coe-ai-news": {
     "ids": [],
@@ -405,18 +416,18 @@
     "ids": [],
     "page_hash": "c232424ff1b625418fe33a867535c0fdabcbdee7a66fff76844bbbdfa8ac584a",
     "initialised": true,
-    "last_checked": "2026-12-03T07:42:04.341Z"
+    "last_checked": "2026-12-04T15:06:30.411Z"
   },
   "nist-ai-news": {
     "ids": [],
-    "page_hash": "f28e2e14faeae98badc2eb06687cbe6a14958a0dbe3945047e828dc355ee2bfb",
+    "page_hash": "480689546272d1e934eaa5c5c2e589cf96145d994837a9e8cbaef61bdacba0d3",
     "initialised": true,
-    "last_checked": "2026-12-03T07:42:04.341Z"
+    "last_checked": "2026-12-04T15:06:30.411Z"
   },
   "regulations-ai": {
     "ids": [],
-    "page_hash": "a9c6f1b9df3d59f75489cbaef00baca37f10772d2315f4cc5eebc91a3b30f4b7",
+    "page_hash": "534f4075dd12956494ca52371f24f00f4d868edc95ddd60e8c8e3d0229c4f0da",
     "initialised": true,
-    "last_checked": "2026-12-03T07:42:04.341Z"
+    "last_checked": "2026-12-04T15:06:30.411Z"
   }
 }

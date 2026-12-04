@@ -246,6 +246,10 @@ AI Act | Shaping Europe’s digital future
 
  Latest News
 
+ Digibyte
+ 04 December 2026
+ Digital Europe Programme amended to support the deployment of innovative digital capacities across the EU 
+
  Press release
  02 December 2026
  EU ban on AI ‘nudification&#039; apps starts to apply 
@@ -266,10 +270,6 @@ AI Act | Shaping Europe’s digital future
  30 October 2026
  First Virtual Worlds Partnership Annual Forum to take place in Valencia 
 
- Digibyte
- 14 October 2026
- Digital Talent EU Days 2026: Building the skills for Europe&#039;s digital future 
-
  Browse Artificial intelligence 
 
  Policy and legislation
@@ -287,14 +287,14 @@ AI Act | Shaping Europe’s digital future
 
  Report / Study
 
+ 04-12-2026
+ European cities set out ambitions for autonomous mobility under ADACities 
+
  04-11-2026
  Executive Vice-President Virkkunen updates Council and Parliament on simplification, implementation and enforcement of the digital rulebook 
 
  29-09-2026
  Study on the EU&#039;s strategic digital technologies for the next EU research & innovation programme 
-
- 15-07-2026
- AI Office publishes frontier AI expert findings on EU competitiveness, sovereignty and security 
 
  More 
 
@@ -344,7 +344,7 @@ AI Act | Shaping Europe’s digital future
  Harmonised standards will offer legal certainty under the AI Act, support innovation, and position...
 
  AI Act Whistleblower Tool 
- The AI Act Whistleblower Tool empowers individuals to securely submit a report and contribute...
+ The AI Act Whistleblower Tool empowers insiders working with AI systems to securely submit a report...
 
  AI Act Complaints tool 
  The AI Act Complaints Tool allows individuals and organisations to submit complaints to the AI...

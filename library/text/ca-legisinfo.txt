@@ -162,6 +162,9 @@ All
  At consideration in committee in the Senate
  15 results 
 
+ At consideration in the House of Commons of amendments made by the Senate
+ 1 result 
+
  At report stage in the House of Commons
  7 results 
 
@@ -172,16 +175,16 @@ All
  19 results 
 
  At second reading in the Senate
- 20 results 
+ 19 results 
 
  At third reading in the House of Commons
- 5 results 
+ 4 results 
 
  At third reading in the Senate
- 5 results 
+ 4 results 
 
  Awaiting royal assent
- 2 results 
+ 3 results 
 
  Bill defeated
  17 results 
@@ -202,7 +205,7 @@ All
  34 results 
 
  Senate bill awaiting first reading in the House of Commons
- 5 results 
+ 6 results 
 
  From date 
 
@@ -640,7 +643,7 @@ All
  5 results 
 
  Legal and Constitutional Affairs
- 11 results 
+ 12 results 
 
  National Finance
  5 results 
@@ -1504,10 +1507,10 @@ All
  An Act respecting the National Strategy to Combat Human Trafficking
 
  Current status 
- At third reading in the Senate 
+ Senate bill awaiting first reading in the House of Commons 
 
  Last major stage completed 
- Second reading in the Senate 
+ Third reading in the Senate 
 
  S-236
 
@@ -1815,10 +1818,10 @@ All
  An Act to amend the Criminal Code (consent to pornographic material)
 
  Current status 
- At second reading in the Senate 
+ At consideration in committee in the Senate 
 
  Last major stage completed 
- First reading in the Senate 
+ Second reading in the Senate 
 
  S-1
 
@@ -2154,7 +2157,7 @@ All
 
  Latest activity
 
- Placed in the Order of Precedence on May 28, 2026 (House of Commons)
+ Debate at second reading on December 3, 2026 (House of Commons)
 
  S-206
 
@@ -2930,11 +2933,11 @@ All
 
  Current status
 
- At third reading in the Senate
+ Senate bill awaiting first reading in the House of Commons
 
  Latest activity
 
- Committee report adopted on December 1, 2026 (Senate)
+ Third reading on December 3, 2026 (Senate)
 
  S-236
 
@@ -3377,11 +3380,11 @@ All
 
  Current status
 
- At second reading in the Senate
+ At consideration in committee in the Senate
 
  Latest activity
 
- Introduction and first reading on October 20, 2026 (Senate)
+ Referral to committee on December 3, 2026 (Senate)
 
  Export as:
 

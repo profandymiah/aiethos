@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-03T07:30:38.422Z",
+  "run_at": "2026-12-04T14:55:30.602Z",
   "changed": [
     {
       "id": "eu-ai-act-consolidated",
@@ -7,8 +7,8 @@
       "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
       "jurisdiction": "EU",
       "priority": "high",
-      "chars_before": 17848,
-      "chars_after": 17828
+      "chars_before": 17828,
+      "chars_after": 17837
     },
     {
       "id": "cn-cac",
@@ -16,8 +16,8 @@
       "url": "https://www.cac.gov.cn/",
       "jurisdiction": "CN",
       "priority": "medium",
-      "chars_before": 5361,
-      "chars_after": 2867
+      "chars_before": 2867,
+      "chars_after": 5332
     },
     {
       "id": "vn-gov",
@@ -25,8 +25,8 @@
       "url": "https://xaydungchinhsach.chinhphu.vn/",
       "jurisdiction": "VN",
       "priority": "low",
-      "chars_before": 26951,
-      "chars_after": 28573
+      "chars_before": 28573,
+      "chars_after": 29367
     },
     {
       "id": "ca-legisinfo",
@@ -34,8 +34,8 @@
       "url": "https://www.parl.ca/legisinfo/en/bills",
       "jurisdiction": "CA",
       "priority": "medium",
-      "chars_before": 54777,
-      "chars_after": 54811
+      "chars_before": 54811,
+      "chars_after": 54955
     },
     {
       "id": "br-pl2338",
@@ -47,13 +47,22 @@
       "chars_after": 230248
     },
     {
+      "id": "ke-ict",
+      "title": "Kenya Ministry of ICT",
+      "url": "https://www.ict.go.ke/",
+      "jurisdiction": "KE",
+      "priority": "low",
+      "chars_before": 3103,
+      "chars_after": 3094
+    },
+    {
       "id": "eu-ai-office",
       "title": "European AI Office",
       "url": "https://digital-strategy.ec.europa.eu/en/policies/ai-office",
       "jurisdiction": "EU",
       "priority": "high",
-      "chars_before": 9991,
-      "chars_after": 10094
+      "chars_before": 10094,
+      "chars_after": 10037
     },
     {
       "id": "us-eo-14179",
@@ -71,7 +80,7 @@
       "jurisdiction": "KR",
       "priority": "high",
       "chars_before": 2193,
-      "chars_after": 2193
+      "chars_after": 2202
     },
     {
       "id": "paris-statement",
@@ -79,8 +88,8 @@
       "url": "https://www.elysee.fr/en/emmanuel-macron/2025/02/11/statement-on-inclusive-and-sustainable-artificial-intelligence-for-people-and-the-planet",
       "jurisdiction": "INT",
       "priority": "high",
-      "chars_before": 7548,
-      "chars_after": 7616
+      "chars_before": 7616,
+      "chars_after": 7531
     }
   ],
   "new": [],
