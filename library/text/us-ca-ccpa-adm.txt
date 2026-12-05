@@ -9,21 +9,22 @@ California Consumer Privacy Act
 Delete Act – Data Broker Registration & Accessible Deletion Mechanism
 Preliminary Rulemaking Activities
 
-Below are topics that CalPrivacy is exploring to determine whether regulatory changes are necessary. The Agency is gathering information and seeking input from stakeholders about these topics. Proposals appearing below have not yet advanced to formal rulemaking.
+CalPrivacy solicited preliminary written comments related to reducing friction in the exercise of privacy rights and Opt-out Preference Signals (OOPS) from the public via its Invitation for Preliminary Comments - Reducing Friction in the Exercise of Privacy Rights and Opt-out Preference Signals (OOPS). That comment period has closed, and you can find the public comments here.
 
 Employee Data –The preliminary comment period closed on May 20, 2026.
 Notices & Disclosures –The preliminary comment period closed on May 20, 2026.
 Reducing Friction in the Exercise of Privacy Rights – The preliminary comment period closed on April 6, 2026.
-Opt–out Preference Signals (OOPS) – The preliminary comment period closed on April 6, 2026.
 Proposed Regulations
 
 Proposed regulations are draft regulations proposed by the Agency that are currently in the formal rulemaking process but have not yet been adopted and are therefore not in effect.
 
 Data Broker Updates and DROP Audit Regulations – the formal comment period is open from November 13, 2026 to January 6, 2027 at 5PM Pacific Time.
+Opt–out Preference Signals (OOPS) – the formal comment period is open from December 4, 2026 to January 20, 2027 at 5PM Pacific Time.
 Completed Regulation Packages
 
 Below are the rulemaking documents for regulations the Agency has already adopted.
 
+Data Broker Registration & Access Fees Regulations (December 2026)
 Conflict of Interest Code Amendments Regulation (September 2026)
 Data Broker Registration Fee Regulation (December 2025)
 Accessible Deletion Mechanism – Delete Request and Opt–out Platform (“DROP”) System Requirements (November 2025)

@@ -1,6 +1,7 @@
 {
   "fr-ai": {
     "ids": [
+      "2026-24702",
       "2026-24677",
       "2026-24372",
       "2026-24266",
@@ -62,7 +63,7 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-04T15:06:30.411Z"
+    "last_checked": "2026-12-05T15:52:01.299Z"
   },
   "uk-bills": {
     "ids": [
@@ -73,10 +74,14 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-04T15:06:30.411Z"
+    "last_checked": "2026-12-05T15:52:01.299Z"
   },
   "govuk-ai": {
     "ids": [
+      "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+      "https://www.gov.uk/employment-appeal-tribunal-decisions/dr-ma-elena-hernandez-hernandez-v-1-imperial-college-of-science-technology-and-medicine-2-professor-guy-nason-2-professor-david-van-dyk-2026-eat-192",
+      "https://www.gov.uk/guidance/apply-for-funding-academic-community-and-educational",
+      "https://www.gov.uk/government/publications/better-futures-fund-delivery-partner-round-2",
       "https://www.gov.uk/employment-tribunal-decisions/f-alzahra-v-suffolk-county-council-3306352-slash-2024",
       "https://www.gov.uk/foreign-travel-advice/egypt",
       "https://www.gov.uk/government/organisations/ministry-of-defence/about/recruitment",
@@ -232,7 +237,6 @@
       "https://www.gov.uk/government/news/joint-declaration-on-a-strategic-partnership-between-the-united-kingdom-of-great-britain-and-northern-ireland-and-the-republic-of-azerbaijan",
       "https://www.gov.uk/government/news/gads-annual-report-and-accounts-2025-to-2026",
       "https://www.gov.uk/government/news/ukraines-drone-pioneers-bring-battle-tested-tech-and-high-skilled-jobs-to-britain",
-      "https://www.gov.uk/government/publications/better-futures-fund-delivery-partner-round-2",
       "https://www.gov.uk/guidance/access-dstls-published-research",
       "https://www.gov.uk/government/news/foreign-secretary-speech-on-climate-security-at-cop31",
       "https://www.gov.uk/government/groups/dft-science-advisory-council",
@@ -369,7 +373,7 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-04T15:06:30.411Z"
+    "last_checked": "2026-12-05T15:52:01.299Z"
   },
   "ec-ai-news": {
     "ids": [
@@ -399,13 +403,13 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-04T15:06:30.411Z"
+    "last_checked": "2026-12-05T15:52:01.299Z"
   },
   "oecd-ai-news": {
     "ids": [],
-    "page_hash": "e2c2f43756f5132270a0d6e901884f9dc361e823bedebecf0ec75e0069fa3c93",
+    "page_hash": "3715bb5661e197c4b7035d39cc91e1e7986cec269b8eea1670999ee966ff1b2c",
     "initialised": true,
-    "last_checked": "2026-12-04T15:06:30.411Z"
+    "last_checked": "2026-12-05T15:52:01.299Z"
   },
   "coe-ai-news": {
     "ids": [],
@@ -416,18 +420,18 @@
     "ids": [],
     "page_hash": "c232424ff1b625418fe33a867535c0fdabcbdee7a66fff76844bbbdfa8ac584a",
     "initialised": true,
-    "last_checked": "2026-12-04T15:06:30.411Z"
+    "last_checked": "2026-12-05T15:52:01.299Z"
   },
   "nist-ai-news": {
     "ids": [],
     "page_hash": "480689546272d1e934eaa5c5c2e589cf96145d994837a9e8cbaef61bdacba0d3",
     "initialised": true,
-    "last_checked": "2026-12-04T15:06:30.411Z"
+    "last_checked": "2026-12-05T15:52:01.299Z"
   },
   "regulations-ai": {
     "ids": [],
     "page_hash": "534f4075dd12956494ca52371f24f00f4d868edc95ddd60e8c8e3d0229c4f0da",
     "initialised": true,
-    "last_checked": "2026-12-04T15:06:30.411Z"
+    "last_checked": "2026-12-05T15:52:01.299Z"
   }
 }

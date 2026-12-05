@@ -1,23 +1,14 @@
 {
-  "run_at": "2026-12-04T14:55:30.602Z",
+  "run_at": "2026-12-05T15:40:58.849Z",
   "changed": [
-    {
-      "id": "eu-ai-act-consolidated",
-      "title": "AI Act: Commission regulatory framework page",
-      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
-      "jurisdiction": "EU",
-      "priority": "high",
-      "chars_before": 17828,
-      "chars_after": 17837
-    },
     {
       "id": "cn-cac",
       "title": "Cyberspace Administration of China (English site)",
       "url": "https://www.cac.gov.cn/",
       "jurisdiction": "CN",
       "priority": "medium",
-      "chars_before": 2867,
-      "chars_after": 5332
+      "chars_before": 5332,
+      "chars_after": 5330
     },
     {
       "id": "vn-gov",
@@ -25,8 +16,8 @@
       "url": "https://xaydungchinhsach.chinhphu.vn/",
       "jurisdiction": "VN",
       "priority": "low",
-      "chars_before": 28573,
-      "chars_after": 29367
+      "chars_before": 29367,
+      "chars_after": 29303
     },
     {
       "id": "ca-legisinfo",
@@ -34,8 +25,8 @@
       "url": "https://www.parl.ca/legisinfo/en/bills",
       "jurisdiction": "CA",
       "priority": "medium",
-      "chars_before": 54811,
-      "chars_after": 54955
+      "chars_before": 54955,
+      "chars_after": 54996
     },
     {
       "id": "br-pl2338",
@@ -52,17 +43,8 @@
       "url": "https://www.ict.go.ke/",
       "jurisdiction": "KE",
       "priority": "low",
-      "chars_before": 3103,
-      "chars_after": 3094
-    },
-    {
-      "id": "eu-ai-office",
-      "title": "European AI Office",
-      "url": "https://digital-strategy.ec.europa.eu/en/policies/ai-office",
-      "jurisdiction": "EU",
-      "priority": "high",
-      "chars_before": 10094,
-      "chars_after": 10037
+      "chars_before": 3094,
+      "chars_after": 3139
     },
     {
       "id": "us-eo-14179",
@@ -71,25 +53,16 @@
       "jurisdiction": "US",
       "priority": "high",
       "chars_before": 13782,
-      "chars_after": 13782
+      "chars_after": 13783
     },
     {
-      "id": "kr-ai-basic-act",
-      "title": "AI Basic Act (English translation)",
-      "url": "https://elaw.klri.re.kr/eng_service/main.do",
-      "jurisdiction": "KR",
+      "id": "us-ca-ccpa-adm",
+      "title": "California CPPA automated decision-making technology regulations",
+      "url": "https://cppa.ca.gov/regulations/",
+      "jurisdiction": "US",
       "priority": "high",
-      "chars_before": 2193,
-      "chars_after": 2202
-    },
-    {
-      "id": "paris-statement",
-      "title": "Statement on Inclusive and Sustainable AI (Paris AI Action Summit)",
-      "url": "https://www.elysee.fr/en/emmanuel-macron/2025/02/11/statement-on-inclusive-and-sustainable-artificial-intelligence-for-people-and-the-planet",
-      "jurisdiction": "INT",
-      "priority": "high",
-      "chars_before": 7616,
-      "chars_after": 7531
+      "chars_before": 2951,
+      "chars_after": 3175
     }
   ],
   "new": [],
@@ -117,18 +90,6 @@
       "title": "Energy and AI (IEA report on data centre electricity demand)",
       "url": "https://www.iea.org/reports/energy-and-ai",
       "error": "HTTP 403"
-    },
-    {
-      "id": "eu-ai-act",
-      "title": "Regulation (EU) 2024/1689 (AI Act), Official Journal",
-      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202401689",
-      "error": "empty response"
-    },
-    {
-      "id": "eu-eed",
-      "title": "Directive (EU) 2023/1791 Energy Efficiency Directive (data centre reporting)",
-      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023L1791",
-      "error": "empty response"
     },
     {
       "id": "us-ca-sb53",
@@ -182,6 +143,12 @@
       "id": "sg-agentic",
       "title": "Model AI Governance Framework for Agentic AI",
       "url": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches",
+      "error": "empty response"
+    },
+    {
+      "id": "g7-hiroshima",
+      "title": "Hiroshima Process International Code of Conduct for Advanced AI Systems",
+      "url": "https://digital-strategy.ec.europa.eu/en/library/hiroshima-process-international-code-conduct-advanced-ai-systems",
       "error": "empty response"
     },
     {
