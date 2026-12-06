@@ -1,51 +1,13 @@
 {
-  "run_at": "2026-12-05T15:52:01.299Z",
-  "new_items": [
-    {
-      "source": "fr-ai",
-      "label": "US Federal Register: artificial intelligence",
-      "jurisdiction": "US",
-      "id": "2026-24702",
-      "title": "Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Systems",
-      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change",
-      "date": "2026-12-07",
-      "extra": "Notice"
-    },
-    {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
-      "title": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026",
-      "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
-      "date": "2026-12-05T10:41:00+00:00"
-    },
-    {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/employment-appeal-tribunal-decisions/dr-ma-elena-hernandez-hernandez-v-1-imperial-college-of-science-technology-and-medicine-2-professor-guy-nason-2-professor-david-van-dyk-2026-eat-192",
-      "title": "Dr Ma Elena Hernandez-Hernandez v (1) Imperial College of Science, Technology and Medicine (2) Professor Guy Nason (2) Professor David Van Dyk: [2026] EAT 192",
-      "url": "https://www.gov.uk/employment-appeal-tribunal-decisions/dr-ma-elena-hernandez-hernandez-v-1-imperial-college-of-science-technology-and-medicine-2-professor-guy-nason-2-professor-david-van-dyk-2026-eat-192",
-      "date": "2026-12-04T17:07:40+00:00"
-    },
-    {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/guidance/apply-for-funding-academic-community-and-educational",
-      "title": "Apply for funding: space-related R&amp;D, innovation and education",
-      "url": "https://www.gov.uk/guidance/apply-for-funding-academic-community-and-educational",
-      "date": "2026-12-04T16:05:46+00:00"
-    }
-  ],
+  "run_at": "2026-12-06T15:54:53.977Z",
+  "new_items": [],
   "page_changes": [
     {
-      "source": "oecd-ai-news",
-      "label": "OECD.AI news",
+      "source": "regulations-ai",
+      "label": "regulations.ai global tracker (secondary signal)",
       "jurisdiction": "INT",
-      "url": "https://oecd.ai/en/wonk",
-      "signal": false
+      "url": "https://regulations.ai/",
+      "signal": true
     }
   ],
   "errors": [
