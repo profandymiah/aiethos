@@ -100,7 +100,7 @@ The General-Purpose AI Code of Practice | Shaping Europe’s digital future
 
  Microsoft
 
- Mistral AI
+ Mistral
 
  Open Hippo
 
@@ -108,7 +108,7 @@ The General-Purpose AI Code of Practice | Shaping Europe’s digital future
 
  Pleias
 
- Reflection AI, Inc.
+ Reflection
 
  ServiceNow
 
@@ -156,6 +156,6 @@ The General-Purpose AI Code of Practice | Shaping Europe’s digital future
 
  Last update
 
- 25 November 2026
+ 7 December 2026
 
  Print as PDF

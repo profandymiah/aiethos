@@ -1,6 +1,79 @@
 {
-  "run_at": "2026-12-06T15:54:53.977Z",
-  "new_items": [],
+  "run_at": "2026-12-07T19:52:59.834Z",
+  "new_items": [
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/publications/bangladesh-country-policy-and-information-notes",
+      "title": "Bangladesh: country policy and information notes",
+      "url": "https://www.gov.uk/government/publications/bangladesh-country-policy-and-information-notes",
+      "date": "2026-12-07T14:50:34+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/guidance/dcms-chief-scientific-adviser-office",
+      "title": "DCMS Chief Scientific Adviser Office",
+      "url": "https://www.gov.uk/guidance/dcms-chief-scientific-adviser-office",
+      "date": "2026-12-07T14:34:52+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/publications/cotcomcoc-annual-report-2025",
+      "title": "COT/COM/COC annual report 2025",
+      "url": "https://www.gov.uk/government/publications/cotcomcoc-annual-report-2025",
+      "date": "2026-12-07T11:43:09+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/publications/withdrawn-maa-regulatory-notices-rn",
+      "title": "Withdrawn MAA regulatory notices (RN)",
+      "url": "https://www.gov.uk/government/publications/withdrawn-maa-regulatory-notices-rn",
+      "date": "2026-12-07T11:30:44+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/publications/maa-regulatory-notices-rn",
+      "title": "MAA regulatory notices (RN)",
+      "url": "https://www.gov.uk/government/publications/maa-regulatory-notices-rn",
+      "date": "2026-12-07T11:30:20+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-3-sponsor-duties-and-compliance",
+      "title": "Workers and Temporary Workers: guidance for sponsors part 3: sponsor duties and compliance",
+      "url": "https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-3-sponsor-duties-and-compliance",
+      "date": "2026-12-07T11:10:13+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/publications/food-standards-agency-december-2026-board-meeting",
+      "title": "Food Standards Agency December 2026 Board meeting",
+      "url": "https://www.gov.uk/government/publications/food-standards-agency-december-2026-board-meeting",
+      "date": "2026-12-07T11:08:58+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/publications/uk-switzerland-fta-chapter-9-digital",
+      "title": "UK-Switzerland FTA Chapter 9: Digital",
+      "url": "https://www.gov.uk/government/publications/uk-switzerland-fta-chapter-9-digital",
+      "date": "2026-12-07T11:00:01+00:00"
+    }
+  ],
   "page_changes": [
     {
       "source": "regulations-ai",
