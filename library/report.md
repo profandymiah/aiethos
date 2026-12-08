@@ -1,24 +1,26 @@
 ## Tracked documents that changed
 
-- **eu-gpai-code** (EU, high): [General-Purpose AI Code of Practice](https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai), 5413 to 5400 characters
-- **jp-cao-ai** (JP, high): [Cabinet Office AI policy page (AI Promotion Act, Basic Plan)](https://www8.cao.go.jp/cstp/ai/index.html), 1448 to 1451 characters
-- **cn-cac** (CN, medium): [Cyberspace Administration of China (English site)](https://www.cac.gov.cn/), 5330 to 5333 characters
-- **vn-gov** (VN, low): [Vietnam Government portal (legal documents)](https://xaydungchinhsach.chinhphu.vn/), 29450 to 29990 characters
-- **br-pl2338** (BR, high): [PL 2338/2023 (AI Legal Framework): Senate bill page](https://www25.senado.leg.br/web/atividade/materias/-/materia/157233), 230248 to 230234 characters
-- **us-eo-14179** (US, high): [Executive Order 14179: Removing Barriers to American Leadership in AI](https://www.federalregister.gov/documents/2025/01/31/2025-02172/removing-barriers-to-american-leadership-in-artificial-intelligence), 13783 to 1239 characters
-- **kr-ai-basic-act** (KR, high): [AI Basic Act (English translation)](https://elaw.klri.re.kr/eng_service/main.do), 2185 to 2190 characters
-- **paris-statement** (INT, high): [Statement on Inclusive and Sustainable AI (Paris AI Action Summit)](https://www.elysee.fr/en/emmanuel-macron/2025/02/11/statement-on-inclusive-and-sustainable-artificial-intelligence-for-people-and-the-planet), 7531 to 7534 characters
+- **us-ca-sb53** (US, high): [California SB 53 (Transparency in Frontier AI Act)](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53), 46296 to 46270 characters
+- **cn-cac** (CN, medium): [Cyberspace Administration of China (English site)](https://www.cac.gov.cn/), 5333 to 5358 characters
+- **vn-gov** (VN, low): [Vietnam Government portal (legal documents)](https://xaydungchinhsach.chinhphu.vn/), 29990 to 30007 characters
+- **ca-legisinfo** (CA, medium): [LEGISinfo: Parliament of Canada bills](https://www.parl.ca/legisinfo/en/bills), 54996 to 55066 characters
+- **br-pl2338** (BR, high): [PL 2338/2023 (AI Legal Framework): Senate bill page](https://www25.senado.leg.br/web/atividade/materias/-/materia/157233), 230234 to 230248 characters
+- **ke-ict** (KE, low): [Kenya Ministry of ICT](https://www.ict.go.ke/), 3139 to 3141 characters
+- **us-eo-14179** (US, high): [Executive Order 14179: Removing Barriers to American Leadership in AI](https://www.federalregister.gov/documents/2025/01/31/2025-02172/removing-barriers-to-american-leadership-in-artificial-intelligence), 1239 to 13783 characters
+- **kr-ai-basic-act** (KR, high): [AI Basic Act (English translation)](https://elaw.klri.re.kr/eng_service/main.do), 2190 to 2188 characters
+- **g7-hiroshima** (INT, high): [Hiroshima Process International Code of Conduct for Advanced AI Systems](https://digital-strategy.ec.europa.eu/en/library/hiroshima-process-international-code-conduct-advanced-ai-systems), 1986 to 1983 characters
 
 ## New items found
 
-- UK: [Bangladesh: country policy and information notes](https://www.gov.uk/government/publications/bangladesh-country-policy-and-information-notes) (GOV.UK updates on artificial intelligence, 2026-12-07T14:50:34+00:00)
-- UK: [DCMS Chief Scientific Adviser Office](https://www.gov.uk/guidance/dcms-chief-scientific-adviser-office) (GOV.UK updates on artificial intelligence, 2026-12-07T14:34:52+00:00)
-- UK: [COT/COM/COC annual report 2025](https://www.gov.uk/government/publications/cotcomcoc-annual-report-2025) (GOV.UK updates on artificial intelligence, 2026-12-07T11:43:09+00:00)
-- UK: [Withdrawn MAA regulatory notices (RN)](https://www.gov.uk/government/publications/withdrawn-maa-regulatory-notices-rn) (GOV.UK updates on artificial intelligence, 2026-12-07T11:30:44+00:00)
-- UK: [MAA regulatory notices (RN)](https://www.gov.uk/government/publications/maa-regulatory-notices-rn) (GOV.UK updates on artificial intelligence, 2026-12-07T11:30:20+00:00)
-- UK: [Workers and Temporary Workers: guidance for sponsors part 3: sponsor duties and compliance](https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-3-sponsor-duties-and-compliance) (GOV.UK updates on artificial intelligence, 2026-12-07T11:10:13+00:00)
-- UK: [Food Standards Agency December 2026 Board meeting](https://www.gov.uk/government/publications/food-standards-agency-december-2026-board-meeting) (GOV.UK updates on artificial intelligence, 2026-12-07T11:08:58+00:00)
-- UK: [UK-Switzerland FTA Chapter 9: Digital](https://www.gov.uk/government/publications/uk-switzerland-fta-chapter-9-digital) (GOV.UK updates on artificial intelligence, 2026-12-07T11:00:01+00:00)
+- UK: [DCMS Commercial Pipeline - November 2026](https://www.gov.uk/government/publications/dcms-commercial-pipeline-november-2026) (GOV.UK updates on artificial intelligence, 2026-12-08T16:44:10+00:00)
+- UK: [Food Data Transparency Partnership 2026 onwards](https://www.gov.uk/government/groups/food-data-transparency-partnership-2026-onwards) (GOV.UK updates on artificial intelligence, 2026-12-08T16:25:43+00:00)
+- UK: [West Midlands Fire and Rescue Authority: Best Value Inspection Report](https://www.gov.uk/government/publications/west-midlands-fire-and-rescue-authority-best-value-inspection-report) (GOV.UK updates on artificial intelligence, 2026-12-08T16:09:59+00:00)
+- UK: [Community-led Housing Pre-development Fund: grant competition prospectus](https://www.gov.uk/government/publications/community-led-housing-pre-development-fund-grant-competition-prospectus) (GOV.UK updates on artificial intelligence, 2026-12-08T15:34:26+00:00)
+- UK: [Current inspections](https://www.gov.uk/government/news/current-inspections) (GOV.UK updates on artificial intelligence, 2026-12-08T14:42:48+00:00)
+- UK: [Inspection announcement: An inspection of the provision of intelligence across the migration and borders system](https://www.gov.uk/government/news/inspection-announcement-an-inspection-of-the-provision-of-intelligence-across-the-migration-and-borders-system) (GOV.UK updates on artificial intelligence, 2026-12-08T14:39:30+00:00)
+- UK: [£5 million fund to accelerate regional fusion engineering](https://www.gov.uk/government/news/5-million-fund-to-accelerate-regional-fusion-engineering) (GOV.UK updates on artificial intelligence, 2026-12-08T13:36:23+00:00)
+- UK: [UK Biological Security Strategy: Implementation Report, July 2025 - July 2026](https://www.gov.uk/government/publications/uk-biological-security-strategy-implementation-report-july-2025-july-2026) (GOV.UK updates on artificial intelligence, 2026-12-08T13:22:19+00:00)
+- EU: [Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act](https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act) (European Commission digital strategy news, Tue, 08 Dec 2026 08:16:28 +0000)
 
 ## Watched pages that changed
 
@@ -32,10 +34,10 @@
 - iea-energy-ai: HTTP 403 ([link](https://www.iea.org/reports/energy-and-ai))
 - eu-ai-act: empty response ([link](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202401689))
 - eu-eed: empty response ([link](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023L1791))
-- us-ca-sb53: HTTP 403 ([link](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53))
 - au-industry-ai: fetch failed ([link](https://www.industry.gov.au/science-technology-and-innovation/technology/artificial-intelligence))
 - in-meity: HTTP 403 ([link](https://www.meity.gov.in/))
 - in-pib: HTTP 403 ([link](https://pib.gov.in/allRel.aspx))
+- br-camara: fetch failed ([link](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262))
 - ch-federal-council: HTTP 404 ([link](https://www.bj.admin.ch/bj/en/home/aktuell/mm.msg-id-104110.html))
 - us-ny-raise: empty response ([link](https://www.nysenate.gov/legislation/bills/2025/S6953))
 - jp-ai-promotion-act: empty response ([link](https://www.japaneselawtranslation.go.jp/en/laws/view/4551))

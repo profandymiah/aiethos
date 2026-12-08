@@ -63,7 +63,7 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-07T19:52:59.834Z"
+    "last_checked": "2026-12-08T18:47:42.456Z"
   },
   "uk-bills": {
     "ids": [
@@ -74,17 +74,26 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-07T19:52:59.834Z"
+    "last_checked": "2026-12-08T18:47:42.456Z"
   },
   "govuk-ai": {
     "ids": [
+      "https://www.gov.uk/government/publications/dcms-commercial-pipeline-november-2026",
+      "https://www.gov.uk/government/groups/food-data-transparency-partnership-2026-onwards",
+      "https://www.gov.uk/government/publications/west-midlands-fire-and-rescue-authority-best-value-inspection-report",
+      "https://www.gov.uk/government/publications/community-led-housing-pre-development-fund-grant-competition-prospectus",
+      "https://www.gov.uk/government/publications/maa-regulatory-notices-rn",
+      "https://www.gov.uk/government/news/current-inspections",
+      "https://www.gov.uk/government/news/inspection-announcement-an-inspection-of-the-provision-of-intelligence-across-the-migration-and-borders-system",
+      "https://www.gov.uk/government/publications/company-names-tribunal-undefended-decisions-and-orders",
+      "https://www.gov.uk/government/news/5-million-fund-to-accelerate-regional-fusion-engineering",
+      "https://www.gov.uk/government/publications/uk-biological-security-strategy-implementation-report-july-2025-july-2026",
       "https://www.gov.uk/guidance/food-and-drink-changes-preparing-your-businesses",
       "https://www.gov.uk/government/publications/bangladesh-country-policy-and-information-notes",
       "https://www.gov.uk/guidance/dcms-chief-scientific-adviser-office",
       "https://www.gov.uk/government/statistics/pre-release-access-to-statistics-order-2008",
       "https://www.gov.uk/government/publications/cotcomcoc-annual-report-2025",
       "https://www.gov.uk/government/publications/withdrawn-maa-regulatory-notices-rn",
-      "https://www.gov.uk/government/publications/maa-regulatory-notices-rn",
       "https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-3-sponsor-duties-and-compliance",
       "https://www.gov.uk/government/publications/food-standards-agency-december-2026-board-meeting",
       "https://www.gov.uk/government/publications/uk-switzerland-fta-chapter-9-digital",
@@ -95,7 +104,6 @@
       "https://www.gov.uk/employment-tribunal-decisions/f-alzahra-v-suffolk-county-council-3306352-slash-2024",
       "https://www.gov.uk/foreign-travel-advice/egypt",
       "https://www.gov.uk/government/organisations/ministry-of-defence/about/recruitment",
-      "https://www.gov.uk/government/publications/company-names-tribunal-undefended-decisions-and-orders",
       "https://www.gov.uk/government/publications/border-target-operating-model-information-leaflets-for-businesses",
       "https://www.gov.uk/government/publications/risk-categories-for-animal-and-animal-product-imports-to-great-britain",
       "https://www.gov.uk/government/publications/risk-categories-for-animal-and-animal-product-imports-from-non-eu-countries-to-great-britain",
@@ -381,10 +389,11 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-07T19:52:59.834Z"
+    "last_checked": "2026-12-08T18:47:42.456Z"
   },
   "ec-ai-news": {
     "ids": [
+      "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
       "https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-digital-services-act-evaluation",
       "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
       "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
@@ -411,13 +420,13 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-07T19:52:59.834Z"
+    "last_checked": "2026-12-08T18:47:42.456Z"
   },
   "oecd-ai-news": {
     "ids": [],
     "page_hash": "3715bb5661e197c4b7035d39cc91e1e7986cec269b8eea1670999ee966ff1b2c",
     "initialised": true,
-    "last_checked": "2026-12-07T19:52:59.834Z"
+    "last_checked": "2026-12-08T18:47:42.456Z"
   },
   "coe-ai-news": {
     "ids": [],
@@ -428,18 +437,18 @@
     "ids": [],
     "page_hash": "c232424ff1b625418fe33a867535c0fdabcbdee7a66fff76844bbbdfa8ac584a",
     "initialised": true,
-    "last_checked": "2026-12-07T19:52:59.834Z"
+    "last_checked": "2026-12-08T18:47:42.456Z"
   },
   "nist-ai-news": {
     "ids": [],
     "page_hash": "480689546272d1e934eaa5c5c2e589cf96145d994837a9e8cbaef61bdacba0d3",
     "initialised": true,
-    "last_checked": "2026-12-07T19:52:59.834Z"
+    "last_checked": "2026-12-08T18:47:42.456Z"
   },
   "regulations-ai": {
     "ids": [],
-    "page_hash": "829a8ee9b6f590c5bec236dfad9271c97fb20155a0a82fa21c044e6c37685bd3",
+    "page_hash": "38495b61017facd79ce5c80f1c2611e9b90d091af313233e581a8f2de6fbb8c4",
     "initialised": true,
-    "last_checked": "2026-12-07T19:52:59.834Z"
+    "last_checked": "2026-12-08T18:47:42.456Z"
   }
 }
