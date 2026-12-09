@@ -1,100 +1,134 @@
 {
-  "run_at": "2026-12-08T18:47:42.456Z",
+  "run_at": "2026-12-09T21:19:16.703Z",
   "new_items": [
     {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/dcms-commercial-pipeline-november-2026",
-      "title": "DCMS Commercial Pipeline - November 2026",
-      "url": "https://www.gov.uk/government/publications/dcms-commercial-pipeline-november-2026",
-      "date": "2026-12-08T16:44:10+00:00"
+      "source": "fr-ai",
+      "label": "US Federal Register: artificial intelligence",
+      "jurisdiction": "US",
+      "id": "2026-25000",
+      "title": "Prediction Markets; Public Interest Determinations",
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-25000/prediction-markets-public-interest-determinations",
+      "date": "2026-12-09",
+      "extra": "Rule"
+    },
+    {
+      "source": "fr-ai",
+      "label": "US Federal Register: artificial intelligence",
+      "jurisdiction": "US",
+      "id": "2026-24969",
+      "title": "Uniform Financial Institutions Rating System",
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24969/uniform-financial-institutions-rating-system",
+      "date": "2026-12-09",
+      "extra": "Notice"
+    },
+    {
+      "source": "fr-ai",
+      "label": "US Federal Register: artificial intelligence",
+      "jurisdiction": "US",
+      "id": "2026-24939",
+      "title": "Phasedown of Hydrofluorocarbons: Excluding Road and Intermodal Container Transport Refrigeration Units From the Hydrofluorocarbon Leak Repair Requirements",
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24939/phasedown-of-hydrofluorocarbons-excluding-road-and-intermodal-container-transport-refrigeration",
+      "date": "2026-12-09",
+      "extra": "Rule"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/groups/food-data-transparency-partnership-2026-onwards",
-      "title": "Food Data Transparency Partnership 2026 onwards",
-      "url": "https://www.gov.uk/government/groups/food-data-transparency-partnership-2026-onwards",
-      "date": "2026-12-08T16:25:43+00:00"
+      "id": "https://www.gov.uk/government/publications/dcms-cyber-security-newsletter-december-2026",
+      "title": "DCMS cyber security newsletter - December 2026",
+      "url": "https://www.gov.uk/government/publications/dcms-cyber-security-newsletter-december-2026",
+      "date": "2026-12-09T20:23:18+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/west-midlands-fire-and-rescue-authority-best-value-inspection-report",
-      "title": "West Midlands Fire and Rescue Authority: Best Value Inspection Report",
-      "url": "https://www.gov.uk/government/publications/west-midlands-fire-and-rescue-authority-best-value-inspection-report",
-      "date": "2026-12-08T16:09:59+00:00"
+      "id": "https://www.gov.uk/government/publications/democratic-republic-of-the-congo-country-policy-and-information-notes",
+      "title": "Democratic Republic of the Congo: country policy and information notes",
+      "url": "https://www.gov.uk/government/publications/democratic-republic-of-the-congo-country-policy-and-information-notes",
+      "date": "2026-12-09T16:41:53+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/community-led-housing-pre-development-fund-grant-competition-prospectus",
-      "title": "Community-led Housing Pre-development Fund: grant competition prospectus",
-      "url": "https://www.gov.uk/government/publications/community-led-housing-pre-development-fund-grant-competition-prospectus",
-      "date": "2026-12-08T15:34:26+00:00"
+      "id": "https://www.gov.uk/government/speeches/minister-frith-speech-at-antimicrobial-resistance-conference",
+      "title": "Minister Frith: speech at Antimicrobial Resistance conference",
+      "url": "https://www.gov.uk/government/speeches/minister-frith-speech-at-antimicrobial-resistance-conference",
+      "date": "2026-12-09T16:29:13+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/news/current-inspections",
-      "title": "Current inspections",
-      "url": "https://www.gov.uk/government/news/current-inspections",
-      "date": "2026-12-08T14:42:48+00:00"
+      "id": "https://www.gov.uk/government/publications/lead-poisoning-advice-for-the-public-and-healthcare-professionals",
+      "title": "Lead poisoning: advice for the public and healthcare professionals",
+      "url": "https://www.gov.uk/government/publications/lead-poisoning-advice-for-the-public-and-healthcare-professionals",
+      "date": "2026-12-09T16:00:04+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/news/inspection-announcement-an-inspection-of-the-provision-of-intelligence-across-the-migration-and-borders-system",
-      "title": "Inspection announcement: An inspection of the provision of intelligence across the migration and borders system",
-      "url": "https://www.gov.uk/government/news/inspection-announcement-an-inspection-of-the-provision-of-intelligence-across-the-migration-and-borders-system",
-      "date": "2026-12-08T14:39:30+00:00"
+      "id": "https://www.gov.uk/government/publications/information-booklet-for-asylum-applications",
+      "title": "Information booklet for asylum applications",
+      "url": "https://www.gov.uk/government/publications/information-booklet-for-asylum-applications",
+      "date": "2026-12-09T15:41:01+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/news/5-million-fund-to-accelerate-regional-fusion-engineering",
-      "title": "£5 million fund to accelerate regional fusion engineering",
-      "url": "https://www.gov.uk/government/news/5-million-fund-to-accelerate-regional-fusion-engineering",
-      "date": "2026-12-08T13:36:23+00:00"
+      "id": "https://www.gov.uk/residential-property-tribunal-decisions/124-russell-avenue-london-n22-6ps-lon-slash-00ap-slash-hmf-slash-2025-slash-0805",
+      "title": "124 Russell Avenue, London N22 6PS: LON/00AP/HMF/2025/0805",
+      "url": "https://www.gov.uk/residential-property-tribunal-decisions/124-russell-avenue-london-n22-6ps-lon-slash-00ap-slash-hmf-slash-2025-slash-0805",
+      "date": "2026-12-09T15:20:37+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/uk-biological-security-strategy-implementation-report-july-2025-july-2026",
-      "title": "UK Biological Security Strategy: Implementation Report, July 2025 - July 2026",
-      "url": "https://www.gov.uk/government/publications/uk-biological-security-strategy-implementation-report-july-2025-july-2026",
-      "date": "2026-12-08T13:22:19+00:00"
+      "id": "https://www.gov.uk/government/publications/statutory-security-of-supply-report-2026",
+      "title": "Statutory security of supply report: 2026",
+      "url": "https://www.gov.uk/government/publications/statutory-security-of-supply-report-2026",
+      "date": "2026-12-09T15:13:51+00:00"
     },
     {
-      "source": "ec-ai-news",
-      "label": "European Commission digital strategy news",
-      "jurisdiction": "EU",
-      "id": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
-      "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
-      "date": "Tue, 08 Dec 2026 08:16:28 +0000"
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/publications/blowing-the-whistle-list-of-prescribed-people-and-bodies--2",
+      "title": "Whistleblowing: list of prescribed people and bodies",
+      "url": "https://www.gov.uk/government/publications/blowing-the-whistle-list-of-prescribed-people-and-bodies--2",
+      "date": "2026-12-09T14:57:51+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/news/fsas-food-crime-unit-records-busiest-year-on-record",
+      "title": "FSA’s Food Crime Unit records busiest year on record",
+      "url": "https://www.gov.uk/government/news/fsas-food-crime-unit-records-busiest-year-on-record",
+      "date": "2026-12-09T13:30:08+00:00"
     }
   ],
   "page_changes": [
     {
-      "source": "regulations-ai",
-      "label": "regulations.ai global tracker (secondary signal)",
-      "jurisdiction": "INT",
-      "url": "https://regulations.ai/",
-      "signal": true
+      "source": "nist-ai-news",
+      "label": "NIST AI news",
+      "jurisdiction": "US",
+      "url": "https://www.nist.gov/artificial-intelligence",
+      "signal": false
     }
   ],
   "errors": [
     {
       "source": "coe-ai-news",
+      "error": "HTTP 403"
+    },
+    {
+      "source": "regulations-ai",
       "error": "HTTP 403"
     }
   ]

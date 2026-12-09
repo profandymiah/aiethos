@@ -97,7 +97,7 @@ All
  64 results 
 
  House of Commons
- 144 results 
+ 145 results 
 
  Bill type 
  selected 
@@ -114,7 +114,7 @@ All
  1 result 
 
  House Government Bill
- 43 results 
+ 44 results 
 
  Private Member’s Bill
  101 results 
@@ -140,7 +140,7 @@ All
  23 results 
 
  Liberal
- 62 results 
+ 63 results 
 
  NDP
  28 results 
@@ -157,10 +157,10 @@ All
 All 
 
  At consideration in committee in the House of Commons
- 17 results 
+ 18 results 
 
  At consideration in committee in the Senate
- 15 results 
+ 17 results 
 
  At consideration in the House of Commons of amendments made by the Senate
  1 result 
@@ -172,19 +172,19 @@ All
  1 result 
 
  At second reading in the House of Commons
- 16 results 
+ 15 results 
 
  At second reading in the Senate
- 19 results 
+ 18 results 
 
  At third reading in the House of Commons
  4 results 
 
  At third reading in the Senate
- 4 results 
+ 2 results 
 
  Awaiting royal assent
- 3 results 
+ 5 results 
 
  Bill defeated
  17 results 
@@ -217,7 +217,7 @@ All
 All 
 
  30th - Carney, Mark
- 208 results 
+ 209 results 
 
  (March 14, 2025 to present) 
 
@@ -354,7 +354,7 @@ All
  2 results 
 
  Ali, Shafqat
- 7 results 
+ 8 results 
 
  Alty, Rebecca
  3 results 
@@ -634,7 +634,7 @@ All
  1 result 
 
  Energy, the Environment and Natural Resources
- 3 results 
+ 4 results 
 
  Foreign Affairs and International Trade
  4 results 
@@ -646,7 +646,7 @@ All
  5 results 
 
  Legal and Constitutional Affairs
- 12 results 
+ 13 results 
 
  National Finance
  5 results 
@@ -663,7 +663,7 @@ All
  House of Commons
 
  Agriculture and Agri-Food
- 1 result 
+ 2 results 
 
  Bill C-39 (45th Parliament, 1st Session)
  1 result 
@@ -675,7 +675,7 @@ All
  1 result 
 
  Committee of the Whole
- 10 results 
+ 11 results 
 
  Environment and Sustainable Development
  2 results 
@@ -725,9 +725,9 @@ All
  Show more 
  Show less 
 
- Results 1-60 of 208 
+ Results 1-60 of 209 
 
- Results 1-60 of 208 
+ Results 1-60 of 209 
 
  Relevance
 
@@ -1021,10 +1021,10 @@ All
  An Act to amend the Criminal Code (independence of the judiciary)
 
  Current status 
- At second reading in the Senate 
+ At consideration in committee in the Senate 
 
  Last major stage completed 
- First reading in the Senate 
+ Second reading in the Senate 
 
  S-209
 
@@ -1421,10 +1421,10 @@ All
  An Act respecting the development of a national strategy for soil health protection, conservation and enhancement
 
  Current status 
- At second reading in the House of Commons 
+ At consideration in committee in the House of Commons 
 
  Last major stage completed 
- First reading in the House of Commons 
+ Second reading in the House of Commons 
 
  S-231
 
@@ -1802,10 +1802,10 @@ All
  An Act to establish a national strategy to end energy poverty
 
  Current status 
- At second reading in the Senate 
+ At consideration in committee in the Senate 
 
  Last major stage completed 
- First reading in the Senate 
+ Second reading in the Senate 
 
  S-252
 
@@ -2231,11 +2231,11 @@ All
 
  Current status
 
- At second reading in the Senate
+ At consideration in committee in the Senate
 
  Latest activity
 
- Debate at second reading on February 5, 2026 (Senate)
+ Referral to committee on December 8, 2026 (Senate)
 
  S-209
 
@@ -2445,7 +2445,7 @@ All
 
  Latest activity
 
- Debate at third reading on November 24, 2026 (Senate)
+ Debate at third reading on December 8, 2026 (Senate)
 
  S-217
 
@@ -2784,7 +2784,7 @@ All
 
  Latest activity
 
- Committee report presented with amendments on December 1, 2026 (Senate)
+ Debate at consideration of committee report on December 8, 2026 (Senate)
 
  S-230
 
@@ -2807,11 +2807,11 @@ All
 
  Current status
 
- At second reading in the House of Commons
+ At consideration in committee in the House of Commons
 
  Latest activity
 
- Debate at second reading on October 29, 2026 (House of Commons)
+ Second reading and referral to committee on December 8, 2026 (House of Commons)
 
  S-231
 
@@ -3356,11 +3356,11 @@ All
 
  Current status
 
- At second reading in the Senate
+ At consideration in committee in the Senate
 
  Latest activity
 
- Debate at second reading on October 6, 2026 (Senate)
+ Referral to committee on December 8, 2026 (Senate)
 
  S-252
 

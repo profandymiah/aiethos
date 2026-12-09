@@ -1,6 +1,9 @@
 {
   "fr-ai": {
     "ids": [
+      "2026-25000",
+      "2026-24969",
+      "2026-24939",
       "2026-24702",
       "2026-24677",
       "2026-24372",
@@ -63,7 +66,7 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-08T18:47:42.456Z"
+    "last_checked": "2026-12-09T21:19:16.703Z"
   },
   "uk-bills": {
     "ids": [
@@ -74,10 +77,20 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-08T18:47:42.456Z"
+    "last_checked": "2026-12-09T21:19:16.703Z"
   },
   "govuk-ai": {
     "ids": [
+      "https://www.gov.uk/government/publications/dcms-cyber-security-newsletter-december-2026",
+      "https://www.gov.uk/government/publications/democratic-republic-of-the-congo-country-policy-and-information-notes",
+      "https://www.gov.uk/government/speeches/minister-frith-speech-at-antimicrobial-resistance-conference",
+      "https://www.gov.uk/government/publications/lead-poisoning-advice-for-the-public-and-healthcare-professionals",
+      "https://www.gov.uk/government/publications/information-booklet-for-asylum-applications",
+      "https://www.gov.uk/residential-property-tribunal-decisions/124-russell-avenue-london-n22-6ps-lon-slash-00ap-slash-hmf-slash-2025-slash-0805",
+      "https://www.gov.uk/government/publications/statutory-security-of-supply-report-2026",
+      "https://www.gov.uk/government/publications/blowing-the-whistle-list-of-prescribed-people-and-bodies--2",
+      "https://www.gov.uk/guidance/organics-changes-preparing-your-business",
+      "https://www.gov.uk/government/news/fsas-food-crime-unit-records-busiest-year-on-record",
       "https://www.gov.uk/government/publications/dcms-commercial-pipeline-november-2026",
       "https://www.gov.uk/government/groups/food-data-transparency-partnership-2026-onwards",
       "https://www.gov.uk/government/publications/west-midlands-fire-and-rescue-authority-best-value-inspection-report",
@@ -190,7 +203,6 @@
       "https://www.gov.uk/government/speeches/chief-of-defence-intelligence-speech-at-cambridge-intelligence-seminar-20-november-2026",
       "https://www.gov.uk/service-manual/communities/data-and-artificial-intelligence-ethics-community",
       "https://www.gov.uk/guidance/food-labelling-changes-preparing-your-business",
-      "https://www.gov.uk/guidance/organics-changes-preparing-your-business",
       "https://www.gov.uk/guidance/changes-to-importing-and-exporting-food-animals-and-plants",
       "https://www.gov.uk/employment-tribunal-decisions/mr-powell-tait-v-m-power-ltd-2304361-slash-2024",
       "https://www.gov.uk/government/publications/government-response-to-the-independent-review-of-the-criminal-courts",
@@ -389,7 +401,7 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-08T18:47:42.456Z"
+    "last_checked": "2026-12-09T21:19:16.703Z"
   },
   "ec-ai-news": {
     "ids": [
@@ -420,13 +432,13 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-08T18:47:42.456Z"
+    "last_checked": "2026-12-09T21:19:16.703Z"
   },
   "oecd-ai-news": {
     "ids": [],
     "page_hash": "3715bb5661e197c4b7035d39cc91e1e7986cec269b8eea1670999ee966ff1b2c",
     "initialised": true,
-    "last_checked": "2026-12-08T18:47:42.456Z"
+    "last_checked": "2026-12-09T21:19:16.703Z"
   },
   "coe-ai-news": {
     "ids": [],
@@ -437,13 +449,13 @@
     "ids": [],
     "page_hash": "c232424ff1b625418fe33a867535c0fdabcbdee7a66fff76844bbbdfa8ac584a",
     "initialised": true,
-    "last_checked": "2026-12-08T18:47:42.456Z"
+    "last_checked": "2026-12-09T21:19:16.703Z"
   },
   "nist-ai-news": {
     "ids": [],
-    "page_hash": "480689546272d1e934eaa5c5c2e589cf96145d994837a9e8cbaef61bdacba0d3",
+    "page_hash": "6892e42b95b0bf8231588d2bfbf426f1af7e37bc9abc05f3ed381f7513fe8a30",
     "initialised": true,
-    "last_checked": "2026-12-08T18:47:42.456Z"
+    "last_checked": "2026-12-09T21:19:16.703Z"
   },
   "regulations-ai": {
     "ids": [],

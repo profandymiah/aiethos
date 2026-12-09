@@ -1,14 +1,14 @@
 {
-  "run_at": "2026-12-08T18:36:10.382Z",
+  "run_at": "2026-12-09T21:08:11.180Z",
   "changed": [
     {
-      "id": "us-ca-sb53",
-      "title": "California SB 53 (Transparency in Frontier AI Act)",
-      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53",
-      "jurisdiction": "US",
+      "id": "eu-ai-act-consolidated",
+      "title": "AI Act: Commission regulatory framework page",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "jurisdiction": "EU",
       "priority": "high",
-      "chars_before": 46296,
-      "chars_after": 46270
+      "chars_before": 17837,
+      "chars_after": 17786
     },
     {
       "id": "cn-cac",
@@ -16,8 +16,8 @@
       "url": "https://www.cac.gov.cn/",
       "jurisdiction": "CN",
       "priority": "medium",
-      "chars_before": 5333,
-      "chars_after": 5358
+      "chars_before": 5358,
+      "chars_after": 5346
     },
     {
       "id": "vn-gov",
@@ -25,8 +25,8 @@
       "url": "https://xaydungchinhsach.chinhphu.vn/",
       "jurisdiction": "VN",
       "priority": "low",
-      "chars_before": 29990,
-      "chars_after": 30007
+      "chars_before": 30007,
+      "chars_after": 29897
     },
     {
       "id": "ca-legisinfo",
@@ -34,8 +34,8 @@
       "url": "https://www.parl.ca/legisinfo/en/bills",
       "jurisdiction": "CA",
       "priority": "medium",
-      "chars_before": 54996,
-      "chars_after": 55066
+      "chars_before": 55066,
+      "chars_after": 55153
     },
     {
       "id": "br-pl2338",
@@ -43,17 +43,8 @@
       "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/157233",
       "jurisdiction": "BR",
       "priority": "high",
-      "chars_before": 230234,
+      "chars_before": 230248,
       "chars_after": 230248
-    },
-    {
-      "id": "ke-ict",
-      "title": "Kenya Ministry of ICT",
-      "url": "https://www.ict.go.ke/",
-      "jurisdiction": "KE",
-      "priority": "low",
-      "chars_before": 3139,
-      "chars_after": 3141
     },
     {
       "id": "us-eo-14179",
@@ -61,8 +52,8 @@
       "url": "https://www.federalregister.gov/documents/2025/01/31/2025-02172/removing-barriers-to-american-leadership-in-artificial-intelligence",
       "jurisdiction": "US",
       "priority": "high",
-      "chars_before": 1239,
-      "chars_after": 13783
+      "chars_before": 13783,
+      "chars_after": 13782
     },
     {
       "id": "kr-ai-basic-act",
@@ -70,17 +61,8 @@
       "url": "https://elaw.klri.re.kr/eng_service/main.do",
       "jurisdiction": "KR",
       "priority": "high",
-      "chars_before": 2190,
-      "chars_after": 2188
-    },
-    {
-      "id": "g7-hiroshima",
-      "title": "Hiroshima Process International Code of Conduct for Advanced AI Systems",
-      "url": "https://digital-strategy.ec.europa.eu/en/library/hiroshima-process-international-code-conduct-advanced-ai-systems",
-      "jurisdiction": "INT",
-      "priority": "high",
-      "chars_before": 1986,
-      "chars_after": 1983
+      "chars_before": 2188,
+      "chars_after": 2193
     }
   ],
   "new": [],
@@ -122,6 +104,12 @@
       "error": "empty response"
     },
     {
+      "id": "us-ca-sb53",
+      "title": "California SB 53 (Transparency in Frontier AI Act)",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53",
+      "error": "HTTP 403"
+    },
+    {
       "id": "au-industry-ai",
       "title": "Australian Government: Safe and responsible AI",
       "url": "https://www.industry.gov.au/science-technology-and-innovation/technology/artificial-intelligence",
@@ -138,12 +126,6 @@
       "title": "PIB press releases on AI (watch page)",
       "url": "https://pib.gov.in/allRel.aspx",
       "error": "HTTP 403"
-    },
-    {
-      "id": "br-camara",
-      "title": "PL 2338/2023 Chamber of Deputies proceeding",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262",
-      "error": "fetch failed"
     },
     {
       "id": "ch-federal-council",
