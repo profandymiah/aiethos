@@ -97,7 +97,7 @@ All
  64 results 
 
  House of Commons
- 145 results 
+ 147 results 
 
  Bill type 
  selected 
@@ -117,7 +117,7 @@ All
  44 results 
 
  Private Member’s Bill
- 101 results 
+ 103 results 
 
  Political affiliation 
  selected 
@@ -131,7 +131,7 @@ All
  6 results 
 
  Conservative
- 58 results 
+ 59 results 
 
  Green Party
  1 result 
@@ -143,7 +143,7 @@ All
  63 results 
 
  NDP
- 28 results 
+ 29 results 
 
  Non-affiliated
  12 results 
@@ -157,34 +157,34 @@ All
 All 
 
  At consideration in committee in the House of Commons
- 18 results 
+ 20 results 
 
  At consideration in committee in the Senate
  17 results 
 
- At consideration in the House of Commons of amendments made by the Senate
+ At consideration in the Senate of amendments made by the House of Commons
  1 result 
 
  At report stage in the House of Commons
- 8 results 
+ 7 results 
 
  At report stage in the Senate
- 1 result 
+ 2 results 
 
  At second reading in the House of Commons
- 15 results 
+ 14 results 
 
  At second reading in the Senate
- 18 results 
+ 17 results 
 
  At third reading in the House of Commons
  4 results 
 
  At third reading in the Senate
- 2 results 
+ 3 results 
 
  Awaiting royal assent
- 5 results 
+ 6 results 
 
  Bill defeated
  17 results 
@@ -192,20 +192,17 @@ All
  Bill not proceeded with
  1 result 
 
- House of Commons bill awaiting first reading in the Senate
- 1 result 
-
  Introduced as pro forma bill
  2 results 
 
  Outside the Order of Precedence
- 59 results 
+ 61 results 
 
  Royal assent received
  34 results 
 
  Senate bill awaiting first reading in the House of Commons
- 6 results 
+ 5 results 
 
  From date 
 
@@ -217,7 +214,7 @@ All
 All 
 
  30th - Carney, Mark
- 209 results 
+ 211 results 
 
  (March 14, 2025 to present) 
 
@@ -375,7 +372,7 @@ All
  1 result 
 
  Baber, Roman
- 1 result 
+ 2 results 
 
  Bailey, Burton
  1 result 
@@ -456,7 +453,7 @@ All
  1 result 
 
  Davies, Don
- 6 results 
+ 7 results 
 
  DeBellefeuille, Claude
  1 result 
@@ -687,13 +684,13 @@ All
  1 result 
 
  Health
- 4 results 
+ 5 results 
 
  Human Resources, Skills and Social Development and the Status of Persons with Disabilities
  5 results 
 
  Indigenous and Northern Affairs
- 5 results 
+ 6 results 
 
  Industry and Technology
  3 results 
@@ -725,9 +722,9 @@ All
  Show more 
  Show less 
 
- Results 1-60 of 209 
+ Results 1-60 of 211 
 
- Results 1-60 of 209 
+ Results 1-60 of 211 
 
  Relevance
 
@@ -821,10 +818,10 @@ All
  An Act respecting the interoperability of health information technology and to prohibit data blocking by health information technology vendors
 
  Current status 
- At second reading in the House of Commons 
+ At consideration in committee in the House of Commons 
 
  Last major stage completed 
- First reading in the House of Commons 
+ Second reading in the House of Commons 
 
  S-6
 
@@ -859,7 +856,7 @@ All
  An Act to modernize certain regulatory and administrative processes
 
  Current status 
- At consideration in committee in the Senate 
+ At report stage in the Senate 
 
  Last major stage completed 
  Second reading in the Senate 
@@ -1259,10 +1256,10 @@ All
  An Act to provide for the recognition of the Canada jay as the national bird of Canada
 
  Current status 
- Senate bill awaiting first reading in the House of Commons 
+ At second reading in the House of Commons 
 
  Last major stage completed 
- Third reading in the Senate 
+ First reading in the House of Commons 
 
  S-222
 
@@ -1943,11 +1940,11 @@ All
 
  Current status
 
- At second reading in the House of Commons
+ At consideration in committee in the House of Commons
 
  Latest activity
 
- Debate at second reading on November 5, 2026 (House of Commons)
+ Second reading and referral to committee on December 9, 2026 (House of Commons)
 
  S-6
 
@@ -1997,11 +1994,11 @@ All
 
  Current status
 
- At consideration in committee in the Senate
+ At report stage in the Senate
 
  Latest activity
 
- Referral to committee on November 18, 2026 (Senate)
+ Committee report presented with an amendment on December 10, 2026 (Senate)
 
  S-8
 
@@ -2573,11 +2570,11 @@ All
 
  Current status
 
- Senate bill awaiting first reading in the House of Commons
+ At second reading in the House of Commons
 
  Latest activity
 
- Third reading on June 11, 2026 (Senate)
+ Placed in the Order of Precedence on December 9, 2026 (House of Commons)
 
  S-222
 

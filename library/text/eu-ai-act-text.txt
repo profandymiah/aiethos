@@ -26,7 +26,7 @@ The Act Texts | EU Artificial Intelligence Act
 
  The complete AI Act is hundreds of pages long. See our concise summary of the whole document, written for those who wish to get up to speed quickly.
 
- Alternatively, you can view the full text of the Act on the web, as a HTML document, or as a PDF by using the official European Union web portal &#8216;EUR LEX&#8217;. These webpages for the Artificial Intelligence Act (Regulation (EU) 2024/1689), Official Journal version of  13 June 2024 are linked below. Please select your language:
+ Alternatively, you can view the full text of the Act on the web, as a HTML document, or as a PDF by using the official European Union web portal 'EUR LEX'. These webpages for the Artificial Intelligence Act (Regulation (EU) 2024/1689), Official Journal version of  13 June 2024 are linked below. Please select your language:
 
  English 
 
@@ -140,7 +140,7 @@ The Act Texts | EU Artificial Intelligence Act
 
  Commission draft (2021)
 
- The original AI Act as proposed by the European Commission can be downloaded below. Please note that the &#8216;Final draft&#8217; of January 2024 as amended is the version that will likely enter into force, not the original draft below. 
+ The original AI Act as proposed by the European Commission can be downloaded below. Please note that the 'Final draft' of January 2024 as amended is the version that will likely enter into force, not the original draft below. 
 
   
 

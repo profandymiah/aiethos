@@ -1,127 +1,71 @@
 {
-  "run_at": "2026-12-09T21:19:16.703Z",
+  "run_at": "2026-12-10T23:03:48.892Z",
   "new_items": [
     {
-      "source": "fr-ai",
-      "label": "US Federal Register: artificial intelligence",
-      "jurisdiction": "US",
-      "id": "2026-25000",
-      "title": "Prediction Markets; Public Interest Determinations",
-      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-25000/prediction-markets-public-interest-determinations",
-      "date": "2026-12-09",
-      "extra": "Rule"
-    },
-    {
-      "source": "fr-ai",
-      "label": "US Federal Register: artificial intelligence",
-      "jurisdiction": "US",
-      "id": "2026-24969",
-      "title": "Uniform Financial Institutions Rating System",
-      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24969/uniform-financial-institutions-rating-system",
-      "date": "2026-12-09",
-      "extra": "Notice"
-    },
-    {
-      "source": "fr-ai",
-      "label": "US Federal Register: artificial intelligence",
-      "jurisdiction": "US",
-      "id": "2026-24939",
-      "title": "Phasedown of Hydrofluorocarbons: Excluding Road and Intermodal Container Transport Refrigeration Units From the Hydrofluorocarbon Leak Repair Requirements",
-      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24939/phasedown-of-hydrofluorocarbons-excluding-road-and-intermodal-container-transport-refrigeration",
-      "date": "2026-12-09",
-      "extra": "Rule"
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1",
+      "title": "Maternity and neonatal action plan: phase 1",
+      "url": "https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1",
+      "date": "2026-12-10T16:42:03+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/dcms-cyber-security-newsletter-december-2026",
-      "title": "DCMS cyber security newsletter - December 2026",
-      "url": "https://www.gov.uk/government/publications/dcms-cyber-security-newsletter-december-2026",
-      "date": "2026-12-09T20:23:18+00:00"
+      "id": "https://www.gov.uk/employment-tribunal-decisions/ms-l-young-v-manchester-city-council-2402779-slash-2024-and-2404951-slash-2024",
+      "title": "Ms L Young v Manchester City Council: 2402779/2024 and 2404951/2024",
+      "url": "https://www.gov.uk/employment-tribunal-decisions/ms-l-young-v-manchester-city-council-2402779-slash-2024-and-2404951-slash-2024",
+      "date": "2026-12-10T16:12:37+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/democratic-republic-of-the-congo-country-policy-and-information-notes",
-      "title": "Democratic Republic of the Congo: country policy and information notes",
-      "url": "https://www.gov.uk/government/publications/democratic-republic-of-the-congo-country-policy-and-information-notes",
-      "date": "2026-12-09T16:41:53+00:00"
+      "id": "https://www.gov.uk/guidance/restrictions-on-germinal-product-from-bluetongue-susceptible-animals",
+      "title": "Bluetongue: moving, freezing and storing germinal product",
+      "url": "https://www.gov.uk/guidance/restrictions-on-germinal-product-from-bluetongue-susceptible-animals",
+      "date": "2026-12-10T15:27:36+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/speeches/minister-frith-speech-at-antimicrobial-resistance-conference",
-      "title": "Minister Frith: speech at Antimicrobial Resistance conference",
-      "url": "https://www.gov.uk/government/speeches/minister-frith-speech-at-antimicrobial-resistance-conference",
-      "date": "2026-12-09T16:29:13+00:00"
+      "id": "https://www.gov.uk/guidance/commercial-innovation-hub",
+      "title": "Commercial Innovation Hub",
+      "url": "https://www.gov.uk/guidance/commercial-innovation-hub",
+      "date": "2026-12-10T15:26:43+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/lead-poisoning-advice-for-the-public-and-healthcare-professionals",
-      "title": "Lead poisoning: advice for the public and healthcare professionals",
-      "url": "https://www.gov.uk/government/publications/lead-poisoning-advice-for-the-public-and-healthcare-professionals",
-      "date": "2026-12-09T16:00:04+00:00"
+      "id": "https://www.gov.uk/government/calls-for-evidence/local-government-reorganisation-in-essex-southend-on-sea-and-thurrock-further-representations",
+      "title": "Local government reorganisation in Essex, Southend-on-Sea and Thurrock: further representations",
+      "url": "https://www.gov.uk/government/calls-for-evidence/local-government-reorganisation-in-essex-southend-on-sea-and-thurrock-further-representations",
+      "date": "2026-12-10T13:18:02+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/information-booklet-for-asylum-applications",
-      "title": "Information booklet for asylum applications",
-      "url": "https://www.gov.uk/government/publications/information-booklet-for-asylum-applications",
-      "date": "2026-12-09T15:41:01+00:00"
+      "id": "https://www.gov.uk/government/calls-for-evidence/local-government-reorganisation-in-hampshire-isle-of-wight-portsmouth-and-southampton-further-representations",
+      "title": "Local government reorganisation in Hampshire, Isle of Wight, Portsmouth and Southampton: further representations",
+      "url": "https://www.gov.uk/government/calls-for-evidence/local-government-reorganisation-in-hampshire-isle-of-wight-portsmouth-and-southampton-further-representations",
+      "date": "2026-12-10T13:17:34+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/residential-property-tribunal-decisions/124-russell-avenue-london-n22-6ps-lon-slash-00ap-slash-hmf-slash-2025-slash-0805",
-      "title": "124 Russell Avenue, London N22 6PS: LON/00AP/HMF/2025/0805",
-      "url": "https://www.gov.uk/residential-property-tribunal-decisions/124-russell-avenue-london-n22-6ps-lon-slash-00ap-slash-hmf-slash-2025-slash-0805",
-      "date": "2026-12-09T15:20:37+00:00"
-    },
-    {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/statutory-security-of-supply-report-2026",
-      "title": "Statutory security of supply report: 2026",
-      "url": "https://www.gov.uk/government/publications/statutory-security-of-supply-report-2026",
-      "date": "2026-12-09T15:13:51+00:00"
-    },
-    {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/blowing-the-whistle-list-of-prescribed-people-and-bodies--2",
-      "title": "Whistleblowing: list of prescribed people and bodies",
-      "url": "https://www.gov.uk/government/publications/blowing-the-whistle-list-of-prescribed-people-and-bodies--2",
-      "date": "2026-12-09T14:57:51+00:00"
-    },
-    {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/news/fsas-food-crime-unit-records-busiest-year-on-record",
-      "title": "FSA’s Food Crime Unit records busiest year on record",
-      "url": "https://www.gov.uk/government/news/fsas-food-crime-unit-records-busiest-year-on-record",
-      "date": "2026-12-09T13:30:08+00:00"
+      "id": "https://www.gov.uk/government/news/the-uk-accelerator-welcomes-nine-innovators-to-the-nato-diana-2027-accelerator-programme",
+      "title": "The UK Accelerator welcomes nine innovators to the NATO DIANA 2027 Accelerator Programme",
+      "url": "https://www.gov.uk/government/news/the-uk-accelerator-welcomes-nine-innovators-to-the-nato-diana-2027-accelerator-programme",
+      "date": "2026-12-10T12:45:11+00:00"
     }
   ],
-  "page_changes": [
-    {
-      "source": "nist-ai-news",
-      "label": "NIST AI news",
-      "jurisdiction": "US",
-      "url": "https://www.nist.gov/artificial-intelligence",
-      "signal": false
-    }
-  ],
+  "page_changes": [],
   "errors": [
     {
       "source": "coe-ai-news",

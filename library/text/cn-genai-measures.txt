@@ -9,34 +9,34 @@ Interim Measures for the Management of Generative Artificial Intelligence Servic
 
  Edit Translations 
  Criminal
+ Cross-Border Corruption Law of the PRC 
+ Cross-Border Corruption Law of the PRC 
+
  CPL 2026 Amendment (Draft for Solicitation of Public Comments) 
  CPL 2026 Amendment (Draft for Solicitation of Public Comments) 
 
  Public Security Administration Punishments Law (2025) 
  Public Security Administration Punishments Law (2025) 
-
- Interpretation of Several Issues Concerning the Application of Law in Handling Criminal Cases of Attacks on Police Officers 
- Interpretation of Several Issues Concerning the Application of Law in Handling Criminal Cases of Attacks on Police Officers 
 
  Administration
+ Procuratorate Public Interest Litigation Law of the PRC 
+ Procuratorate Public Interest Litigation Law of the PRC 
+
  Regulations on Government Affairs Data Sharing 
  Regulations on Government Affairs Data Sharing 
 
  Regulations on Procedures for Formulating Administrative Regulations (Revision Draft for Soliciting Comments ) 
  Regulations on Procedures for Formulating Administrative Regulations (Revision Draft for Soliciting Comments ) 
-
- Guidelines for Online Transaction Platforms&#039; Compliance in Charging Fees (Draft for Solicitation of Comments) 
- Guidelines for Online Transaction Platforms&#039; Compliance in Charging Fees (Draft for Solicitation of Comments) 
 
  Labor
+ Procuratorate Public Interest Litigation Law of the PRC 
+ Procuratorate Public Interest Litigation Law of the PRC 
+
  Opinions on Adapting to the Development of Artificial Intelligence Technology to Help Build an Employment-Friendly Development Model 
  Opinions on Adapting to the Development of Artificial Intelligence Technology to Help Build an Employment-Friendly Development Model 
 
  Notice on the Release of the System for the Elimination of Sexual Harassment in the Workplace (Reference Text) and System for Special Workplace Protections of Female Workers (Reference Text) 
  Notice on the Release of the System for the Elimination of Sexual Harassment in the Workplace (Reference Text) and System for Special Workplace Protections of Female Workers (Reference Text) 
-
- Measures for the Hiring and Management of Foreign Teachers (Draft for Solicitation of Comments) 
- Measures for the Hiring and Management of Foreign Teachers (Draft for Solicitation of Comments) 
 
  More Categories
  More Categories Select Category CLT Originals QuickTake Social Credit Articles Coronavirus Departments CAC MoCA MOH MOJ MPS NPC SPC SPP Guiding Cases Legal News legislative drafts Party Policy Papers resources Social Credit State Council Supervision Topics Administrative/Regulatory Charity Civil Criminal Law Disability Environment Internet IP Law Juvenile Labor and Employment Religion Uncategorized US Law 
@@ -103,7 +103,7 @@ Interim Measures for the Management of Generative Artificial Intelligence Servic
  Relevant bodies and personnel participating in security assessments and oversight inspections of generative AI services shall strictly keep the confidentiality of state secrets, commercial secrets, personal privacy, and personal information that they learn of in performing their duties, and must not leak or unlawfully provide it to others. 
  Article 20: Where generative AI services provided from outside the [mainland] PRC do not meet the requirements of laws, administrative regulations, or these Measures, the state cybersecurity and informatization department shall notify the relevant organs to employ technical measures and other necessary measures to address it. 
  Article 21: Where providers violate these Measures, penalties are to be given by the relevant regulatory departments in accordance with the provisions of the PRC Cybersecurity Law, The PRC Data Security Law, the PRC Law on the Protection of Personal Information, The PRC Law on Scientific and Technological Progress, and other such laws and administrative regulations; and where laws and administrative regulations are silent, the relevant departments in charge are to give warnings, circulate criticism, or order corrections in a set period of time on the basis of their duties, and if corrections are refused or the circumstances are serious, an order is to be given to suspend the provision of the related services. 
- Where violations of public security are constituted, a public security administrative sanction is lawfully given; where a crime is constituted, criminal responsibility is to be pursued in accordance with law. 
+ Where violations of public security administration are constituted, a public security administration penalty is to be lawfully given; and where a crime is constituted, criminal responsibility is to be pursued in accordance with law. 
  Chapter V: Supplementary Provisions 
  Article 22: The meanings of the following terms used in these Measures are: 
  (1) "Generative AI technology" refers to models and relevant technologies that have the ability to generate content such as texts, images, audio, or video. 
@@ -121,7 +121,7 @@ Interim Measures for the Management of Generative Artificial Intelligence Servic
  State Administration of Radio and Television
  Cite this as: APA (7th ed.) MLA (9th ed.) Chicago (Author-Date) IEEE Harvard Vancouver ASA ACS ACM BibTeX Copy Citation 
 
- Translate, China Law. "生成式人工智能服务管理暂行办法." China Law Translate . 2023. Accessed on November 10, 2026 at 17:17. https://www.chinalawtranslate.com/generative-ai-interim/.
+ Translate, China Law. "生成式人工智能服务管理暂行办法." China Law Translate . 2023. Accessed on December 10, 2026 at 17:18. https://www.chinalawtranslate.com/generative-ai-interim/.
 
  Click to rate this post!
 
@@ -133,23 +133,23 @@ Interim Measures for the Management of Generative Artificial Intelligence Servic
 
  China Law Translate
 
+ 2026/11/12
+ Public Interest Litigation Law Comparison 
+
+ China Law Translate
+
+ 2026/11/12
+ Cross-Border Corruption Comparison Chart 
+
+ China Law Translate
+
  2026/11/04
- Notes for Anticipated CPL Reforms 
+ Notes on Draft CPL Reforms UPDATED 
 
  China Law Translate
 
  2026/10/15
  China&#8217;s &#8220;NetID&#8221; One Year in: Big Brother or Small Bother？ 
-
- China Law Translate
-
- 2026/10/06
- Some Issues in the Draft Cross-border Corruption Law 
-
- China Law Translate
-
- 2026/09/24
- A few notes on the Ethnic Unity Law 
 
  Related posts:
  Provisions on the Administration of Deep Synthesis Internet Information Services 
@@ -159,7 +159,12 @@ Interim Measures for the Management of Generative Artificial Intelligence Servic
 
  Published in Internet 
 
- Be First to Comment
+ One Comment
+
+ Sarvam Token Factory: Chinese AI Models and Sovereign AI 2026/11/28 
+ [&#8230;] 2023 rules for generative AI require services offered to the public in China to uphold the &#8220;Core Socialist Values&#8221;. The US government&#8217;s AI testing centre, CAISI at NIST, found that DeepSeek models echoed four [&#8230;]
+
+ Reply 
 
  Leave a Reply Cancel reply 
  Your email address will not be published. Required fields are marked * 
