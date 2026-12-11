@@ -1,25 +1,28 @@
 ## Tracked documents that changed
 
-- **uk-aisi** (UK, high): [AI Security Institute](https://www.gov.uk/government/organisations/ai-security-institute), 2533 to 2557 characters
-- **cn-cac** (CN, medium): [Cyberspace Administration of China (English site)](https://www.cac.gov.cn/), 5346 to 5299 characters
-- **vn-gov** (VN, low): [Vietnam Government portal (legal documents)](https://xaydungchinhsach.chinhphu.vn/), 29897 to 30455 characters
-- **ca-legisinfo** (CA, medium): [LEGISinfo: Parliament of Canada bills](https://www.parl.ca/legisinfo/en/bills), 55153 to 55126 characters
+- **un-panel-page** (INT, high): [UN Independent International Scientific Panel on AI](https://www.un.org/independent-international-scientific-panel-ai/en), 2710 to 2746 characters
+- **eu-ai-act-consolidated** (EU, high): [AI Act: Commission regulatory framework page](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai), 17786 to 17778 characters
+- **cn-cac** (CN, medium): [Cyberspace Administration of China (English site)](https://www.cac.gov.cn/), 5299 to 5278 characters
+- **vn-gov** (VN, low): [Vietnam Government portal (legal documents)](https://xaydungchinhsach.chinhphu.vn/), 30455 to 30873 characters
 - **br-pl2338** (BR, high): [PL 2338/2023 (AI Legal Framework): Senate bill page](https://www25.senado.leg.br/web/atividade/materias/-/materia/157233), 230248 to 230248 characters
-- **ke-ict** (KE, low): [Kenya Ministry of ICT](https://www.ict.go.ke/), 3141 to 3088 characters
-- **eu-ai-act-text** (EU, high): [AI Act full text (reader-friendly)](https://artificialintelligenceact.eu/the-act/), 6419 to 6395 characters
+- **eu-ai-office** (EU, high): [European AI Office](https://digital-strategy.ec.europa.eu/en/policies/ai-office), 10037 to 10038 characters
 - **us-eo-14179** (US, high): [Executive Order 14179: Removing Barriers to American Leadership in AI](https://www.federalregister.gov/documents/2025/01/31/2025-02172/removing-barriers-to-american-leadership-in-artificial-intelligence), 13782 to 13782 characters
-- **cn-genai-measures** (CN, high): [Interim Measures for the Management of Generative AI Services (English translation)](https://www.chinalawtranslate.com/en/generative-ai-interim/), 18862 to 18833 characters
-- **kr-ai-basic-act** (KR, high): [AI Basic Act (English translation)](https://elaw.klri.re.kr/eng_service/main.do), 2193 to 2206 characters
 
 ## New items found
 
-- UK: [Maternity and neonatal action plan: phase 1](https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1) (GOV.UK updates on artificial intelligence, 2026-12-10T16:42:03+00:00)
-- UK: [Ms L Young v Manchester City Council: 2402779/2024 and 2404951/2024](https://www.gov.uk/employment-tribunal-decisions/ms-l-young-v-manchester-city-council-2402779-slash-2024-and-2404951-slash-2024) (GOV.UK updates on artificial intelligence, 2026-12-10T16:12:37+00:00)
-- UK: [Bluetongue: moving, freezing and storing germinal product](https://www.gov.uk/guidance/restrictions-on-germinal-product-from-bluetongue-susceptible-animals) (GOV.UK updates on artificial intelligence, 2026-12-10T15:27:36+00:00)
-- UK: [Commercial Innovation Hub](https://www.gov.uk/guidance/commercial-innovation-hub) (GOV.UK updates on artificial intelligence, 2026-12-10T15:26:43+00:00)
-- UK: [Local government reorganisation in Essex, Southend-on-Sea and Thurrock: further representations](https://www.gov.uk/government/calls-for-evidence/local-government-reorganisation-in-essex-southend-on-sea-and-thurrock-further-representations) (GOV.UK updates on artificial intelligence, 2026-12-10T13:18:02+00:00)
-- UK: [Local government reorganisation in Hampshire, Isle of Wight, Portsmouth and Southampton: further representations](https://www.gov.uk/government/calls-for-evidence/local-government-reorganisation-in-hampshire-isle-of-wight-portsmouth-and-southampton-further-representations) (GOV.UK updates on artificial intelligence, 2026-12-10T13:17:34+00:00)
-- UK: [The UK Accelerator welcomes nine innovators to the NATO DIANA 2027 Accelerator Programme](https://www.gov.uk/government/news/the-uk-accelerator-welcomes-nine-innovators-to-the-nato-diana-2027-accelerator-programme) (GOV.UK updates on artificial intelligence, 2026-12-10T12:45:11+00:00)
+- US: [Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States](https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals) (US Federal Register: artificial intelligence, 2026-12-11)
+- US: [Reducing Federal Burden for Head Start Programs](https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs) (US Federal Register: artificial intelligence, 2026-12-11)
+- UK: [Artificial intelligence (AI) and data ethics journal club](https://www.gov.uk/service-manual/communities/artificial-intelligence-ai-and-data-ethics-journal-club) (GOV.UK updates on artificial intelligence, 2026-12-11T18:01:16+00:00)
+- UK: [‘Shameless liar’ who created six false identities and faked cancer jailed for more than 10 years in £2.5 million pub fraud](https://www.gov.uk/government/news/shameless-liar-who-created-six-false-identities-and-faked-cancer-jailed-for-more-than-10-years-in-25-million-pub-fraud) (GOV.UK updates on artificial intelligence, 2026-12-11T17:27:19+00:00)
+- UK: [20th October 2026 Committee on Toxicity Meeting](https://www.gov.uk/government/publications/20th-october-2026-committee-on-toxicity-meeting) (GOV.UK updates on artificial intelligence, 2026-12-11T17:17:29+00:00)
+- UK: [14th India - UK Economic and Financial Dialogue](https://www.gov.uk/government/publications/14th-india-uk-economic-and-financial-dialogue) (GOV.UK updates on artificial intelligence, 2026-12-11T17:15:00+00:00)
+- UK: [Calcidiol](https://www.gov.uk/government/publications/position-statement-on-the-effects-of-calcidiol-in-the-maternal-diet) (GOV.UK updates on artificial intelligence, 2026-12-11T16:39:00+00:00)
+- UK: [DCMS consultations: privacy notice](https://www.gov.uk/government/publications/dcms-consultations-privacy-notice) (GOV.UK updates on artificial intelligence, 2026-12-11T15:57:55+00:00)
+- UK: [Animal and Plant Health Agency privacy notices](https://www.gov.uk/government/publications/animal-and-plant-health-agency-privacy-notices) (GOV.UK updates on artificial intelligence, 2026-12-11T14:35:54+00:00)
+
+## Watched pages that changed
+
+- INT: [regulations.ai global tracker (secondary signal)](https://regulations.ai/) (secondary signal)
 
 ## Documents that could not be fetched
 
@@ -27,13 +30,15 @@
 - unesco-rec: empty response ([link](https://unesdoc.unesco.org/ark:/48223/pf0000381137))
 - un-79-325: empty response ([link](https://docs.un.org/en/A/RES/79/325))
 - iea-energy-ai: HTTP 403 ([link](https://www.iea.org/reports/energy-and-ai))
+- eu-ai-act: empty response ([link](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202401689))
 - us-ca-sb53: HTTP 403 ([link](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53))
-- au-industry-ai: fetch failed ([link](https://www.industry.gov.au/science-technology-and-innovation/technology/artificial-intelligence))
+- au-industry-ai: The operation was aborted due to timeout ([link](https://www.industry.gov.au/science-technology-and-innovation/technology/artificial-intelligence))
 - in-meity: HTTP 403 ([link](https://www.meity.gov.in/))
 - in-pib: HTTP 403 ([link](https://pib.gov.in/allRel.aspx))
 - ch-federal-council: HTTP 404 ([link](https://www.bj.admin.ch/bj/en/home/aktuell/mm.msg-id-104110.html))
+- us-ny-raise: empty response ([link](https://www.nysenate.gov/legislation/bills/2025/S6953))
 - cn-labelling: empty response ([link](https://www.chinalawtranslate.com/en/ai-labeling/))
 - jp-ai-promotion-act: empty response ([link](https://www.japaneselawtranslation.go.jp/en/laws/view/4551))
+- kr-ai-basic-act: empty response ([link](https://elaw.klri.re.kr/eng_service/main.do))
 - in-it-rules-2026: empty response ([link](https://www.meity.gov.in/documents/act-and-policies))
-- sg-agentic: empty response ([link](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches))
 - oecd-dd-guidance: empty response ([link](https://www.oecd.org/en/publications.html))

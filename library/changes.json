@@ -1,14 +1,23 @@
 {
-  "run_at": "2026-12-10T22:52:35.466Z",
+  "run_at": "2026-12-11T23:36:33.443Z",
   "changed": [
     {
-      "id": "uk-aisi",
-      "title": "AI Security Institute",
-      "url": "https://www.gov.uk/government/organisations/ai-security-institute",
-      "jurisdiction": "UK",
+      "id": "un-panel-page",
+      "title": "UN Independent International Scientific Panel on AI",
+      "url": "https://www.un.org/independent-international-scientific-panel-ai/en",
+      "jurisdiction": "INT",
       "priority": "high",
-      "chars_before": 2533,
-      "chars_after": 2557
+      "chars_before": 2710,
+      "chars_after": 2746
+    },
+    {
+      "id": "eu-ai-act-consolidated",
+      "title": "AI Act: Commission regulatory framework page",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "jurisdiction": "EU",
+      "priority": "high",
+      "chars_before": 17786,
+      "chars_after": 17778
     },
     {
       "id": "cn-cac",
@@ -16,8 +25,8 @@
       "url": "https://www.cac.gov.cn/",
       "jurisdiction": "CN",
       "priority": "medium",
-      "chars_before": 5346,
-      "chars_after": 5299
+      "chars_before": 5299,
+      "chars_after": 5278
     },
     {
       "id": "vn-gov",
@@ -25,17 +34,8 @@
       "url": "https://xaydungchinhsach.chinhphu.vn/",
       "jurisdiction": "VN",
       "priority": "low",
-      "chars_before": 29897,
-      "chars_after": 30455
-    },
-    {
-      "id": "ca-legisinfo",
-      "title": "LEGISinfo: Parliament of Canada bills",
-      "url": "https://www.parl.ca/legisinfo/en/bills",
-      "jurisdiction": "CA",
-      "priority": "medium",
-      "chars_before": 55153,
-      "chars_after": 55126
+      "chars_before": 30455,
+      "chars_after": 30873
     },
     {
       "id": "br-pl2338",
@@ -47,22 +47,13 @@
       "chars_after": 230248
     },
     {
-      "id": "ke-ict",
-      "title": "Kenya Ministry of ICT",
-      "url": "https://www.ict.go.ke/",
-      "jurisdiction": "KE",
-      "priority": "low",
-      "chars_before": 3141,
-      "chars_after": 3088
-    },
-    {
-      "id": "eu-ai-act-text",
-      "title": "AI Act full text (reader-friendly)",
-      "url": "https://artificialintelligenceact.eu/the-act/",
+      "id": "eu-ai-office",
+      "title": "European AI Office",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/ai-office",
       "jurisdiction": "EU",
       "priority": "high",
-      "chars_before": 6419,
-      "chars_after": 6395
+      "chars_before": 10037,
+      "chars_after": 10038
     },
     {
       "id": "us-eo-14179",
@@ -72,27 +63,15 @@
       "priority": "high",
       "chars_before": 13782,
       "chars_after": 13782
-    },
-    {
-      "id": "cn-genai-measures",
-      "title": "Interim Measures for the Management of Generative AI Services (English translation)",
-      "url": "https://www.chinalawtranslate.com/en/generative-ai-interim/",
-      "jurisdiction": "CN",
-      "priority": "high",
-      "chars_before": 18862,
-      "chars_after": 18833
-    },
-    {
-      "id": "kr-ai-basic-act",
-      "title": "AI Basic Act (English translation)",
-      "url": "https://elaw.klri.re.kr/eng_service/main.do",
-      "jurisdiction": "KR",
-      "priority": "high",
-      "chars_before": 2193,
-      "chars_after": 2206
     }
   ],
-  "new": [],
+  "new": [
+    {
+      "id": "sg-agentic",
+      "title": "Model AI Governance Framework for Agentic AI",
+      "url": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches"
+    }
+  ],
   "failed": [
     {
       "id": "coe-treaty-page",
@@ -119,6 +98,12 @@
       "error": "HTTP 403"
     },
     {
+      "id": "eu-ai-act",
+      "title": "Regulation (EU) 2024/1689 (AI Act), Official Journal",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202401689",
+      "error": "empty response"
+    },
+    {
       "id": "us-ca-sb53",
       "title": "California SB 53 (Transparency in Frontier AI Act)",
       "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53",
@@ -128,7 +113,7 @@
       "id": "au-industry-ai",
       "title": "Australian Government: Safe and responsible AI",
       "url": "https://www.industry.gov.au/science-technology-and-innovation/technology/artificial-intelligence",
-      "error": "fetch failed"
+      "error": "The operation was aborted due to timeout"
     },
     {
       "id": "in-meity",
@@ -149,6 +134,12 @@
       "error": "HTTP 404"
     },
     {
+      "id": "us-ny-raise",
+      "title": "New York RAISE Act (frontier AI safety)",
+      "url": "https://www.nysenate.gov/legislation/bills/2025/S6953",
+      "error": "empty response"
+    },
+    {
       "id": "cn-labelling",
       "title": "Measures for Labeling AI-Generated Synthetic Content (translation)",
       "url": "https://www.chinalawtranslate.com/en/ai-labeling/",
@@ -161,15 +152,15 @@
       "error": "empty response"
     },
     {
-      "id": "in-it-rules-2026",
-      "title": "IT Rules amendment on synthetically generated information (G.S.R. 120(E))",
-      "url": "https://www.meity.gov.in/documents/act-and-policies",
+      "id": "kr-ai-basic-act",
+      "title": "AI Basic Act (English translation)",
+      "url": "https://elaw.klri.re.kr/eng_service/main.do",
       "error": "empty response"
     },
     {
-      "id": "sg-agentic",
-      "title": "Model AI Governance Framework for Agentic AI",
-      "url": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches",
+      "id": "in-it-rules-2026",
+      "title": "IT Rules amendment on synthetically generated information (G.S.R. 120(E))",
+      "url": "https://www.meity.gov.in/documents/act-and-policies",
       "error": "empty response"
     },
     {

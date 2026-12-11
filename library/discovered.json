@@ -1,78 +1,102 @@
 {
-  "run_at": "2026-12-10T23:03:48.892Z",
+  "run_at": "2026-12-11T23:49:42.948Z",
   "new_items": [
     {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1",
-      "title": "Maternity and neonatal action plan: phase 1",
-      "url": "https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1",
-      "date": "2026-12-10T16:42:03+00:00"
+      "source": "fr-ai",
+      "label": "US Federal Register: artificial intelligence",
+      "jurisdiction": "US",
+      "id": "2026-25225",
+      "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+      "date": "2026-12-11",
+      "extra": "Rule"
+    },
+    {
+      "source": "fr-ai",
+      "label": "US Federal Register: artificial intelligence",
+      "jurisdiction": "US",
+      "id": "2026-25172",
+      "title": "Reducing Federal Burden for Head Start Programs",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs",
+      "date": "2026-12-11",
+      "extra": "Rule"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/employment-tribunal-decisions/ms-l-young-v-manchester-city-council-2402779-slash-2024-and-2404951-slash-2024",
-      "title": "Ms L Young v Manchester City Council: 2402779/2024 and 2404951/2024",
-      "url": "https://www.gov.uk/employment-tribunal-decisions/ms-l-young-v-manchester-city-council-2402779-slash-2024-and-2404951-slash-2024",
-      "date": "2026-12-10T16:12:37+00:00"
+      "id": "https://www.gov.uk/service-manual/communities/artificial-intelligence-ai-and-data-ethics-journal-club",
+      "title": "Artificial intelligence (AI) and data ethics journal club",
+      "url": "https://www.gov.uk/service-manual/communities/artificial-intelligence-ai-and-data-ethics-journal-club",
+      "date": "2026-12-11T18:01:16+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/guidance/restrictions-on-germinal-product-from-bluetongue-susceptible-animals",
-      "title": "Bluetongue: moving, freezing and storing germinal product",
-      "url": "https://www.gov.uk/guidance/restrictions-on-germinal-product-from-bluetongue-susceptible-animals",
-      "date": "2026-12-10T15:27:36+00:00"
+      "id": "https://www.gov.uk/government/news/shameless-liar-who-created-six-false-identities-and-faked-cancer-jailed-for-more-than-10-years-in-25-million-pub-fraud",
+      "title": "‘Shameless liar’ who created six false identities and faked cancer jailed for more than 10 years in £2.5 million pub fraud",
+      "url": "https://www.gov.uk/government/news/shameless-liar-who-created-six-false-identities-and-faked-cancer-jailed-for-more-than-10-years-in-25-million-pub-fraud",
+      "date": "2026-12-11T17:27:19+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/guidance/commercial-innovation-hub",
-      "title": "Commercial Innovation Hub",
-      "url": "https://www.gov.uk/guidance/commercial-innovation-hub",
-      "date": "2026-12-10T15:26:43+00:00"
+      "id": "https://www.gov.uk/government/publications/20th-october-2026-committee-on-toxicity-meeting",
+      "title": "20th October 2026 Committee on Toxicity Meeting",
+      "url": "https://www.gov.uk/government/publications/20th-october-2026-committee-on-toxicity-meeting",
+      "date": "2026-12-11T17:17:29+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/calls-for-evidence/local-government-reorganisation-in-essex-southend-on-sea-and-thurrock-further-representations",
-      "title": "Local government reorganisation in Essex, Southend-on-Sea and Thurrock: further representations",
-      "url": "https://www.gov.uk/government/calls-for-evidence/local-government-reorganisation-in-essex-southend-on-sea-and-thurrock-further-representations",
-      "date": "2026-12-10T13:18:02+00:00"
+      "id": "https://www.gov.uk/government/publications/14th-india-uk-economic-and-financial-dialogue",
+      "title": "14th India - UK Economic and Financial Dialogue",
+      "url": "https://www.gov.uk/government/publications/14th-india-uk-economic-and-financial-dialogue",
+      "date": "2026-12-11T17:15:00+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/calls-for-evidence/local-government-reorganisation-in-hampshire-isle-of-wight-portsmouth-and-southampton-further-representations",
-      "title": "Local government reorganisation in Hampshire, Isle of Wight, Portsmouth and Southampton: further representations",
-      "url": "https://www.gov.uk/government/calls-for-evidence/local-government-reorganisation-in-hampshire-isle-of-wight-portsmouth-and-southampton-further-representations",
-      "date": "2026-12-10T13:17:34+00:00"
+      "id": "https://www.gov.uk/government/publications/position-statement-on-the-effects-of-calcidiol-in-the-maternal-diet",
+      "title": "Calcidiol",
+      "url": "https://www.gov.uk/government/publications/position-statement-on-the-effects-of-calcidiol-in-the-maternal-diet",
+      "date": "2026-12-11T16:39:00+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/news/the-uk-accelerator-welcomes-nine-innovators-to-the-nato-diana-2027-accelerator-programme",
-      "title": "The UK Accelerator welcomes nine innovators to the NATO DIANA 2027 Accelerator Programme",
-      "url": "https://www.gov.uk/government/news/the-uk-accelerator-welcomes-nine-innovators-to-the-nato-diana-2027-accelerator-programme",
-      "date": "2026-12-10T12:45:11+00:00"
+      "id": "https://www.gov.uk/government/publications/dcms-consultations-privacy-notice",
+      "title": "DCMS consultations: privacy notice",
+      "url": "https://www.gov.uk/government/publications/dcms-consultations-privacy-notice",
+      "date": "2026-12-11T15:57:55+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/publications/animal-and-plant-health-agency-privacy-notices",
+      "title": "Animal and Plant Health Agency privacy notices",
+      "url": "https://www.gov.uk/government/publications/animal-and-plant-health-agency-privacy-notices",
+      "date": "2026-12-11T14:35:54+00:00"
     }
   ],
-  "page_changes": [],
+  "page_changes": [
+    {
+      "source": "regulations-ai",
+      "label": "regulations.ai global tracker (secondary signal)",
+      "jurisdiction": "INT",
+      "url": "https://regulations.ai/",
+      "signal": true
+    }
+  ],
   "errors": [
     {
       "source": "coe-ai-news",
-      "error": "HTTP 403"
-    },
-    {
-      "source": "regulations-ai",
       "error": "HTTP 403"
     }
   ]
