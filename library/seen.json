@@ -1,6 +1,8 @@
 {
   "fr-ai": {
     "ids": [
+      "2026-25395",
+      "2026-25385",
       "2026-25225",
       "2026-25172",
       "2026-25000",
@@ -68,7 +70,7 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-11T23:49:42.948Z"
+    "last_checked": "2026-12-12T22:27:39.093Z"
   },
   "uk-bills": {
     "ids": [
@@ -79,7 +81,7 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-11T23:49:42.948Z"
+    "last_checked": "2026-12-12T22:27:39.093Z"
   },
   "govuk-ai": {
     "ids": [
@@ -417,7 +419,7 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-11T23:49:42.948Z"
+    "last_checked": "2026-12-12T22:27:39.093Z"
   },
   "ec-ai-news": {
     "ids": [
@@ -448,13 +450,13 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-11T23:49:42.948Z"
+    "last_checked": "2026-12-12T22:27:39.093Z"
   },
   "oecd-ai-news": {
     "ids": [],
     "page_hash": "3715bb5661e197c4b7035d39cc91e1e7986cec269b8eea1670999ee966ff1b2c",
     "initialised": true,
-    "last_checked": "2026-12-11T23:49:42.948Z"
+    "last_checked": "2026-12-12T22:27:39.093Z"
   },
   "coe-ai-news": {
     "ids": [],
@@ -465,18 +467,18 @@
     "ids": [],
     "page_hash": "c232424ff1b625418fe33a867535c0fdabcbdee7a66fff76844bbbdfa8ac584a",
     "initialised": true,
-    "last_checked": "2026-12-11T23:49:42.948Z"
+    "last_checked": "2026-12-12T22:27:39.093Z"
   },
   "nist-ai-news": {
     "ids": [],
     "page_hash": "6892e42b95b0bf8231588d2bfbf426f1af7e37bc9abc05f3ed381f7513fe8a30",
     "initialised": true,
-    "last_checked": "2026-12-11T23:49:42.948Z"
+    "last_checked": "2026-12-12T22:27:39.093Z"
   },
   "regulations-ai": {
     "ids": [],
     "page_hash": "685b9b2c27667333b260301911c50dca29fe29ac2bd152eaa9c2a9fd06811b4a",
     "initialised": true,
-    "last_checked": "2026-12-11T23:49:42.948Z"
+    "last_checked": "2026-12-12T22:27:39.093Z"
   }
 }

@@ -1,99 +1,28 @@
 {
-  "run_at": "2026-12-11T23:49:42.948Z",
+  "run_at": "2026-12-12T22:27:39.093Z",
   "new_items": [
     {
       "source": "fr-ai",
       "label": "US Federal Register: artificial intelligence",
       "jurisdiction": "US",
-      "id": "2026-25225",
-      "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
-      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
-      "date": "2026-12-11",
-      "extra": "Rule"
+      "id": "2026-25395",
+      "title": "Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap",
+      "date": "2026-12-14",
+      "extra": "Proposed Rule"
     },
     {
       "source": "fr-ai",
       "label": "US Federal Register: artificial intelligence",
       "jurisdiction": "US",
-      "id": "2026-25172",
-      "title": "Reducing Federal Burden for Head Start Programs",
-      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs",
-      "date": "2026-12-11",
-      "extra": "Rule"
-    },
-    {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/service-manual/communities/artificial-intelligence-ai-and-data-ethics-journal-club",
-      "title": "Artificial intelligence (AI) and data ethics journal club",
-      "url": "https://www.gov.uk/service-manual/communities/artificial-intelligence-ai-and-data-ethics-journal-club",
-      "date": "2026-12-11T18:01:16+00:00"
-    },
-    {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/news/shameless-liar-who-created-six-false-identities-and-faked-cancer-jailed-for-more-than-10-years-in-25-million-pub-fraud",
-      "title": "‘Shameless liar’ who created six false identities and faked cancer jailed for more than 10 years in £2.5 million pub fraud",
-      "url": "https://www.gov.uk/government/news/shameless-liar-who-created-six-false-identities-and-faked-cancer-jailed-for-more-than-10-years-in-25-million-pub-fraud",
-      "date": "2026-12-11T17:27:19+00:00"
-    },
-    {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/20th-october-2026-committee-on-toxicity-meeting",
-      "title": "20th October 2026 Committee on Toxicity Meeting",
-      "url": "https://www.gov.uk/government/publications/20th-october-2026-committee-on-toxicity-meeting",
-      "date": "2026-12-11T17:17:29+00:00"
-    },
-    {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/14th-india-uk-economic-and-financial-dialogue",
-      "title": "14th India - UK Economic and Financial Dialogue",
-      "url": "https://www.gov.uk/government/publications/14th-india-uk-economic-and-financial-dialogue",
-      "date": "2026-12-11T17:15:00+00:00"
-    },
-    {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/position-statement-on-the-effects-of-calcidiol-in-the-maternal-diet",
-      "title": "Calcidiol",
-      "url": "https://www.gov.uk/government/publications/position-statement-on-the-effects-of-calcidiol-in-the-maternal-diet",
-      "date": "2026-12-11T16:39:00+00:00"
-    },
-    {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/dcms-consultations-privacy-notice",
-      "title": "DCMS consultations: privacy notice",
-      "url": "https://www.gov.uk/government/publications/dcms-consultations-privacy-notice",
-      "date": "2026-12-11T15:57:55+00:00"
-    },
-    {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/animal-and-plant-health-agency-privacy-notices",
-      "title": "Animal and Plant Health Agency privacy notices",
-      "url": "https://www.gov.uk/government/publications/animal-and-plant-health-agency-privacy-notices",
-      "date": "2026-12-11T14:35:54+00:00"
+      "id": "2026-25385",
+      "title": "NextEra Energy Duane Arnold, LLC; Duane Arnold Energy Center; Environmental Assessment and Finding of No Significant Impact",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25385/nextera-energy-duane-arnold-llc-duane-arnold-energy-center-environmental-assessment-and-finding-of",
+      "date": "2026-12-14",
+      "extra": "Notice"
     }
   ],
-  "page_changes": [
-    {
-      "source": "regulations-ai",
-      "label": "regulations.ai global tracker (secondary signal)",
-      "jurisdiction": "INT",
-      "url": "https://regulations.ai/",
-      "signal": true
-    }
-  ],
+  "page_changes": [],
   "errors": [
     {
       "source": "coe-ai-news",
