@@ -1,14 +1,23 @@
 {
-  "run_at": "2026-12-12T22:16:50.472Z",
+  "run_at": "2026-12-13T21:43:29.016Z",
   "changed": [
+    {
+      "id": "cn-cac",
+      "title": "Cyberspace Administration of China (English site)",
+      "url": "https://www.cac.gov.cn/",
+      "jurisdiction": "CN",
+      "priority": "medium",
+      "chars_before": 5278,
+      "chars_after": 5218
+    },
     {
       "id": "vn-gov",
       "title": "Vietnam Government portal (legal documents)",
       "url": "https://xaydungchinhsach.chinhphu.vn/",
       "jurisdiction": "VN",
       "priority": "low",
-      "chars_before": 30873,
-      "chars_after": 30250
+      "chars_before": 30250,
+      "chars_after": 30651
     },
     {
       "id": "br-pl2338",
@@ -27,25 +36,10 @@
       "priority": "high",
       "chars_before": 13782,
       "chars_after": 13782
-    },
-    {
-      "id": "kr-ai-basic-act",
-      "title": "AI Basic Act (English translation)",
-      "url": "https://elaw.klri.re.kr/eng_service/main.do",
-      "jurisdiction": "KR",
-      "priority": "high",
-      "chars_before": 2206,
-      "chars_after": 2178
     }
   ],
   "new": [],
   "failed": [
-    {
-      "id": "coe-treaty-page",
-      "title": "CETS 225 treaty status page (signatures and ratifications)",
-      "url": "https://www.coe.int/en/web/conventions/full-list?module=treaty-detail&treatynum=225",
-      "error": "HTTP 403"
-    },
     {
       "id": "unesco-rec",
       "title": "UNESCO Recommendation on the Ethics of Artificial Intelligence",
@@ -63,6 +57,18 @@
       "title": "Energy and AI (IEA report on data centre electricity demand)",
       "url": "https://www.iea.org/reports/energy-and-ai",
       "error": "HTTP 403"
+    },
+    {
+      "id": "eu-ai-act",
+      "title": "Regulation (EU) 2024/1689 (AI Act), Official Journal",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202401689",
+      "error": "empty response"
+    },
+    {
+      "id": "eu-eed",
+      "title": "Directive (EU) 2023/1791 Energy Efficiency Directive (data centre reporting)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023L1791",
+      "error": "empty response"
     },
     {
       "id": "us-ca-sb53",
