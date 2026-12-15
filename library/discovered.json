@@ -1,17 +1,78 @@
 {
-  "run_at": "2026-12-13T21:53:18.360Z",
+  "run_at": "2026-12-15T02:03:39.770Z",
   "new_items": [
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/incorporation-and-names",
-      "title": "Incorporation and names",
-      "url": "https://www.gov.uk/government/publications/incorporation-and-names",
-      "date": "2026-12-13T00:01:04+00:00"
+      "id": "https://www.gov.uk/government/consultations/local-transport-authorities-and-the-licensing-of-taxis-and-private-hire-vehicles",
+      "title": "Local transport authorities and the licensing of taxis and private hire vehicles",
+      "url": "https://www.gov.uk/government/consultations/local-transport-authorities-and-the-licensing-of-taxis-and-private-hire-vehicles",
+      "date": "2026-12-15T00:01:07+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/speeches/cds-rusi-lecture-establishing-reality-and-offering-hope",
+      "title": "CDS RUSI Lecture: Establishing reality and offering hope",
+      "url": "https://www.gov.uk/government/speeches/cds-rusi-lecture-establishing-reality-and-offering-hope",
+      "date": "2026-12-14T19:45:43+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/news/learning-lessons-from-international-skills-systems",
+      "title": "Learning lessons from international skills systems",
+      "url": "https://www.gov.uk/government/news/learning-lessons-from-international-skills-systems",
+      "date": "2026-12-14T16:50:40+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/calls-for-evidence/saf-mandate-saf-supply-and-industry-certainty-in-an-evolving-market",
+      "title": "SAF Mandate: SAF supply and industry certainty in an evolving market",
+      "url": "https://www.gov.uk/government/calls-for-evidence/saf-mandate-saf-supply-and-industry-certainty-in-an-evolving-market",
+      "date": "2026-12-14T16:30:03+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/publications/backing-your-business-small-business-plan-one-year-on",
+      "title": "Backing your business: Small Business Plan one year on",
+      "url": "https://www.gov.uk/government/publications/backing-your-business-small-business-plan-one-year-on",
+      "date": "2026-12-14T16:23:04+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/residential-property-tribunal-decisions/flat-2-9-lorne-street-liverpool-l7-0jp-man-slash-00by-slash-hmg-slash-2024-slash-0605",
+      "title": "Flat 2, 9 Lorne Street, Liverpool, L7 0JP - MAN/00BY/HMG/2024/0605",
+      "url": "https://www.gov.uk/residential-property-tribunal-decisions/flat-2-9-lorne-street-liverpool-l7-0jp-man-slash-00by-slash-hmg-slash-2024-slash-0605",
+      "date": "2026-12-14T15:47:18+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/publications/international-approaches-to-addressing-skills-needs",
+      "title": "International approaches to addressing skills needs",
+      "url": "https://www.gov.uk/government/publications/international-approaches-to-addressing-skills-needs",
+      "date": "2026-12-14T15:20:05+00:00"
     }
   ],
   "page_changes": [
+    {
+      "source": "nist-ai-news",
+      "label": "NIST AI news",
+      "jurisdiction": "US",
+      "url": "https://www.nist.gov/artificial-intelligence",
+      "signal": false
+    },
     {
       "source": "regulations-ai",
       "label": "regulations.ai global tracker (secondary signal)",

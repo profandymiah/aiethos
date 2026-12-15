@@ -70,7 +70,7 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-13T21:53:18.360Z"
+    "last_checked": "2026-12-15T02:03:39.770Z"
   },
   "uk-bills": {
     "ids": [
@@ -81,10 +81,20 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-13T21:53:18.360Z"
+    "last_checked": "2026-12-15T02:03:39.770Z"
   },
   "govuk-ai": {
     "ids": [
+      "https://www.gov.uk/government/consultations/local-transport-authorities-and-the-licensing-of-taxis-and-private-hire-vehicles",
+      "https://www.gov.uk/government/speeches/cds-rusi-lecture-establishing-reality-and-offering-hope",
+      "https://www.gov.uk/government/news/learning-lessons-from-international-skills-systems",
+      "https://www.gov.uk/government/calls-for-evidence/saf-mandate-saf-supply-and-industry-certainty-in-an-evolving-market",
+      "https://www.gov.uk/government/publications/backing-your-business-small-business-plan-one-year-on",
+      "https://www.gov.uk/government/publications/tactical-power-challenge",
+      "https://www.gov.uk/residential-property-tribunal-decisions/flat-2-9-lorne-street-liverpool-l7-0jp-man-slash-00by-slash-hmg-slash-2024-slash-0605",
+      "https://www.gov.uk/guidance/changes-to-importing-and-exporting-food-animals-and-plants",
+      "https://www.gov.uk/government/publications/international-approaches-to-addressing-skills-needs",
+      "https://www.gov.uk/government/organisations/food-standards-agency/about/recruitment",
       "https://www.gov.uk/government/publications/incorporation-and-names",
       "https://www.gov.uk/service-manual/communities/artificial-intelligence-ai-and-data-ethics-journal-club",
       "https://www.gov.uk/government/news/shameless-liar-who-created-six-false-identities-and-faked-cancer-jailed-for-more-than-10-years-in-25-million-pub-fraud",
@@ -198,7 +208,6 @@
       "https://www.gov.uk/government/news/uk-creative-businesses-to-benefit-from-funding-package",
       "https://www.gov.uk/government/news/man-arrested-for-waste-dumping-at-notorious-kidlington-site",
       "https://www.gov.uk/government/publications/meeting-minutes-august-2026",
-      "https://www.gov.uk/government/organisations/food-standards-agency/about/recruitment",
       "https://www.gov.uk/government/publications/dptac-main-committee-meeting-minutes",
       "https://www.gov.uk/government/publications/employment-rights-bill-factsheets",
       "https://www.gov.uk/government/publications/updates-to-the-illegal-content-and-protection-of-children-codes-of-practice",
@@ -223,7 +232,6 @@
       "https://www.gov.uk/government/speeches/chief-of-defence-intelligence-speech-at-cambridge-intelligence-seminar-20-november-2026",
       "https://www.gov.uk/service-manual/communities/data-and-artificial-intelligence-ethics-community",
       "https://www.gov.uk/guidance/food-labelling-changes-preparing-your-business",
-      "https://www.gov.uk/guidance/changes-to-importing-and-exporting-food-animals-and-plants",
       "https://www.gov.uk/employment-tribunal-decisions/mr-powell-tait-v-m-power-ltd-2304361-slash-2024",
       "https://www.gov.uk/government/publications/government-response-to-the-independent-review-of-the-criminal-courts",
       "https://www.gov.uk/government/collections/digitising-adult-social-care",
@@ -315,7 +323,6 @@
       "https://www.gov.uk/government/publications/space-to-innovate-delta-drop",
       "https://www.gov.uk/employment-tribunal-decisions/miss-n-ayub-v-northern-care-alliance-nhs-foundation-trust-2412233-slash-2023",
       "https://www.gov.uk/government/publications/chief-medical-officers-annual-report-2026-health-in-rural-areas-and-small-towns",
-      "https://www.gov.uk/government/publications/tactical-power-challenge",
       "https://www.gov.uk/government/statistics/national-survey-of-businesses-wave-1-june-to-august-2026",
       "https://www.gov.uk/government/publications/use-of-force-for-adults-in-detention",
       "https://www.gov.uk/government/publications/department-for-education-non-executive-appointments",
@@ -420,7 +427,7 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-13T21:53:18.360Z"
+    "last_checked": "2026-12-15T02:03:39.770Z"
   },
   "ec-ai-news": {
     "ids": [
@@ -451,13 +458,13 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-13T21:53:18.360Z"
+    "last_checked": "2026-12-15T02:03:39.770Z"
   },
   "oecd-ai-news": {
     "ids": [],
     "page_hash": "3715bb5661e197c4b7035d39cc91e1e7986cec269b8eea1670999ee966ff1b2c",
     "initialised": true,
-    "last_checked": "2026-12-13T21:53:18.360Z"
+    "last_checked": "2026-12-15T02:03:39.770Z"
   },
   "coe-ai-news": {
     "ids": [],
@@ -468,18 +475,18 @@
     "ids": [],
     "page_hash": "c232424ff1b625418fe33a867535c0fdabcbdee7a66fff76844bbbdfa8ac584a",
     "initialised": true,
-    "last_checked": "2026-12-13T21:53:18.360Z"
+    "last_checked": "2026-12-15T02:03:39.770Z"
   },
   "nist-ai-news": {
     "ids": [],
-    "page_hash": "6892e42b95b0bf8231588d2bfbf426f1af7e37bc9abc05f3ed381f7513fe8a30",
+    "page_hash": "d9bdb4a8fe37e631b7bf8177feb39c301dfe1f08f6722e3ae11f23172355a31c",
     "initialised": true,
-    "last_checked": "2026-12-13T21:53:18.360Z"
+    "last_checked": "2026-12-15T02:03:39.770Z"
   },
   "regulations-ai": {
     "ids": [],
-    "page_hash": "47685e08d1c8d00c7a36a091397d2c6e2be14536de7eef5136bbad913387cbc7",
+    "page_hash": "979d77d3528c50801e0a779f23810a43afdd73afbf8b16df89c151cb700d8982",
     "initialised": true,
-    "last_checked": "2026-12-13T21:53:18.360Z"
+    "last_checked": "2026-12-15T02:03:39.770Z"
   }
 }

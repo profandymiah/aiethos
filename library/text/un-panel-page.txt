@@ -45,6 +45,7 @@ Home | Independent International Scientific Panel on AI
  Thematic Briefs » Thematic Brief on AI Agents, Misalignment and the Risk of Losing Human Control 
  Thematic Brief on AI Capacity-Building 
  Thematic Brief on AI and the Environment 
+ Thematic Brief on AI and Children 
 
  Panel Members 
  Timeline 
@@ -65,6 +66,8 @@ Home | Independent International Scientific Panel on AI
 
  Thematic Brief on AI and the Environment 
 
+ Thematic Brief on AI and Children 
+
  Panel Members 
 
  Timeline 
@@ -81,9 +84,9 @@ Home | Independent International Scientific Panel on AI
 
  Latest Releases
 
- Thematic Brief on AI Capacity-Building (22 November) 
+ Thematic Brief on AI and Children (13 December) 
 
- Press Release (November 2026) 
+ Press Release (December 2026) 
 
  Publications
 
@@ -92,6 +95,8 @@ Home | Independent International Scientific Panel on AI
  Thematic Brief on AI Agents, Misalignment and the Risk of Losing Human Control (21 September) 
 
  Thematic Brief on AI Capacity-Building (22 November) 
+
+ Thematic Brief on AI and Children (13 December) 
 
  Established with Resolution A/RES/79/325 on 26 August 2025, the Independent International Scientific Panel on AI serves as the first global scientific body on Artificial Intelligence (AI), bringing together leading experts to assess how AI is transforming our lives.
 
@@ -109,6 +114,7 @@ Home | Independent International Scientific Panel on AI
  Frequently Asked Questions 
  Timeline 
  Resources 
+ Glossary 
 
  Mailing List
 

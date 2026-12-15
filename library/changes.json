@@ -1,14 +1,23 @@
 {
-  "run_at": "2026-12-13T21:43:29.016Z",
+  "run_at": "2026-12-15T01:53:31.424Z",
   "changed": [
+    {
+      "id": "un-panel-page",
+      "title": "UN Independent International Scientific Panel on AI",
+      "url": "https://www.un.org/independent-international-scientific-panel-ai/en",
+      "jurisdiction": "INT",
+      "priority": "high",
+      "chars_before": 2746,
+      "chars_after": 2876
+    },
     {
       "id": "cn-cac",
       "title": "Cyberspace Administration of China (English site)",
       "url": "https://www.cac.gov.cn/",
       "jurisdiction": "CN",
       "priority": "medium",
-      "chars_before": 5278,
-      "chars_after": 5218
+      "chars_before": 5218,
+      "chars_after": 5307
     },
     {
       "id": "vn-gov",
@@ -16,8 +25,17 @@
       "url": "https://xaydungchinhsach.chinhphu.vn/",
       "jurisdiction": "VN",
       "priority": "low",
-      "chars_before": 30250,
-      "chars_after": 30651
+      "chars_before": 30651,
+      "chars_after": 31019
+    },
+    {
+      "id": "ca-legisinfo",
+      "title": "LEGISinfo: Parliament of Canada bills",
+      "url": "https://www.parl.ca/legisinfo/en/bills",
+      "jurisdiction": "CA",
+      "priority": "medium",
+      "chars_before": 55126,
+      "chars_after": 55018
     },
     {
       "id": "br-pl2338",
@@ -29,17 +47,59 @@
       "chars_after": 230248
     },
     {
+      "id": "br-camara",
+      "title": "PL 2338/2023 Chamber of Deputies proceeding",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262",
+      "jurisdiction": "BR",
+      "priority": "medium",
+      "chars_before": 227037,
+      "chars_after": 227569
+    },
+    {
+      "id": "ke-ict",
+      "title": "Kenya Ministry of ICT",
+      "url": "https://www.ict.go.ke/",
+      "jurisdiction": "KE",
+      "priority": "low",
+      "chars_before": 3088,
+      "chars_after": 3067
+    },
+    {
       "id": "us-eo-14179",
       "title": "Executive Order 14179: Removing Barriers to American Leadership in AI",
       "url": "https://www.federalregister.gov/documents/2025/01/31/2025-02172/removing-barriers-to-american-leadership-in-artificial-intelligence",
       "jurisdiction": "US",
       "priority": "high",
       "chars_before": 13782,
-      "chars_after": 13782
+      "chars_after": 1239
+    },
+    {
+      "id": "cn-labelling",
+      "title": "Measures for Labeling AI-Generated Synthetic Content (translation)",
+      "url": "https://www.chinalawtranslate.com/en/ai-labeling/",
+      "jurisdiction": "CN",
+      "priority": "high",
+      "chars_before": 13413,
+      "chars_after": 13118
+    },
+    {
+      "id": "kr-ai-basic-act",
+      "title": "AI Basic Act (English translation)",
+      "url": "https://elaw.klri.re.kr/eng_service/main.do",
+      "jurisdiction": "KR",
+      "priority": "high",
+      "chars_before": 2178,
+      "chars_after": 2178
     }
   ],
   "new": [],
   "failed": [
+    {
+      "id": "coe-treaty-page",
+      "title": "CETS 225 treaty status page (signatures and ratifications)",
+      "url": "https://www.coe.int/en/web/conventions/full-list?module=treaty-detail&treatynum=225",
+      "error": "HTTP 403"
+    },
     {
       "id": "unesco-rec",
       "title": "UNESCO Recommendation on the Ethics of Artificial Intelligence",
@@ -101,15 +161,15 @@
       "error": "HTTP 404"
     },
     {
-      "id": "us-ny-raise",
-      "title": "New York RAISE Act (frontier AI safety)",
-      "url": "https://www.nysenate.gov/legislation/bills/2025/S6953",
+      "id": "us-tx-traiga",
+      "title": "Texas HB 149 (Responsible AI Governance Act)",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB149",
       "error": "empty response"
     },
     {
-      "id": "cn-labelling",
-      "title": "Measures for Labeling AI-Generated Synthetic Content (translation)",
-      "url": "https://www.chinalawtranslate.com/en/ai-labeling/",
+      "id": "us-ny-raise",
+      "title": "New York RAISE Act (frontier AI safety)",
+      "url": "https://www.nysenate.gov/legislation/bills/2025/S6953",
       "error": "empty response"
     },
     {
