@@ -1,6 +1,7 @@
 {
   "fr-ai": {
     "ids": [
+      "2026-25418",
       "2026-25395",
       "2026-25385",
       "2026-25225",
@@ -70,7 +71,7 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-15T02:03:39.770Z"
+    "last_checked": "2026-12-16T02:33:28.691Z"
   },
   "uk-bills": {
     "ids": [
@@ -81,10 +82,20 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-15T02:03:39.770Z"
+    "last_checked": "2026-12-16T02:33:28.691Z"
   },
   "govuk-ai": {
     "ids": [
+      "https://www.gov.uk/government/publications/foreign-influence-registration-scheme-annual-report-2025-to-2026",
+      "https://www.gov.uk/guidance/the-national-security-unit-for-procurement",
+      "https://www.gov.uk/government/organisations/border-force/about/complaints-procedure",
+      "https://www.gov.uk/government/publications/home-office-business-appointment-rules-advice",
+      "https://www.gov.uk/residential-property-tribunal-decisions/282-proton-tower-8-blackwall-way-london-e14-9gp-lon-slash-00bg-slash-mnr-slash-2026-slash-0520",
+      "https://www.gov.uk/guidance/govuk-app-terms-and-conditions",
+      "https://www.gov.uk/government/publications/dsit-business-appointment-rules-advice-2026",
+      "https://www.gov.uk/government/calls-for-evidence/reforming-the-uks-regulatory-framework-for-otc-derivatives-call-for-evidence",
+      "https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-procure-phase",
+      "https://www.gov.uk/government/publications/govuk-chat-privacy-notice",
       "https://www.gov.uk/government/consultations/local-transport-authorities-and-the-licensing-of-taxis-and-private-hire-vehicles",
       "https://www.gov.uk/government/speeches/cds-rusi-lecture-establishing-reality-and-offering-hope",
       "https://www.gov.uk/government/news/learning-lessons-from-international-skills-systems",
@@ -157,7 +168,6 @@
       "https://www.gov.uk/employment-tribunal-decisions/ms-y-jackson-v-london-ambulance-service-nhs-trust-2303840-slash-2024",
       "https://www.gov.uk/employment-tribunal-decisions/ms-j-taylor-v-hm-revenue-and-customs-6009115-slash-2024",
       "https://www.gov.uk/government/speeches/2026-indo-pacific-conference-minister-winterton-keynote-speech",
-      "https://www.gov.uk/guidance/govuk-app-terms-and-conditions",
       "https://www.gov.uk/guidance/agri-tech-crop-scouting-and-monitoring",
       "https://www.gov.uk/guidance/agri-tech-harvesting-and-logistics",
       "https://www.gov.uk/guidance/agri-tech-planting-and-establishment",
@@ -427,7 +437,7 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-15T02:03:39.770Z"
+    "last_checked": "2026-12-16T02:33:28.691Z"
   },
   "ec-ai-news": {
     "ids": [
@@ -458,13 +468,13 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-15T02:03:39.770Z"
+    "last_checked": "2026-12-16T02:33:28.691Z"
   },
   "oecd-ai-news": {
     "ids": [],
     "page_hash": "3715bb5661e197c4b7035d39cc91e1e7986cec269b8eea1670999ee966ff1b2c",
     "initialised": true,
-    "last_checked": "2026-12-15T02:03:39.770Z"
+    "last_checked": "2026-12-16T02:33:28.691Z"
   },
   "coe-ai-news": {
     "ids": [],
@@ -473,20 +483,20 @@
   },
   "un-ai-news": {
     "ids": [],
-    "page_hash": "c232424ff1b625418fe33a867535c0fdabcbdee7a66fff76844bbbdfa8ac584a",
+    "page_hash": "a80cc2ad6950a74c8619b18898e84ac6d799dd925eecb9b6f476d0d2b03fa28d",
     "initialised": true,
-    "last_checked": "2026-12-15T02:03:39.770Z"
+    "last_checked": "2026-12-16T02:33:28.691Z"
   },
   "nist-ai-news": {
     "ids": [],
     "page_hash": "d9bdb4a8fe37e631b7bf8177feb39c301dfe1f08f6722e3ae11f23172355a31c",
     "initialised": true,
-    "last_checked": "2026-12-15T02:03:39.770Z"
+    "last_checked": "2026-12-16T02:33:28.691Z"
   },
   "regulations-ai": {
     "ids": [],
     "page_hash": "979d77d3528c50801e0a779f23810a43afdd73afbf8b16df89c151cb700d8982",
     "initialised": true,
-    "last_checked": "2026-12-15T02:03:39.770Z"
+    "last_checked": "2026-12-16T02:33:28.691Z"
   }
 }

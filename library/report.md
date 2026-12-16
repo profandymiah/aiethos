@@ -1,30 +1,29 @@
 ## Tracked documents that changed
 
-- **un-panel-page** (INT, high): [UN Independent International Scientific Panel on AI](https://www.un.org/independent-international-scientific-panel-ai/en), 2746 to 2876 characters
-- **cn-cac** (CN, medium): [Cyberspace Administration of China (English site)](https://www.cac.gov.cn/), 5218 to 5307 characters
-- **vn-gov** (VN, low): [Vietnam Government portal (legal documents)](https://xaydungchinhsach.chinhphu.vn/), 30651 to 31019 characters
-- **ca-legisinfo** (CA, medium): [LEGISinfo: Parliament of Canada bills](https://www.parl.ca/legisinfo/en/bills), 55126 to 55018 characters
-- **br-pl2338** (BR, high): [PL 2338/2023 (AI Legal Framework): Senate bill page](https://www25.senado.leg.br/web/atividade/materias/-/materia/157233), 230248 to 230248 characters
-- **br-camara** (BR, medium): [PL 2338/2023 Chamber of Deputies proceeding](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262), 227037 to 227569 characters
-- **ke-ict** (KE, low): [Kenya Ministry of ICT](https://www.ict.go.ke/), 3088 to 3067 characters
-- **us-eo-14179** (US, high): [Executive Order 14179: Removing Barriers to American Leadership in AI](https://www.federalregister.gov/documents/2025/01/31/2025-02172/removing-barriers-to-american-leadership-in-artificial-intelligence), 13782 to 1239 characters
-- **cn-labelling** (CN, high): [Measures for Labeling AI-Generated Synthetic Content (translation)](https://www.chinalawtranslate.com/en/ai-labeling/), 13413 to 13118 characters
+- **kr-msit** (KR, high): [AI Basic Act comes into force (MSIT announcement)](https://www.msit.go.kr/eng/bbs/view.do?bbsSeqNo=42&mId=4&mPid=2&nttSeqNo=1214&sCode=eng), 13435 to 13454 characters
+- **cn-cac** (CN, medium): [Cyberspace Administration of China (English site)](https://www.cac.gov.cn/), 5307 to 5251 characters
+- **vn-gov** (VN, low): [Vietnam Government portal (legal documents)](https://xaydungchinhsach.chinhphu.vn/), 31019 to 31506 characters
+- **br-pl2338** (BR, high): [PL 2338/2023 (AI Legal Framework): Senate bill page](https://www25.senado.leg.br/web/atividade/materias/-/materia/157233), 230248 to 230244 characters
+- **br-camara** (BR, medium): [PL 2338/2023 Chamber of Deputies proceeding](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262), 227569 to 228324 characters
+- **us-eo-14179** (US, high): [Executive Order 14179: Removing Barriers to American Leadership in AI](https://www.federalregister.gov/documents/2025/01/31/2025-02172/removing-barriers-to-american-leadership-in-artificial-intelligence), 1239 to 13782 characters
 - **kr-ai-basic-act** (KR, high): [AI Basic Act (English translation)](https://elaw.klri.re.kr/eng_service/main.do), 2178 to 2178 characters
 
 ## New items found
 
-- UK: [Local transport authorities and the licensing of taxis and private hire vehicles](https://www.gov.uk/government/consultations/local-transport-authorities-and-the-licensing-of-taxis-and-private-hire-vehicles) (GOV.UK updates on artificial intelligence, 2026-12-15T00:01:07+00:00)
-- UK: [CDS RUSI Lecture: Establishing reality and offering hope](https://www.gov.uk/government/speeches/cds-rusi-lecture-establishing-reality-and-offering-hope) (GOV.UK updates on artificial intelligence, 2026-12-14T19:45:43+00:00)
-- UK: [Learning lessons from international skills systems](https://www.gov.uk/government/news/learning-lessons-from-international-skills-systems) (GOV.UK updates on artificial intelligence, 2026-12-14T16:50:40+00:00)
-- UK: [SAF Mandate: SAF supply and industry certainty in an evolving market](https://www.gov.uk/government/calls-for-evidence/saf-mandate-saf-supply-and-industry-certainty-in-an-evolving-market) (GOV.UK updates on artificial intelligence, 2026-12-14T16:30:03+00:00)
-- UK: [Backing your business: Small Business Plan one year on](https://www.gov.uk/government/publications/backing-your-business-small-business-plan-one-year-on) (GOV.UK updates on artificial intelligence, 2026-12-14T16:23:04+00:00)
-- UK: [Flat 2, 9 Lorne Street, Liverpool, L7 0JP - MAN/00BY/HMG/2024/0605](https://www.gov.uk/residential-property-tribunal-decisions/flat-2-9-lorne-street-liverpool-l7-0jp-man-slash-00by-slash-hmg-slash-2024-slash-0605) (GOV.UK updates on artificial intelligence, 2026-12-14T15:47:18+00:00)
-- UK: [International approaches to addressing skills needs](https://www.gov.uk/government/publications/international-approaches-to-addressing-skills-needs) (GOV.UK updates on artificial intelligence, 2026-12-14T15:20:05+00:00)
+- US: [Self-Regulatory Organizations; Investors Exchange LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 11.190(g)](https://www.federalregister.gov/documents/2026/12/15/2026-25418/self-regulatory-organizations-investors-exchange-llc-notice-of-filing-and-immediate-effectiveness-of) (US Federal Register: artificial intelligence, 2026-12-15)
+- UK: [Foreign Influence Registration Scheme annual report: 2025 to 2026](https://www.gov.uk/government/publications/foreign-influence-registration-scheme-annual-report-2025-to-2026) (GOV.UK updates on artificial intelligence, 2026-12-15T16:59:37+00:00)
+- UK: [The National Security Unit for Procurement](https://www.gov.uk/guidance/the-national-security-unit-for-procurement) (GOV.UK updates on artificial intelligence, 2026-12-15T16:50:57+00:00)
+- UK: [Complaints procedure - Border Force](https://www.gov.uk/government/organisations/border-force/about/complaints-procedure) (GOV.UK updates on artificial intelligence, 2026-12-15T16:41:11+00:00)
+- UK: [Home Office: business appointment rules advice](https://www.gov.uk/government/publications/home-office-business-appointment-rules-advice) (GOV.UK updates on artificial intelligence, 2026-12-15T16:24:26+00:00)
+- UK: [282 Proton Tower, 8 Blackwall Way, London, E14 9GP: LON/00BG/MNR/2026/0520](https://www.gov.uk/residential-property-tribunal-decisions/282-proton-tower-8-blackwall-way-london-e14-9gp-lon-slash-00bg-slash-mnr-slash-2026-slash-0520) (GOV.UK updates on artificial intelligence, 2026-12-15T16:17:39+00:00)
+- UK: [DSIT: business appointment rules advice 2026](https://www.gov.uk/government/publications/dsit-business-appointment-rules-advice-2026) (GOV.UK updates on artificial intelligence, 2026-12-15T16:00:12+00:00)
+- UK: [Reforming the UK's regulatory framework for OTC derivatives: Call for Evidence](https://www.gov.uk/government/calls-for-evidence/reforming-the-uks-regulatory-framework-for-otc-derivatives-call-for-evidence) (GOV.UK updates on artificial intelligence, 2026-12-15T16:00:12+00:00)
+- UK: [Procurement Act 2023 guidance documents - Procure phase](https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-procure-phase) (GOV.UK updates on artificial intelligence, 2026-12-15T16:00:12+00:00)
+- UK: [GOV.UK Chat: privacy notice](https://www.gov.uk/government/publications/govuk-chat-privacy-notice) (GOV.UK updates on artificial intelligence, 2026-12-15T16:00:11+00:00)
 
 ## Watched pages that changed
 
-- US: [NIST AI news](https://www.nist.gov/artificial-intelligence)
-- INT: [regulations.ai global tracker (secondary signal)](https://regulations.ai/) (secondary signal)
+- INT: [UN AI governance news](https://www.un.org/techenvoy/ai-advisory-body)
 
 ## Documents that could not be fetched
 
@@ -39,7 +38,6 @@
 - in-meity: HTTP 403 ([link](https://www.meity.gov.in/))
 - in-pib: HTTP 403 ([link](https://pib.gov.in/allRel.aspx))
 - ch-federal-council: HTTP 404 ([link](https://www.bj.admin.ch/bj/en/home/aktuell/mm.msg-id-104110.html))
-- us-tx-traiga: empty response ([link](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB149))
 - us-ny-raise: empty response ([link](https://www.nysenate.gov/legislation/bills/2025/S6953))
 - jp-ai-promotion-act: empty response ([link](https://www.japaneselawtranslation.go.jp/en/laws/view/4551))
 - in-it-rules-2026: empty response ([link](https://www.meity.gov.in/documents/act-and-policies))

@@ -1,14 +1,14 @@
 {
-  "run_at": "2026-12-15T01:53:31.424Z",
+  "run_at": "2026-12-16T02:23:24.723Z",
   "changed": [
     {
-      "id": "un-panel-page",
-      "title": "UN Independent International Scientific Panel on AI",
-      "url": "https://www.un.org/independent-international-scientific-panel-ai/en",
-      "jurisdiction": "INT",
+      "id": "kr-msit",
+      "title": "AI Basic Act comes into force (MSIT announcement)",
+      "url": "https://www.msit.go.kr/eng/bbs/view.do?bbsSeqNo=42&mId=4&mPid=2&nttSeqNo=1214&sCode=eng",
+      "jurisdiction": "KR",
       "priority": "high",
-      "chars_before": 2746,
-      "chars_after": 2876
+      "chars_before": 13435,
+      "chars_after": 13454
     },
     {
       "id": "cn-cac",
@@ -16,8 +16,8 @@
       "url": "https://www.cac.gov.cn/",
       "jurisdiction": "CN",
       "priority": "medium",
-      "chars_before": 5218,
-      "chars_after": 5307
+      "chars_before": 5307,
+      "chars_after": 5251
     },
     {
       "id": "vn-gov",
@@ -25,17 +25,8 @@
       "url": "https://xaydungchinhsach.chinhphu.vn/",
       "jurisdiction": "VN",
       "priority": "low",
-      "chars_before": 30651,
-      "chars_after": 31019
-    },
-    {
-      "id": "ca-legisinfo",
-      "title": "LEGISinfo: Parliament of Canada bills",
-      "url": "https://www.parl.ca/legisinfo/en/bills",
-      "jurisdiction": "CA",
-      "priority": "medium",
-      "chars_before": 55126,
-      "chars_after": 55018
+      "chars_before": 31019,
+      "chars_after": 31506
     },
     {
       "id": "br-pl2338",
@@ -44,7 +35,7 @@
       "jurisdiction": "BR",
       "priority": "high",
       "chars_before": 230248,
-      "chars_after": 230248
+      "chars_after": 230244
     },
     {
       "id": "br-camara",
@@ -52,17 +43,8 @@
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262",
       "jurisdiction": "BR",
       "priority": "medium",
-      "chars_before": 227037,
-      "chars_after": 227569
-    },
-    {
-      "id": "ke-ict",
-      "title": "Kenya Ministry of ICT",
-      "url": "https://www.ict.go.ke/",
-      "jurisdiction": "KE",
-      "priority": "low",
-      "chars_before": 3088,
-      "chars_after": 3067
+      "chars_before": 227569,
+      "chars_after": 228324
     },
     {
       "id": "us-eo-14179",
@@ -70,17 +52,8 @@
       "url": "https://www.federalregister.gov/documents/2025/01/31/2025-02172/removing-barriers-to-american-leadership-in-artificial-intelligence",
       "jurisdiction": "US",
       "priority": "high",
-      "chars_before": 13782,
-      "chars_after": 1239
-    },
-    {
-      "id": "cn-labelling",
-      "title": "Measures for Labeling AI-Generated Synthetic Content (translation)",
-      "url": "https://www.chinalawtranslate.com/en/ai-labeling/",
-      "jurisdiction": "CN",
-      "priority": "high",
-      "chars_before": 13413,
-      "chars_after": 13118
+      "chars_before": 1239,
+      "chars_after": 13782
     },
     {
       "id": "kr-ai-basic-act",
@@ -159,12 +132,6 @@
       "title": "Federal Council: AI regulatory approach",
       "url": "https://www.bj.admin.ch/bj/en/home/aktuell/mm.msg-id-104110.html",
       "error": "HTTP 404"
-    },
-    {
-      "id": "us-tx-traiga",
-      "title": "Texas HB 149 (Responsible AI Governance Act)",
-      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB149",
-      "error": "empty response"
     },
     {
       "id": "us-ny-raise",

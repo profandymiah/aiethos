@@ -1,84 +1,105 @@
 {
-  "run_at": "2026-12-15T02:03:39.770Z",
+  "run_at": "2026-12-16T02:33:28.691Z",
   "new_items": [
     {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/consultations/local-transport-authorities-and-the-licensing-of-taxis-and-private-hire-vehicles",
-      "title": "Local transport authorities and the licensing of taxis and private hire vehicles",
-      "url": "https://www.gov.uk/government/consultations/local-transport-authorities-and-the-licensing-of-taxis-and-private-hire-vehicles",
-      "date": "2026-12-15T00:01:07+00:00"
+      "source": "fr-ai",
+      "label": "US Federal Register: artificial intelligence",
+      "jurisdiction": "US",
+      "id": "2026-25418",
+      "title": "Self-Regulatory Organizations; Investors Exchange LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 11.190(g)",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25418/self-regulatory-organizations-investors-exchange-llc-notice-of-filing-and-immediate-effectiveness-of",
+      "date": "2026-12-15",
+      "extra": "Notice"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/speeches/cds-rusi-lecture-establishing-reality-and-offering-hope",
-      "title": "CDS RUSI Lecture: Establishing reality and offering hope",
-      "url": "https://www.gov.uk/government/speeches/cds-rusi-lecture-establishing-reality-and-offering-hope",
-      "date": "2026-12-14T19:45:43+00:00"
+      "id": "https://www.gov.uk/government/publications/foreign-influence-registration-scheme-annual-report-2025-to-2026",
+      "title": "Foreign Influence Registration Scheme annual report: 2025 to 2026",
+      "url": "https://www.gov.uk/government/publications/foreign-influence-registration-scheme-annual-report-2025-to-2026",
+      "date": "2026-12-15T16:59:37+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/news/learning-lessons-from-international-skills-systems",
-      "title": "Learning lessons from international skills systems",
-      "url": "https://www.gov.uk/government/news/learning-lessons-from-international-skills-systems",
-      "date": "2026-12-14T16:50:40+00:00"
+      "id": "https://www.gov.uk/guidance/the-national-security-unit-for-procurement",
+      "title": "The National Security Unit for Procurement",
+      "url": "https://www.gov.uk/guidance/the-national-security-unit-for-procurement",
+      "date": "2026-12-15T16:50:57+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/calls-for-evidence/saf-mandate-saf-supply-and-industry-certainty-in-an-evolving-market",
-      "title": "SAF Mandate: SAF supply and industry certainty in an evolving market",
-      "url": "https://www.gov.uk/government/calls-for-evidence/saf-mandate-saf-supply-and-industry-certainty-in-an-evolving-market",
-      "date": "2026-12-14T16:30:03+00:00"
+      "id": "https://www.gov.uk/government/organisations/border-force/about/complaints-procedure",
+      "title": "Complaints procedure - Border Force",
+      "url": "https://www.gov.uk/government/organisations/border-force/about/complaints-procedure",
+      "date": "2026-12-15T16:41:11+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/backing-your-business-small-business-plan-one-year-on",
-      "title": "Backing your business: Small Business Plan one year on",
-      "url": "https://www.gov.uk/government/publications/backing-your-business-small-business-plan-one-year-on",
-      "date": "2026-12-14T16:23:04+00:00"
+      "id": "https://www.gov.uk/government/publications/home-office-business-appointment-rules-advice",
+      "title": "Home Office: business appointment rules advice",
+      "url": "https://www.gov.uk/government/publications/home-office-business-appointment-rules-advice",
+      "date": "2026-12-15T16:24:26+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/residential-property-tribunal-decisions/flat-2-9-lorne-street-liverpool-l7-0jp-man-slash-00by-slash-hmg-slash-2024-slash-0605",
-      "title": "Flat 2, 9 Lorne Street, Liverpool, L7 0JP - MAN/00BY/HMG/2024/0605",
-      "url": "https://www.gov.uk/residential-property-tribunal-decisions/flat-2-9-lorne-street-liverpool-l7-0jp-man-slash-00by-slash-hmg-slash-2024-slash-0605",
-      "date": "2026-12-14T15:47:18+00:00"
+      "id": "https://www.gov.uk/residential-property-tribunal-decisions/282-proton-tower-8-blackwall-way-london-e14-9gp-lon-slash-00bg-slash-mnr-slash-2026-slash-0520",
+      "title": "282 Proton Tower, 8 Blackwall Way, London, E14 9GP: LON/00BG/MNR/2026/0520",
+      "url": "https://www.gov.uk/residential-property-tribunal-decisions/282-proton-tower-8-blackwall-way-london-e14-9gp-lon-slash-00bg-slash-mnr-slash-2026-slash-0520",
+      "date": "2026-12-15T16:17:39+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/international-approaches-to-addressing-skills-needs",
-      "title": "International approaches to addressing skills needs",
-      "url": "https://www.gov.uk/government/publications/international-approaches-to-addressing-skills-needs",
-      "date": "2026-12-14T15:20:05+00:00"
+      "id": "https://www.gov.uk/government/publications/dsit-business-appointment-rules-advice-2026",
+      "title": "DSIT: business appointment rules advice 2026",
+      "url": "https://www.gov.uk/government/publications/dsit-business-appointment-rules-advice-2026",
+      "date": "2026-12-15T16:00:12+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/calls-for-evidence/reforming-the-uks-regulatory-framework-for-otc-derivatives-call-for-evidence",
+      "title": "Reforming the UK's regulatory framework for OTC derivatives: Call for Evidence",
+      "url": "https://www.gov.uk/government/calls-for-evidence/reforming-the-uks-regulatory-framework-for-otc-derivatives-call-for-evidence",
+      "date": "2026-12-15T16:00:12+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-procure-phase",
+      "title": "Procurement Act 2023 guidance documents - Procure phase",
+      "url": "https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-procure-phase",
+      "date": "2026-12-15T16:00:12+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/publications/govuk-chat-privacy-notice",
+      "title": "GOV.UK Chat: privacy notice",
+      "url": "https://www.gov.uk/government/publications/govuk-chat-privacy-notice",
+      "date": "2026-12-15T16:00:11+00:00"
     }
   ],
   "page_changes": [
     {
-      "source": "nist-ai-news",
-      "label": "NIST AI news",
-      "jurisdiction": "US",
-      "url": "https://www.nist.gov/artificial-intelligence",
-      "signal": false
-    },
-    {
-      "source": "regulations-ai",
-      "label": "regulations.ai global tracker (secondary signal)",
+      "source": "un-ai-news",
+      "label": "UN AI governance news",
       "jurisdiction": "INT",
-      "url": "https://regulations.ai/",
-      "signal": true
+      "url": "https://www.un.org/techenvoy/ai-advisory-body",
+      "signal": false
     }
   ],
   "errors": [

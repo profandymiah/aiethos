@@ -839,7 +839,7 @@ Portal da Câmara dos Deputados
  ( 0 )
 
  Emendas ao Projeto 
- ( 0 )
+ ( 5 )
 
  Emendas ao Substitutivo 
  ( 0 )
@@ -858,7 +858,7 @@ Portal da Câmara dos Deputados
  Redação Final 
 
  Mensagens, Ofícios e Requerimentos 
- ( 170 )
+ ( 183 )
 
  Relatório de conferência de assinaturas 
 
@@ -868,13 +868,13 @@ Portal da Câmara dos Deputados
  Plen&aacute;rio 
 
  Requerimentos
- Procedimentais ( 0 )
+ Procedimentais ( 11 )
 
  Destaques
  e Emendas Aglutinativas ( 0 )
 
  Oradores Inscritos 
- ( 2 )
+ ( 13 )
 
  Pareceres
  Aprovados ou Pendentes de Aprova&ccedil;&atilde;o 
@@ -2449,6 +2449,28 @@ Portal da Câmara dos Deputados
 
  Matéria não apreciada em face do encerramento da Ordem do Dia.
 
+ 15/12/2026 
+
+ Mesa Diretora ( MESA )
+
+ Apresentação do REQ n. 4686/2026 (Requerimento de Desapensação), pela Deputada Laura Carneiro (PSD/RJ), que "Requer a desapensação dos PL nº Lei nº 3.967 ao PL nº 2.338 de 2023".
+
+ Inteiro teor
+
+ Apresentação do REQ n. 4689/2026 (Requerimento de Urgência (Art. 155 do RICD)), pelo Deputado Rodrigo Gambale (PODE/SP), que "Requer regime de urgência na apreciação do PL 2338/2023".
+
+ Inteiro teor
+
+ 15/12/2026 
+
+ Plenário ( PLEN )
+
+ -
+
+ 11:00 Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)
+
+ Matéria não apreciada em face do encerramento da Sessão.
+
  Vers&otilde;es
  para impress&atilde;o 
 
@@ -2483,6 +2505,18 @@ Portal da Câmara dos Deputados
  mais notícias 
 
  Sessões e Reuniões
+
+ 15/12/2026 - 11h00 
+
+ Plenário
+
+ Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)
+
+ Áudio 
+
+ Vídeo 
+
+ Detalhes 
 
  14/12/2026 - 18h00 
 
