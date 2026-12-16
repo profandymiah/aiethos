@@ -160,7 +160,7 @@ All
  20 results 
 
  At consideration in committee in the Senate
- 18 results 
+ 16 results 
 
  At report stage in the House of Commons
  7 results 
@@ -178,7 +178,7 @@ All
  4 results 
 
  At third reading in the Senate
- 3 results 
+ 4 results 
 
  Awaiting royal assent
  8 results 
@@ -199,7 +199,7 @@ All
  34 results 
 
  Senate bill awaiting first reading in the House of Commons
- 5 results 
+ 6 results 
 
  From date 
 
@@ -853,10 +853,10 @@ All
  An Act to modernize certain regulatory and administrative processes
 
  Current status 
- At third reading in the Senate 
+ Senate bill awaiting first reading in the House of Commons 
 
  Last major stage completed 
- Second reading in the Senate 
+ Third reading in the Senate 
 
  S-8
 
@@ -1991,11 +1991,11 @@ All
 
  Current status
 
- At third reading in the Senate
+ Senate bill awaiting first reading in the House of Commons
 
  Latest activity
 
- Committee report adopted on December 14, 2026 (Senate)
+ Third reading on December 15, 2026 (Senate)
 
  S-8
 

@@ -10,7 +10,7 @@ Extracted text of tracked documents. Search with `grep -ril "term" library/text`
 | [unesco-rec](text/unesco-rec.txt) | INT | UNESCO Recommendation on the Ethics of Artificial Intelligence | 2026-12-16 | 2026-10-25 | 0 |
 | [un-79-325](text/un-79-325.txt) | INT | UN General Assembly Resolution A/RES/79/325 (Scientific Panel and Global Dialogue) | 2026-12-16 | 2026-10-25 | 102 |
 | [un-gdc](text/un-gdc.txt) | INT | Global Digital Compact (A/RES/79/1 Annex I) | 2026-12-16 | 2026-10-25 | 62167 |
-| [un-panel-page](text/un-panel-page.txt) | INT | UN Independent International Scientific Panel on AI | 2026-12-16 | 2026-12-15 | 2876 |
+| [un-panel-page](text/un-panel-page.txt) | INT | UN Independent International Scientific Panel on AI | 2026-12-16 | 2026-12-16 | 2344 |
 | [un-dialogue-page](text/un-dialogue-page.txt) | INT | UN Global Dialogue on AI Governance | 2026-12-16 | 2026-11-14 | 4043 |
 | [bletchley](text/bletchley.txt) | INT | Bletchley Declaration (AI Safety Summit 2023) | 2026-12-16 | 2026-11-25 | 10700 |
 | [iea-energy-ai](text/iea-energy-ai.txt) | INT | Energy and AI (IEA report on data centre electricity demand) | 2026-12-16 |  | ERROR |
@@ -36,12 +36,12 @@ Extracted text of tracked documents. Search with `grep -ril "term" library/text`
 | [au-industry-ai](text/au-industry-ai.txt) | AU | Australian Government: Safe and responsible AI | 2026-12-16 |  | ERROR |
 | [in-meity](text/in-meity.txt) | IN | MeitY: Artificial Intelligence portal | 2026-12-16 |  | ERROR |
 | [in-pib](text/in-pib.txt) | IN | PIB press releases on AI (watch page) | 2026-12-16 |  | ERROR |
-| [cn-cac](text/cn-cac.txt) | CN | Cyberspace Administration of China (English site) | 2026-12-16 | 2026-12-16 | 5251 |
-| [vn-gov](text/vn-gov.txt) | VN | Vietnam Government portal (legal documents) | 2026-12-16 | 2026-12-16 | 31506 |
+| [cn-cac](text/cn-cac.txt) | CN | Cyberspace Administration of China (English site) | 2026-12-16 | 2026-12-16 | 5242 |
+| [vn-gov](text/vn-gov.txt) | VN | Vietnam Government portal (legal documents) | 2026-12-16 | 2026-12-16 | 29439 |
 | [ca-voluntary-code](text/ca-voluntary-code.txt) | CA | Voluntary Code of Conduct on Advanced Generative AI | 2026-12-16 | 2026-10-25 | 10054 |
-| [ca-legisinfo](text/ca-legisinfo.txt) | CA | LEGISinfo: Parliament of Canada bills | 2026-12-16 | 2026-12-15 | 55018 |
+| [ca-legisinfo](text/ca-legisinfo.txt) | CA | LEGISinfo: Parliament of Canada bills | 2026-12-16 | 2026-12-16 | 55062 |
 | [br-pl2338](text/br-pl2338.txt) | BR | PL 2338/2023 (AI Legal Framework): Senate bill page | 2026-12-16 | 2026-12-16 | 230244 |
-| [br-camara](text/br-camara.txt) | BR | PL 2338/2023 Chamber of Deputies proceeding | 2026-12-16 | 2026-12-16 | 228324 |
+| [br-camara](text/br-camara.txt) | BR | PL 2338/2023 Chamber of Deputies proceeding | 2026-12-16 | 2026-12-16 | 229408 |
 | [ae-uae-ai](text/ae-uae-ai.txt) | AE | UAE Government portal: Artificial Intelligence | 2026-12-16 | 2026-11-23 | 759 |
 | [ke-ict](text/ke-ict.txt) | KE | Kenya Ministry of ICT | 2026-12-16 | 2026-12-15 | 3067 |
 | [ch-federal-council](text/ch-federal-council.txt) | CH | Federal Council: AI regulatory approach | 2026-12-16 |  | ERROR |
@@ -51,7 +51,7 @@ Extracted text of tracked documents. Search with `grep -ril "term" library/text`
 | [eu-ai-office](text/eu-ai-office.txt) | EU | European AI Office | 2026-12-16 | 2026-12-11 | 10038 |
 | [uk-pro-innovation-response](text/uk-pro-innovation-response.txt) | UK | A pro-innovation approach to AI regulation: government response | 2026-12-16 | 2026-10-25 | 292257 |
 | [uk-ai-playbook](text/uk-ai-playbook.txt) | UK | Artificial Intelligence Playbook for the UK Government | 2026-12-16 | 2026-10-25 | 3152 |
-| [us-eo-14179](text/us-eo-14179.txt) | US | Executive Order 14179: Removing Barriers to American Leadership in AI | 2026-12-16 | 2026-12-16 | 13782 |
+| [us-eo-14179](text/us-eo-14179.txt) | US | Executive Order 14179: Removing Barriers to American Leadership in AI | 2026-12-16 | 2026-12-16 | 13783 |
 | [us-omb-m2521](text/us-omb-m2521.txt) | US | OMB Memorandum M-25-21: Accelerating Federal Use of AI | 2026-12-16 | 2026-10-25 | 72381 |
 | [us-ca-ccpa-adm](text/us-ca-ccpa-adm.txt) | US | California CPPA automated decision-making technology regulations | 2026-12-16 | 2026-12-05 | 3175 |
 | [us-tx-traiga](text/us-tx-traiga.txt) | US | Texas HB 149 (Responsible AI Governance Act) | 2026-12-16 | 2026-10-25 | 5900 |
@@ -59,7 +59,7 @@ Extracted text of tracked documents. Search with `grep -ril "term" library/text`
 | [cn-genai-measures](text/cn-genai-measures.txt) | CN | Interim Measures for the Management of Generative AI Services (English translation) | 2026-12-16 | 2026-12-10 | 18833 |
 | [cn-labelling](text/cn-labelling.txt) | CN | Measures for Labeling AI-Generated Synthetic Content (translation) | 2026-12-16 | 2026-12-15 | 13118 |
 | [jp-ai-promotion-act](text/jp-ai-promotion-act.txt) | JP | AI Promotion Act (English translation) | 2026-12-16 | 2026-11-28 | 1686 |
-| [kr-ai-basic-act](text/kr-ai-basic-act.txt) | KR | AI Basic Act (English translation) | 2026-12-16 | 2026-12-16 | 2178 |
+| [kr-ai-basic-act](text/kr-ai-basic-act.txt) | KR | AI Basic Act (English translation) | 2026-12-16 | 2026-12-16 | 2128 |
 | [in-it-rules-2026](text/in-it-rules-2026.txt) | IN | IT Rules amendment on synthetically generated information (G.S.R. 120(E)) | 2026-12-16 |  | ERROR |
 | [sg-agentic](text/sg-agentic.txt) | SG | Model AI Governance Framework for Agentic AI | 2026-12-16 | 2026-12-11 | 6094 |
 | [g7-hiroshima](text/g7-hiroshima.txt) | INT | Hiroshima Process International Code of Conduct for Advanced AI Systems | 2026-12-16 | 2026-12-08 | 1983 |

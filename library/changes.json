@@ -1,14 +1,14 @@
 {
-  "run_at": "2026-12-16T02:23:24.723Z",
+  "run_at": "2026-12-16T17:17:49.216Z",
   "changed": [
     {
-      "id": "kr-msit",
-      "title": "AI Basic Act comes into force (MSIT announcement)",
-      "url": "https://www.msit.go.kr/eng/bbs/view.do?bbsSeqNo=42&mId=4&mPid=2&nttSeqNo=1214&sCode=eng",
-      "jurisdiction": "KR",
+      "id": "un-panel-page",
+      "title": "UN Independent International Scientific Panel on AI",
+      "url": "https://www.un.org/independent-international-scientific-panel-ai/en",
+      "jurisdiction": "INT",
       "priority": "high",
-      "chars_before": 13435,
-      "chars_after": 13454
+      "chars_before": 2876,
+      "chars_after": 2344
     },
     {
       "id": "cn-cac",
@@ -16,8 +16,8 @@
       "url": "https://www.cac.gov.cn/",
       "jurisdiction": "CN",
       "priority": "medium",
-      "chars_before": 5307,
-      "chars_after": 5251
+      "chars_before": 5251,
+      "chars_after": 5242
     },
     {
       "id": "vn-gov",
@@ -25,8 +25,17 @@
       "url": "https://xaydungchinhsach.chinhphu.vn/",
       "jurisdiction": "VN",
       "priority": "low",
-      "chars_before": 31019,
-      "chars_after": 31506
+      "chars_before": 31506,
+      "chars_after": 29439
+    },
+    {
+      "id": "ca-legisinfo",
+      "title": "LEGISinfo: Parliament of Canada bills",
+      "url": "https://www.parl.ca/legisinfo/en/bills",
+      "jurisdiction": "CA",
+      "priority": "medium",
+      "chars_before": 55018,
+      "chars_after": 55062
     },
     {
       "id": "br-pl2338",
@@ -34,7 +43,7 @@
       "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/157233",
       "jurisdiction": "BR",
       "priority": "high",
-      "chars_before": 230248,
+      "chars_before": 230244,
       "chars_after": 230244
     },
     {
@@ -43,8 +52,8 @@
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262",
       "jurisdiction": "BR",
       "priority": "medium",
-      "chars_before": 227569,
-      "chars_after": 228324
+      "chars_before": 228324,
+      "chars_after": 229408
     },
     {
       "id": "us-eo-14179",
@@ -52,8 +61,8 @@
       "url": "https://www.federalregister.gov/documents/2025/01/31/2025-02172/removing-barriers-to-american-leadership-in-artificial-intelligence",
       "jurisdiction": "US",
       "priority": "high",
-      "chars_before": 1239,
-      "chars_after": 13782
+      "chars_before": 13782,
+      "chars_after": 13783
     },
     {
       "id": "kr-ai-basic-act",
@@ -62,7 +71,7 @@
       "jurisdiction": "KR",
       "priority": "high",
       "chars_before": 2178,
-      "chars_after": 2178
+      "chars_after": 2128
     }
   ],
   "new": [],
@@ -113,7 +122,7 @@
       "id": "au-industry-ai",
       "title": "Australian Government: Safe and responsible AI",
       "url": "https://www.industry.gov.au/science-technology-and-innovation/technology/artificial-intelligence",
-      "error": "HTTP 403"
+      "error": "The operation was aborted due to timeout"
     },
     {
       "id": "in-meity",
@@ -134,9 +143,9 @@
       "error": "HTTP 404"
     },
     {
-      "id": "us-ny-raise",
-      "title": "New York RAISE Act (frontier AI safety)",
-      "url": "https://www.nysenate.gov/legislation/bills/2025/S6953",
+      "id": "cn-labelling",
+      "title": "Measures for Labeling AI-Generated Synthetic Content (translation)",
+      "url": "https://www.chinalawtranslate.com/en/ai-labeling/",
       "error": "empty response"
     },
     {

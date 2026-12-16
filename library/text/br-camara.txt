@@ -61,7 +61,7 @@ Portal da Câmara dos Deputados
  Projeto de Lei 
 
  Situa&ccedil;&atilde;o: 
- Aguardando Parecer do(a) Relator(a) na Comissão Especial sobre Inteligência Artificial (PL 2338/23) (PL233823) 
+ Aguardando Parecer do(a) Relator(a) na Comissão Especial destinada a proferir parecer ao Projeto de Lei nº 2338, de 2023, do Senado Federal, que "dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana" (PL233823); Pronta para Pauta no Plenário (PLEN) 
 
  Identifica&ccedil;&atilde;o da
  Proposi&ccedil;&atilde;o 
@@ -88,7 +88,7 @@ Portal da Câmara dos Deputados
  Proposição Sujeita à Apreciação do Plenário
 
  Regime de Tramita&ccedil;&atilde;o 
- Prioridade (Art. 151, II, RICD)
+ Urgência (Art. 155, RICD)
 
  Despacho atual: 
 
@@ -839,7 +839,7 @@ Portal da Câmara dos Deputados
  ( 0 )
 
  Emendas ao Projeto 
- ( 5 )
+ ( 8 )
 
  Emendas ao Substitutivo 
  ( 0 )
@@ -858,7 +858,7 @@ Portal da Câmara dos Deputados
  Redação Final 
 
  Mensagens, Ofícios e Requerimentos 
- ( 183 )
+ ( 189 )
 
  Relatório de conferência de assinaturas 
 
@@ -2471,6 +2471,22 @@ Portal da Câmara dos Deputados
 
  Matéria não apreciada em face do encerramento da Sessão.
 
+ 16/12/2026 
+
+ Plenário ( PLEN )
+
+ Aprovado o requerimento nº 4689/2026, Do Sr. Rodrigo Gambale, que solicita urgência (art. 155) para o PL 2338/2023.
+
+ Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 4689/2026.
+
+ Aprovado o requerimento nº 4689/2026, Do Sr. Rodrigo Gambale, que solicita urgência (art. 155) para o PL 2338/2023.
+
+ Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 4689/2026.
+
+ Aprovado o requerimento nº 4689/2026, Do Sr. Rodrigo Gambale, que solicita urgência (art. 155) para o PL 2338/2023.
+
+ Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 4689/2026.
+
  Vers&otilde;es
  para impress&atilde;o 
 
@@ -2490,6 +2506,10 @@ Portal da Câmara dos Deputados
 
  Notícias
 
+ 15/12/2026 
+
+ Debatedores alertam para impacto da inteligência artificial em quase 14 milhões de empregos e cobram regulação 
+
  12/08/2026 
 
  Debatedores discutem projeto de fomento à economia digital 
@@ -2498,13 +2518,21 @@ Portal da Câmara dos Deputados
 
  Especialistas defendem Cide para empresas de tecnologia sem substituir a remuneração de direitos autorais 
 
- 24/03/2026 
-
- Indústria lista prioridades legislativas do setor para 2026 
-
  mais notícias 
 
  Sessões e Reuniões
+
+ 16/12/2026 - 12h00 
+
+ Plenário
+
+ Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)
+
+ Áudio 
+
+ Vídeo 
+
+ Detalhes 
 
  15/12/2026 - 11h00 
 

@@ -1,96 +1,114 @@
 {
-  "run_at": "2026-12-16T02:33:28.691Z",
+  "run_at": "2026-12-16T17:29:53.357Z",
   "new_items": [
     {
       "source": "fr-ai",
       "label": "US Federal Register: artificial intelligence",
       "jurisdiction": "US",
-      "id": "2026-25418",
-      "title": "Self-Regulatory Organizations; Investors Exchange LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 11.190(g)",
-      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25418/self-regulatory-organizations-investors-exchange-llc-notice-of-filing-and-immediate-effectiveness-of",
-      "date": "2026-12-15",
+      "id": "2026-25617",
+      "title": "Notice of Public Meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights",
+      "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25617/notice-of-public-meetings-of-the-maryland-advisory-committee-to-the-us-commission-on-civil-rights",
+      "date": "2026-12-16",
       "extra": "Notice"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/foreign-influence-registration-scheme-annual-report-2025-to-2026",
-      "title": "Foreign Influence Registration Scheme annual report: 2025 to 2026",
-      "url": "https://www.gov.uk/government/publications/foreign-influence-registration-scheme-annual-report-2025-to-2026",
-      "date": "2026-12-15T16:59:37+00:00"
+      "id": "https://www.gov.uk/government/consultations/home-energy-model-energy-performance-certificates",
+      "title": "Home Energy Model: Energy Performance Certificates",
+      "url": "https://www.gov.uk/government/consultations/home-energy-model-energy-performance-certificates",
+      "date": "2026-12-16T16:40:07+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/guidance/the-national-security-unit-for-procurement",
-      "title": "The National Security Unit for Procurement",
-      "url": "https://www.gov.uk/guidance/the-national-security-unit-for-procurement",
-      "date": "2026-12-15T16:50:57+00:00"
+      "id": "https://www.gov.uk/government/consultations/reforms-to-the-energy-performance-of-buildings-regime",
+      "title": "Reforms to the Energy Performance of Buildings regime",
+      "url": "https://www.gov.uk/government/consultations/reforms-to-the-energy-performance-of-buildings-regime",
+      "date": "2026-12-16T16:00:01+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/organisations/border-force/about/complaints-procedure",
-      "title": "Complaints procedure - Border Force",
-      "url": "https://www.gov.uk/government/organisations/border-force/about/complaints-procedure",
-      "date": "2026-12-15T16:41:11+00:00"
+      "id": "https://www.gov.uk/government/consultations/heat-network-technical-standards",
+      "title": "Heat network technical standards",
+      "url": "https://www.gov.uk/government/consultations/heat-network-technical-standards",
+      "date": "2026-12-16T16:00:01+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/home-office-business-appointment-rules-advice",
-      "title": "Home Office: business appointment rules advice",
-      "url": "https://www.gov.uk/government/publications/home-office-business-appointment-rules-advice",
-      "date": "2026-12-15T16:24:26+00:00"
+      "id": "https://www.gov.uk/government/publications/withdrawal-agreement-joint-committee-annual-report-2025",
+      "title": "Withdrawal Agreement Joint Committee annual report 2025",
+      "url": "https://www.gov.uk/government/publications/withdrawal-agreement-joint-committee-annual-report-2025",
+      "date": "2026-12-16T16:00:01+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/residential-property-tribunal-decisions/282-proton-tower-8-blackwall-way-london-e14-9gp-lon-slash-00bg-slash-mnr-slash-2026-slash-0520",
-      "title": "282 Proton Tower, 8 Blackwall Way, London, E14 9GP: LON/00BG/MNR/2026/0520",
-      "url": "https://www.gov.uk/residential-property-tribunal-decisions/282-proton-tower-8-blackwall-way-london-e14-9gp-lon-slash-00bg-slash-mnr-slash-2026-slash-0520",
-      "date": "2026-12-15T16:17:39+00:00"
+      "id": "https://www.gov.uk/government/publications/adult-social-care-priorities-for-local-authorities-2027-to-2028",
+      "title": "Adult social care priorities for local authorities: 2027 to 2028",
+      "url": "https://www.gov.uk/government/publications/adult-social-care-priorities-for-local-authorities-2027-to-2028",
+      "date": "2026-12-16T15:41:52+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/dsit-business-appointment-rules-advice-2026",
-      "title": "DSIT: business appointment rules advice 2026",
-      "url": "https://www.gov.uk/government/publications/dsit-business-appointment-rules-advice-2026",
-      "date": "2026-12-15T16:00:12+00:00"
+      "id": "https://www.gov.uk/government/publications/national-non-domestic-rates-return-nndr1",
+      "title": "National non-domestic rates return (NNDR1)",
+      "url": "https://www.gov.uk/government/publications/national-non-domestic-rates-return-nndr1",
+      "date": "2026-12-16T15:38:53+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/calls-for-evidence/reforming-the-uks-regulatory-framework-for-otc-derivatives-call-for-evidence",
-      "title": "Reforming the UK's regulatory framework for OTC derivatives: Call for Evidence",
-      "url": "https://www.gov.uk/government/calls-for-evidence/reforming-the-uks-regulatory-framework-for-otc-derivatives-call-for-evidence",
-      "date": "2026-12-15T16:00:12+00:00"
+      "id": "https://www.gov.uk/government/publications/chief-construction-and-scientific-adviser-statement-on-priorities",
+      "title": "Chief Construction and Scientific Adviser: statement on priorities",
+      "url": "https://www.gov.uk/government/publications/chief-construction-and-scientific-adviser-statement-on-priorities",
+      "date": "2026-12-16T15:32:53+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-procure-phase",
-      "title": "Procurement Act 2023 guidance documents - Procure phase",
-      "url": "https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-procure-phase",
-      "date": "2026-12-15T16:00:12+00:00"
+      "id": "https://www.gov.uk/government/publications/grenfell-tower-inquiry-government-progress-report-december-2026",
+      "title": "Grenfell Tower Inquiry Government Progress Report: December 2026",
+      "url": "https://www.gov.uk/government/publications/grenfell-tower-inquiry-government-progress-report-december-2026",
+      "date": "2026-12-16T15:31:43+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/govuk-chat-privacy-notice",
-      "title": "GOV.UK Chat: privacy notice",
-      "url": "https://www.gov.uk/government/publications/govuk-chat-privacy-notice",
-      "date": "2026-12-15T16:00:11+00:00"
+      "id": "https://www.gov.uk/guidance/access-international-market-export-support",
+      "title": "Access international market export support",
+      "url": "https://www.gov.uk/guidance/access-international-market-export-support",
+      "date": "2026-12-16T15:31:07+00:00"
+    },
+    {
+      "source": "ec-ai-news",
+      "label": "European Commission digital strategy news",
+      "jurisdiction": "EU",
+      "id": "https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act",
+      "title": "AliExpress outlines corrective measures to terminate breaches of the Digital Services Act",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act",
+      "date": "Wed, 16 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "source": "ec-ai-news",
+      "label": "European Commission digital strategy news",
+      "jurisdiction": "EU",
+      "id": "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
+      "title": "Guidelines on trusted flaggers under the Digital Services Act",
+      "url": "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
+      "date": "Wed, 16 Dec 2026 10:25:00 +0000"
     }
   ],
   "page_changes": [
@@ -99,6 +117,13 @@
       "label": "UN AI governance news",
       "jurisdiction": "INT",
       "url": "https://www.un.org/techenvoy/ai-advisory-body",
+      "signal": false
+    },
+    {
+      "source": "nist-ai-news",
+      "label": "NIST AI news",
+      "jurisdiction": "US",
+      "url": "https://www.nist.gov/artificial-intelligence",
       "signal": false
     }
   ],
