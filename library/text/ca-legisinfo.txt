@@ -178,10 +178,7 @@ All
  4 results 
 
  At third reading in the Senate
- 4 results 
-
- Awaiting royal assent
- 8 results 
+ 2 results 
 
  Bill defeated
  17 results 
@@ -196,7 +193,7 @@ All
  61 results 
 
  Royal assent received
- 34 results 
+ 44 results 
 
  Senate bill awaiting first reading in the House of Commons
  6 results 
@@ -640,7 +637,7 @@ All
  5 results 
 
  Legal and Constitutional Affairs
- 14 results 
+ 15 results 
 
  National Finance
  5 results 
@@ -1704,10 +1701,10 @@ All
  An Act respecting the recognition of wartime service
 
  Current status 
- Awaiting royal assent 
+ Royal assent received 
 
  Last major stage completed 
- Third reading in the House of Commons 
+ Royal assent 
 
  S-247
 
@@ -3218,11 +3215,11 @@ All
 
  Current status
 
- Awaiting royal assent
+ Royal assent received
 
  Latest activity
 
- Concurrence in the motion respecting House of Commons Amendments on December 2, 2026 (Senate)
+ Royal assent on December 16, 2026 (Senate)
 
  S-247
 

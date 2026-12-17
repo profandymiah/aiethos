@@ -1,11 +1,4 @@
-skip to content
-home
-accessibility
-FAQ
-feedback
-sitemap
-login
-  
+skip to content home accessibility FAQ feedback sitemap login 
  Quick Search:
 Bill Number
 Bill Keyword
@@ -17,10 +10,7 @@ Publications
 Other Resources
 My Subscriptions
 My Favorites
-Bill Information >>
-Bill Search >>
-Text
-Bill Text
+Bill Information >> Bill Search >> Text
 
 
 Bill PDF |Add To My Favorites | Version:
@@ -37,27 +27,10 @@ Bill PDF |Add To My Favorites | Version:
  
 SB-53 Artificial intelligence models: large developers.(2025-2026)
                     
-Text
->>
-Votes
->>
-History
->>
-Bill Analysis
->>
-Today's Law As Amended
->>
- Compare Versions
->>
-Status
->>
-Comments To Author
->>
-Add To My Favorites
->>
+Text Votes History Bill Analysis Today's Law As Amended  Compare Versions Status Comments To Author
 SHARE THIS:  
 Date Published: 09/29/2025 09:00 PM
-Bill Start
+BILL START
 
 
 Senate Bill No. 53
@@ -86,9 +59,9 @@ This bill would require a large frontier developer to provide a certain internal
 This bill would preempt any rule, regulation, code, ordinance, or other law adopted by a city, county, city and county, municipality, or local agency on or after January 1, 2025, specifically related to the regulation of frontier developers with respect to their management of catastrophic risk.
 Existing constitutional provisions require that a statute that limits the right of access to the meetings of public bodies or the writings of public officials and agencies be adopted with findings demonstrating the interest protected by the limitation and the need for protecting that interest.
 This bill would make legislative findings to that effect.
-Digest Key
+DIGEST KEY
 Vote: majority   Appropriation: no   Fiscal Committee: yes   Local Program: no  
-Bill Text
+BILL TEXT
 THE PEOPLE OF THE STATE OF CALIFORNIA DO ENACT AS FOLLOWS:
 
 

@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-16T17:17:49.216Z",
+  "run_at": "2026-12-17T13:11:41.558Z",
   "changed": [
     {
       "id": "un-panel-page",
@@ -7,8 +7,44 @@
       "url": "https://www.un.org/independent-international-scientific-panel-ai/en",
       "jurisdiction": "INT",
       "priority": "high",
-      "chars_before": 2876,
-      "chars_after": 2344
+      "chars_before": 2344,
+      "chars_after": 2956
+    },
+    {
+      "id": "eu-ai-act-consolidated",
+      "title": "AI Act: Commission regulatory framework page",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "jurisdiction": "EU",
+      "priority": "high",
+      "chars_before": 17778,
+      "chars_after": 17770
+    },
+    {
+      "id": "us-ca-sb53",
+      "title": "California SB 53 (Transparency in Frontier AI Act)",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53",
+      "jurisdiction": "US",
+      "priority": "high",
+      "chars_before": 46270,
+      "chars_after": 46211
+    },
+    {
+      "id": "kr-msit",
+      "title": "AI Basic Act comes into force (MSIT announcement)",
+      "url": "https://www.msit.go.kr/eng/bbs/view.do?bbsSeqNo=42&mId=4&mPid=2&nttSeqNo=1214&sCode=eng",
+      "jurisdiction": "KR",
+      "priority": "high",
+      "chars_before": 13454,
+      "chars_after": 12393
+    },
+    {
+      "id": "sg-aiverify",
+      "title": "AI Verify Foundation",
+      "url": "https://aiverifyfoundation.sg/",
+      "jurisdiction": "SG",
+      "priority": "medium",
+      "chars_before": 4968,
+      "chars_after": 4982
     },
     {
       "id": "cn-cac",
@@ -16,8 +52,8 @@
       "url": "https://www.cac.gov.cn/",
       "jurisdiction": "CN",
       "priority": "medium",
-      "chars_before": 5251,
-      "chars_after": 5242
+      "chars_before": 5242,
+      "chars_after": 2786
     },
     {
       "id": "vn-gov",
@@ -25,8 +61,8 @@
       "url": "https://xaydungchinhsach.chinhphu.vn/",
       "jurisdiction": "VN",
       "priority": "low",
-      "chars_before": 31506,
-      "chars_after": 29439
+      "chars_before": 29439,
+      "chars_after": 26687
     },
     {
       "id": "ca-legisinfo",
@@ -34,8 +70,8 @@
       "url": "https://www.parl.ca/legisinfo/en/bills",
       "jurisdiction": "CA",
       "priority": "medium",
-      "chars_before": 55018,
-      "chars_after": 55062
+      "chars_before": 55062,
+      "chars_after": 54948
     },
     {
       "id": "br-pl2338",
@@ -52,8 +88,8 @@
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262",
       "jurisdiction": "BR",
       "priority": "medium",
-      "chars_before": 228324,
-      "chars_after": 229408
+      "chars_before": 229408,
+      "chars_after": 229303
     },
     {
       "id": "us-eo-14179",
@@ -61,8 +97,8 @@
       "url": "https://www.federalregister.gov/documents/2025/01/31/2025-02172/removing-barriers-to-american-leadership-in-artificial-intelligence",
       "jurisdiction": "US",
       "priority": "high",
-      "chars_before": 13782,
-      "chars_after": 13783
+      "chars_before": 13783,
+      "chars_after": 13782
     },
     {
       "id": "kr-ai-basic-act",
@@ -70,18 +106,12 @@
       "url": "https://elaw.klri.re.kr/eng_service/main.do",
       "jurisdiction": "KR",
       "priority": "high",
-      "chars_before": 2178,
-      "chars_after": 2128
+      "chars_before": 2128,
+      "chars_after": 2178
     }
   ],
   "new": [],
   "failed": [
-    {
-      "id": "coe-treaty-page",
-      "title": "CETS 225 treaty status page (signatures and ratifications)",
-      "url": "https://www.coe.int/en/web/conventions/full-list?module=treaty-detail&treatynum=225",
-      "error": "HTTP 403"
-    },
     {
       "id": "unesco-rec",
       "title": "UNESCO Recommendation on the Ethics of Artificial Intelligence",
@@ -113,12 +143,6 @@
       "error": "empty response"
     },
     {
-      "id": "us-ca-sb53",
-      "title": "California SB 53 (Transparency in Frontier AI Act)",
-      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53",
-      "error": "HTTP 403"
-    },
-    {
       "id": "au-industry-ai",
       "title": "Australian Government: Safe and responsible AI",
       "url": "https://www.industry.gov.au/science-technology-and-innovation/technology/artificial-intelligence",
@@ -137,10 +161,22 @@
       "error": "HTTP 403"
     },
     {
+      "id": "ke-ict",
+      "title": "Kenya Ministry of ICT",
+      "url": "https://www.ict.go.ke/",
+      "error": "fetch failed"
+    },
+    {
       "id": "ch-federal-council",
       "title": "Federal Council: AI regulatory approach",
       "url": "https://www.bj.admin.ch/bj/en/home/aktuell/mm.msg-id-104110.html",
       "error": "HTTP 404"
+    },
+    {
+      "id": "us-ny-raise",
+      "title": "New York RAISE Act (frontier AI safety)",
+      "url": "https://www.nysenate.gov/legislation/bills/2025/S6953",
+      "error": "empty response"
     },
     {
       "id": "cn-labelling",

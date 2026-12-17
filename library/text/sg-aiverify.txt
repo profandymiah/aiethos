@@ -132,6 +132,10 @@ Assurance Sandbox
 
  View All Publications
 
+ AIVF Wrapped 2026: The year of Agentic AI 
+
+ Events 
+
  AI Assurance Exchange Networking Session by AI Verify Foundation 
 
  Events 
@@ -141,10 +145,6 @@ Assurance Sandbox
  Events 
 
  AI Assurance Exchange: Standards in Action 
-
- Events 
-
- Future of AI Generated Code 
 
  Events 
 

@@ -61,7 +61,7 @@ Portal da Câmara dos Deputados
  Projeto de Lei 
 
  Situa&ccedil;&atilde;o: 
- Aguardando Parecer do(a) Relator(a) na Comissão Especial destinada a proferir parecer ao Projeto de Lei nº 2338, de 2023, do Senado Federal, que "dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana" (PL233823); Pronta para Pauta no Plenário (PLEN) 
+ Aguardando Deliberação no Plenário (PLEN) 
 
  Identifica&ccedil;&atilde;o da
  Proposi&ccedil;&atilde;o 
@@ -836,10 +836,10 @@ Portal da Câmara dos Deputados
  Avulsos 
 
  Destaques 
- ( 0 )
+ ( 1 )
 
  Emendas ao Projeto 
- ( 8 )
+ ( 23 )
 
  Emendas ao Substitutivo 
  ( 0 )
@@ -850,7 +850,7 @@ Portal da Câmara dos Deputados
  Legislação citada 
 
  Histórico de Pareceres, Substitutivos e Votos 
- ( 0 )
+ ( 2 )
 
  Recursos 
  ( 0 )
@@ -858,7 +858,7 @@ Portal da Câmara dos Deputados
  Redação Final 
 
  Mensagens, Ofícios e Requerimentos 
- ( 189 )
+ ( 198 )
 
  Relatório de conferência de assinaturas 
 
@@ -871,10 +871,10 @@ Portal da Câmara dos Deputados
  Procedimentais ( 11 )
 
  Destaques
- e Emendas Aglutinativas ( 0 )
+ e Emendas Aglutinativas ( 2 )
 
  Oradores Inscritos 
- ( 13 )
+ ( 15 )
 
  Pareceres
  Aprovados ou Pendentes de Aprova&ccedil;&atilde;o 
@@ -2477,15 +2477,43 @@ Portal da Câmara dos Deputados
 
  Aprovado o requerimento nº 4689/2026, Do Sr. Rodrigo Gambale, que solicita urgência (art. 155) para o PL 2338/2023.
 
+ 16/12/2026 
+
+ Mesa Diretora ( MESA )
+
+ Apresentação do PRLP n. 1 PLEN (Parecer Preliminar de Plenário), pelo Deputado Aguinaldo Ribeiro (PP/PB).
+
+ Inteiro teor
+
+ 16/12/2026 
+
+ Plenário ( PLEN )
+
  Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 4689/2026.
 
- Aprovado o requerimento nº 4689/2026, Do Sr. Rodrigo Gambale, que solicita urgência (art. 155) para o PL 2338/2023.
+ 16/12/2026 
 
- Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 4689/2026.
+ Mesa Diretora ( MESA )
 
- Aprovado o requerimento nº 4689/2026, Do Sr. Rodrigo Gambale, que solicita urgência (art. 155) para o PL 2338/2023.
+ Apresentação do PRLP n. 2 PLEN (Parecer Preliminar de Plenário), pelo Deputado Aguinaldo Ribeiro (PP/PB).
 
- Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 4689/2026.
+ Inteiro teor
+
+ 16/12/2026 
+
+ Plenário ( PLEN )
+
+ Designado Relator, Dep. Aguinaldo Ribeiro (PP-PB).
+
+ 16/12/2026 
+
+ Plenário ( PLEN )
+
+ -
+
+ 12:00 Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)
+
+ Matéria não apreciada em face do encerramento da Sessão.
 
  Vers&otilde;es
  para impress&atilde;o 
@@ -2522,6 +2550,14 @@ Portal da Câmara dos Deputados
 
  Sessões e Reuniões
 
+ 17/12/2026 - 10h00 
+
+ Plenário
+
+ Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)
+
+ Detalhes 
+
  16/12/2026 - 12h00 
 
  Plenário
@@ -2535,18 +2571,6 @@ Portal da Câmara dos Deputados
  Detalhes 
 
  15/12/2026 - 11h00 
-
- Plenário
-
- Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)
-
- Áudio 
-
- Vídeo 
-
- Detalhes 
-
- 14/12/2026 - 18h00 
 
  Plenário
 

@@ -1,132 +1,81 @@
 {
-  "run_at": "2026-12-16T17:29:53.357Z",
+  "run_at": "2026-12-17T13:23:56.718Z",
   "new_items": [
     {
       "source": "fr-ai",
       "label": "US Federal Register: artificial intelligence",
       "jurisdiction": "US",
-      "id": "2026-25617",
-      "title": "Notice of Public Meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights",
-      "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25617/notice-of-public-meetings-of-the-maryland-advisory-committee-to-the-us-commission-on-civil-rights",
-      "date": "2026-12-16",
+      "id": "2026-25733",
+      "title": "Forensic Practices in Deepfake Detection",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection",
+      "date": "2026-12-17",
       "extra": "Notice"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/consultations/home-energy-model-energy-performance-certificates",
-      "title": "Home Energy Model: Energy Performance Certificates",
-      "url": "https://www.gov.uk/government/consultations/home-energy-model-energy-performance-certificates",
-      "date": "2026-12-16T16:40:07+00:00"
+      "id": "https://www.gov.uk/government/news/prime-minister-launches-hope-for-britain-a-ten-year-plan-to-put-people-and-places-back-in-control",
+      "title": "Prime Minister launches Hope for Britain: A ten-year plan to put people and places back in control",
+      "url": "https://www.gov.uk/government/news/prime-minister-launches-hope-for-britain-a-ten-year-plan-to-put-people-and-places-back-in-control",
+      "date": "2026-12-17T12:26:43+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/consultations/reforms-to-the-energy-performance-of-buildings-regime",
-      "title": "Reforms to the Energy Performance of Buildings regime",
-      "url": "https://www.gov.uk/government/consultations/reforms-to-the-energy-performance-of-buildings-regime",
-      "date": "2026-12-16T16:00:01+00:00"
+      "id": "https://www.gov.uk/government/publications/immigration-status-and-enforcement-action-caseworker-guidance",
+      "title": "Immigration status and enforcement action: caseworker guidance",
+      "url": "https://www.gov.uk/government/publications/immigration-status-and-enforcement-action-caseworker-guidance",
+      "date": "2026-12-17T12:24:58+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/consultations/heat-network-technical-standards",
-      "title": "Heat network technical standards",
-      "url": "https://www.gov.uk/government/consultations/heat-network-technical-standards",
-      "date": "2026-12-16T16:00:01+00:00"
+      "id": "https://www.gov.uk/employment-tribunal-decisions/mrs-r-whitty-v-the-churches-conservation-trust-and-mr-m-hart-1403452-slash-2024",
+      "title": "Mrs R Whitty v The Churches Conservation Trust and Mr M Hart: 1403452/2024",
+      "url": "https://www.gov.uk/employment-tribunal-decisions/mrs-r-whitty-v-the-churches-conservation-trust-and-mr-m-hart-1403452-slash-2024",
+      "date": "2026-12-17T12:23:25+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/withdrawal-agreement-joint-committee-annual-report-2025",
-      "title": "Withdrawal Agreement Joint Committee annual report 2025",
-      "url": "https://www.gov.uk/government/publications/withdrawal-agreement-joint-committee-annual-report-2025",
-      "date": "2026-12-16T16:00:01+00:00"
+      "id": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency/about/our-governance",
+      "title": "Our governance - Medicines and Healthcare products Regulatory Agency",
+      "url": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency/about/our-governance",
+      "date": "2026-12-17T12:12:09+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/adult-social-care-priorities-for-local-authorities-2027-to-2028",
-      "title": "Adult social care priorities for local authorities: 2027 to 2028",
-      "url": "https://www.gov.uk/government/publications/adult-social-care-priorities-for-local-authorities-2027-to-2028",
-      "date": "2026-12-16T15:41:52+00:00"
+      "id": "https://www.gov.uk/government/publications/syria-country-policy-and-information-notes",
+      "title": "Syria: country policy and information notes",
+      "url": "https://www.gov.uk/government/publications/syria-country-policy-and-information-notes",
+      "date": "2026-12-17T12:00:54+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/national-non-domestic-rates-return-nndr1",
-      "title": "National non-domestic rates return (NNDR1)",
-      "url": "https://www.gov.uk/government/publications/national-non-domestic-rates-return-nndr1",
-      "date": "2026-12-16T15:38:53+00:00"
+      "id": "https://www.gov.uk/guidance/apply-for-armed-forces-compensation-or-a-war-pension",
+      "title": "Apply for Armed Forces Compensation or a War Pension",
+      "url": "https://www.gov.uk/guidance/apply-for-armed-forces-compensation-or-a-war-pension",
+      "date": "2026-12-17T11:54:54+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/chief-construction-and-scientific-adviser-statement-on-priorities",
-      "title": "Chief Construction and Scientific Adviser: statement on priorities",
-      "url": "https://www.gov.uk/government/publications/chief-construction-and-scientific-adviser-statement-on-priorities",
-      "date": "2026-12-16T15:32:53+00:00"
-    },
-    {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/grenfell-tower-inquiry-government-progress-report-december-2026",
-      "title": "Grenfell Tower Inquiry Government Progress Report: December 2026",
-      "url": "https://www.gov.uk/government/publications/grenfell-tower-inquiry-government-progress-report-december-2026",
-      "date": "2026-12-16T15:31:43+00:00"
-    },
-    {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/guidance/access-international-market-export-support",
-      "title": "Access international market export support",
-      "url": "https://www.gov.uk/guidance/access-international-market-export-support",
-      "date": "2026-12-16T15:31:07+00:00"
-    },
-    {
-      "source": "ec-ai-news",
-      "label": "European Commission digital strategy news",
-      "jurisdiction": "EU",
-      "id": "https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act",
-      "title": "AliExpress outlines corrective measures to terminate breaches of the Digital Services Act",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act",
-      "date": "Wed, 16 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "source": "ec-ai-news",
-      "label": "European Commission digital strategy news",
-      "jurisdiction": "EU",
-      "id": "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
-      "title": "Guidelines on trusted flaggers under the Digital Services Act",
-      "url": "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
-      "date": "Wed, 16 Dec 2026 10:25:00 +0000"
+      "id": "https://www.gov.uk/government/publications/evaluation-of-the-5g-testbeds-and-trials-programme",
+      "title": "​​Evaluation of the 5G Testbeds and Trials programme​",
+      "url": "https://www.gov.uk/government/publications/evaluation-of-the-5g-testbeds-and-trials-programme",
+      "date": "2026-12-17T11:32:56+00:00"
     }
   ],
-  "page_changes": [
-    {
-      "source": "un-ai-news",
-      "label": "UN AI governance news",
-      "jurisdiction": "INT",
-      "url": "https://www.un.org/techenvoy/ai-advisory-body",
-      "signal": false
-    },
-    {
-      "source": "nist-ai-news",
-      "label": "NIST AI news",
-      "jurisdiction": "US",
-      "url": "https://www.nist.gov/artificial-intelligence",
-      "signal": false
-    }
-  ],
+  "page_changes": [],
   "errors": [
     {
       "source": "coe-ai-news",
