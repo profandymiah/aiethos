@@ -1,81 +1,86 @@
 {
-  "run_at": "2026-12-17T13:23:56.718Z",
+  "run_at": "2026-12-18T13:07:38.545Z",
   "new_items": [
     {
-      "source": "fr-ai",
-      "label": "US Federal Register: artificial intelligence",
-      "jurisdiction": "US",
-      "id": "2026-25733",
-      "title": "Forensic Practices in Deepfake Detection",
-      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection",
-      "date": "2026-12-17",
-      "extra": "Notice"
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/publications/service-leavers-pack",
+      "title": "Service leavers' guide",
+      "url": "https://www.gov.uk/government/publications/service-leavers-pack",
+      "date": "2026-12-18T13:05:25+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/news/prime-minister-launches-hope-for-britain-a-ten-year-plan-to-put-people-and-places-back-in-control",
-      "title": "Prime Minister launches Hope for Britain: A ten-year plan to put people and places back in control",
-      "url": "https://www.gov.uk/government/news/prime-minister-launches-hope-for-britain-a-ten-year-plan-to-put-people-and-places-back-in-control",
-      "date": "2026-12-17T12:26:43+00:00"
+      "id": "https://www.gov.uk/employment-tribunal-decisions/mrs-a-campbell-v-midlothian-council-8000815-slash-2025",
+      "title": "Mrs A Campbell v Midlothian Council: 8000815/2025",
+      "url": "https://www.gov.uk/employment-tribunal-decisions/mrs-a-campbell-v-midlothian-council-8000815-slash-2025",
+      "date": "2026-12-18T12:52:53+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/immigration-status-and-enforcement-action-caseworker-guidance",
-      "title": "Immigration status and enforcement action: caseworker guidance",
-      "url": "https://www.gov.uk/government/publications/immigration-status-and-enforcement-action-caseworker-guidance",
-      "date": "2026-12-17T12:24:58+00:00"
+      "id": "https://www.gov.uk/employment-tribunal-decisions/mr-windsor-v-north-star-community-trust-ltd-and-others-3302620-slash-2022-and-others",
+      "title": "Mr Windsor v North Star Community Trust Ltd and Others: 3302620/2022 and Others",
+      "url": "https://www.gov.uk/employment-tribunal-decisions/mr-windsor-v-north-star-community-trust-ltd-and-others-3302620-slash-2022-and-others",
+      "date": "2026-12-18T12:52:32+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/employment-tribunal-decisions/mrs-r-whitty-v-the-churches-conservation-trust-and-mr-m-hart-1403452-slash-2024",
-      "title": "Mrs R Whitty v The Churches Conservation Trust and Mr M Hart: 1403452/2024",
-      "url": "https://www.gov.uk/employment-tribunal-decisions/mrs-r-whitty-v-the-churches-conservation-trust-and-mr-m-hart-1403452-slash-2024",
-      "date": "2026-12-17T12:23:25+00:00"
+      "id": "https://www.gov.uk/employment-appeal-tribunal-decisions/mr-alexander-akinjayeju-v-capita-business-services-ltd-2026-eat-203",
+      "title": "Mr Alexander Akinjayeju v Capita Business Services Ltd: [2026] EAT 203",
+      "url": "https://www.gov.uk/employment-appeal-tribunal-decisions/mr-alexander-akinjayeju-v-capita-business-services-ltd-2026-eat-203",
+      "date": "2026-12-18T12:00:15+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency/about/our-governance",
-      "title": "Our governance - Medicines and Healthcare products Regulatory Agency",
-      "url": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency/about/our-governance",
-      "date": "2026-12-17T12:12:09+00:00"
+      "id": "https://www.gov.uk/guidance/decarbonisation-including-energy-efficiency-and-alternative-fuels-uk-maritime-innovation-hub",
+      "title": "Decarbonisation (including energy efficiency and alternative fuels) – UK Maritime Innovation Hub",
+      "url": "https://www.gov.uk/guidance/decarbonisation-including-energy-efficiency-and-alternative-fuels-uk-maritime-innovation-hub",
+      "date": "2026-12-18T12:00:00+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/syria-country-policy-and-information-notes",
-      "title": "Syria: country policy and information notes",
-      "url": "https://www.gov.uk/government/publications/syria-country-policy-and-information-notes",
-      "date": "2026-12-17T12:00:54+00:00"
+      "id": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-force-of-law-notice-and-reference-document",
+      "title": "Carbon Border Adjustment Mechanism: force of law notices and reference document",
+      "url": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-force-of-law-notice-and-reference-document",
+      "date": "2026-12-18T11:08:35+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/guidance/apply-for-armed-forces-compensation-or-a-war-pension",
-      "title": "Apply for Armed Forces Compensation or a War Pension",
-      "url": "https://www.gov.uk/guidance/apply-for-armed-forces-compensation-or-a-war-pension",
-      "date": "2026-12-17T11:54:54+00:00"
-    },
-    {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/evaluation-of-the-5g-testbeds-and-trials-programme",
-      "title": "​​Evaluation of the 5G Testbeds and Trials programme​",
-      "url": "https://www.gov.uk/government/publications/evaluation-of-the-5g-testbeds-and-trials-programme",
-      "date": "2026-12-17T11:32:56+00:00"
+      "id": "https://www.gov.uk/government/publications/eu-settlement-scheme-caseworker-guidance",
+      "title": "EU Settlement Scheme: caseworker guidance",
+      "url": "https://www.gov.uk/government/publications/eu-settlement-scheme-caseworker-guidance",
+      "date": "2026-12-18T10:38:58+00:00"
     }
   ],
-  "page_changes": [],
+  "page_changes": [
+    {
+      "source": "nist-ai-news",
+      "label": "NIST AI news",
+      "jurisdiction": "US",
+      "url": "https://www.nist.gov/artificial-intelligence",
+      "signal": false
+    },
+    {
+      "source": "regulations-ai",
+      "label": "regulations.ai global tracker (secondary signal)",
+      "jurisdiction": "INT",
+      "url": "https://regulations.ai/",
+      "signal": true
+    }
+  ],
   "errors": [
     {
       "source": "coe-ai-news",
