@@ -188,12 +188,6 @@ Portal da Câmara dos Deputados
 
  Apensação da proposição PL 1443/2026 à proposição PL 6336/2025. 
 
- 07/04/2026 
-
- Comissão Especial sobre Inteligência Artificial (PL 2338/23) ( PL233823 )
-
- Apensação do PL 6479/2025 a esta proposição. 
-
  23/03/2026 
 
  Mesa Diretora ( MESA )
@@ -294,7 +288,7 @@ Portal da Câmara dos Deputados
 
  Apensados ao 
  PL 2338/2023
- ( 45
+ ( 44
  )
 
  PL 1685/2025 
@@ -596,7 +590,7 @@ Portal da Câmara dos Deputados
 
  , 
  PL 4358/2025 
- (12) 
+ (11) 
 
  PL 4358/2025 
 
@@ -669,7 +663,7 @@ Portal da Câmara dos Deputados
 
  , 
  PL 904/2026 
- (2) 
+ (1) 
 
  PL 904/2026 
 
@@ -693,17 +687,6 @@ Portal da Câmara dos Deputados
 
  Ementa: 
  Estabelece o Marco de Responsabilidade por Sistemas Autônomos no Brasil, disciplinando a responsabilidade civil, administrativa e regulatória por danos causados por sistemas baseados em inteligência artificial e automação decisória, e dá outras providências. 
-
- , 
- PL 3382/2026 
-
- PL 3382/2026 
-
- Autor: 
- Rubens Pereira Júnior
-
- Ementa: 
- Regulamenta o uso de automação, algoritmos e inteligência artificial em processos de fiscalização e na lavratura de autos de infração por órgãos e agências reguladoras federais; proíbe autuação unicamente fundamentada em decisão automatizada; exige revisão humana qualificada anterior à autuação formal; impõe obrigações de transparência, auditabilidade e notificação preventiva ao administrado; institui comitê consultivo para validação e acompanhamento de modelos; determina a publicação anual de indicadores de qualidade das fiscalizações assistidas por automação; disciplina sanções administrativas em caso de uso indevido; altera dispositivos das Leis nº 9.784/1999, nº 12.527/2011 e nº 13.709/2018; e dá outras providências.
 
  , 
  PL 1523/2026 
@@ -836,10 +819,10 @@ Portal da Câmara dos Deputados
  Avulsos 
 
  Destaques 
- ( 1 )
+ ( 7 )
 
  Emendas ao Projeto 
- ( 23 )
+ ( 73 )
 
  Emendas ao Substitutivo 
  ( 0 )
@@ -850,7 +833,7 @@ Portal da Câmara dos Deputados
  Legislação citada 
 
  Histórico de Pareceres, Substitutivos e Votos 
- ( 2 )
+ ( 3 )
 
  Recursos 
  ( 0 )
@@ -858,7 +841,7 @@ Portal da Câmara dos Deputados
  Redação Final 
 
  Mensagens, Ofícios e Requerimentos 
- ( 198 )
+ ( 206 )
 
  Relatório de conferência de assinaturas 
 
@@ -868,13 +851,13 @@ Portal da Câmara dos Deputados
  Plen&aacute;rio 
 
  Requerimentos
- Procedimentais ( 11 )
+ Procedimentais ( 5 )
 
  Destaques
- e Emendas Aglutinativas ( 2 )
+ e Emendas Aglutinativas ( 14 )
 
  Oradores Inscritos 
- ( 15 )
+ ( 27 )
 
  Pareceres
  Aprovados ou Pendentes de Aprova&ccedil;&atilde;o 
@@ -2363,6 +2346,14 @@ Portal da Câmara dos Deputados
 
  Inteiro teor
 
+ 11/06/2026 
+
+ Plenário ( PLEN )
+
+ Apresentação do PL n. 3060/2026 (Projeto de Lei), pelas Deputadas Heloísa Helena (REDE/RJ) e Fernanda Melchionna PSOL , que "Estabelece complementações ao regime nacional de governança da inteligência artificial, em matéria de deveres dos administradores de pessoas jurídicas privadas, tratamento diferenciado das micro, pequenas e médias empresas, soberania jurisdicional dos registros técnicos, tutela reforçada contra discriminação algorítmica e articulação institucional com as profissões reguladas; e dá outras providências. ".
+
+ Inteiro teor
+
  17/06/2026 
 
  Mesa Diretora ( MESA )
@@ -2376,6 +2367,30 @@ Portal da Câmara dos Deputados
  Inteiro teor
 
  Apensação da proposição PL 5433/2025 à proposição PL 3782/2025.
+
+ Inteiro teor
+
+ 01/07/2026 
+
+ Plenário ( PLEN )
+
+ Apresentação do PL n. 3382/2026 (Projeto de Lei), pelo Deputado Rubens Pereira Júnior (PT/MA -Fdr PT-PCdoB-PV), que "Regulamenta o uso de automação, algoritmos e inteligência artificial em processos de fiscalização e na lavratura de autos de infração por órgãos e agências reguladoras federais; proíbe autuação unicamente fundamentada em decisão automatizada; exige revisão humana qualificada anterior à autuação formal; impõe obrigações de transparência, auditabilidade e notificação preventiva ao administrado; institui comitê consultivo para validação e acompanhamento de modelos; determina a publicação anual de indicadores de qualidade das fiscalizações assistidas por automação; disciplina sanções administrativas em caso de uso indevido; altera dispositivos das Leis nº 9.784/1999, nº 12.527/2011 e nº 13.709/2018; e dá outras providências".
+
+ Inteiro teor
+
+ 17/07/2026 
+
+ Plenário ( PLEN )
+
+ Apresentação do PL n. 4302/2026 (Projeto de Lei), pelo Deputado Amom Mandel (REPUBLIC/AM), que "Institui a Lei Nacional de Transparência, Governança Algorítmica, Prevenção à Discriminação e Proteção de Direitos em Sistemas Automatizados de Decisão, altera a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais), e dá outras providências ".
+
+ Inteiro teor
+
+ Apresentação do PL n. 4701/2026 (Projeto de Lei), pelo Deputado Duda Ramos (PODE/RR), que "Assegura ao cidadão o direito à revisão humana e à explicação mínima de decisões administrativas tomadas por sistemas automatizados ou protocolos padronizados".
+
+ Inteiro teor
+
+ Apresentação do PL n. 4388/2026 (Projeto de Lei), pelo Deputado Duda Ramos (PODE/RR), que "Institui a Política Nacional de Transparência e Governança Algorítmica nos Serviços Públicos e nas Decisões Automatizadas de Alto Impacto e dá outras providências".
 
  Inteiro teor
 
@@ -2515,6 +2530,26 @@ Portal da Câmara dos Deputados
 
  Matéria não apreciada em face do encerramento da Sessão.
 
+ 17/12/2026 
+
+ Mesa Diretora ( MESA )
+
+ Apresentação do REQ n. 4704/2026 (Requerimento de Retirada de Proposição de Iniciativa Coletiva), pela Deputada Any Ortiz (PP/RS), que "Requer a retirada de tramitação e o arquivamento da Emenda de Plenário nº 14, apensado ao PL 2338/23".
+
+ Inteiro teor
+
+ Apresentação do REQ n. 4707/2026 (Requerimento de Retirada de Proposição de Iniciativa Coletiva), pela Deputada Laura Carneiro (PSD/RJ), que "Requer retirada da Emenda de Plenário de nº 37 apresentada ao PL nº 2.338/2023. ".
+
+ Inteiro teor
+
+ 18/12/2026 
+
+ Mesa Diretora ( MESA )
+
+ Apresentação do REQ n. 4712/2026 (Requerimento de Retirada de Proposição de Iniciativa Coletiva), pela Deputada Laura Carneiro (PSD/RJ), que "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana".
+
+ Inteiro teor
+
  Vers&otilde;es
  para impress&atilde;o 
 
@@ -2550,7 +2585,7 @@ Portal da Câmara dos Deputados
 
  Sessões e Reuniões
 
- 17/12/2026 - 10h00 
+ 21/12/2026 - 10h00 
 
  Plenário
 
@@ -2558,27 +2593,19 @@ Portal da Câmara dos Deputados
 
  Detalhes 
 
- 16/12/2026 - 12h00 
+ 18/12/2026 - 10h00 
 
  Plenário
 
  Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)
-
- Áudio 
-
- Vídeo 
 
  Detalhes 
 
- 15/12/2026 - 11h00 
+ 17/12/2026 - 16h00 
 
  Plenário
 
  Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)
-
- Áudio 
-
- Vídeo 
 
  Detalhes 
 
@@ -2586,8 +2613,9 @@ Portal da Câmara dos Deputados
 
  Discursos
 
+ Adriana Ventura (1) 
  Aguinaldo Ribeiro (1) 
- Vander Loubet (1) 
+ Sargento Fahur (1) 
 
  mais deputados 
 

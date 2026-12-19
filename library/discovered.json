@@ -1,86 +1,109 @@
 {
-  "run_at": "2026-12-18T13:07:38.545Z",
+  "run_at": "2026-12-19T12:26:07.932Z",
   "new_items": [
     {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/service-leavers-pack",
-      "title": "Service leavers' guide",
-      "url": "https://www.gov.uk/government/publications/service-leavers-pack",
-      "date": "2026-12-18T13:05:25+00:00"
-    },
-    {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/employment-tribunal-decisions/mrs-a-campbell-v-midlothian-council-8000815-slash-2025",
-      "title": "Mrs A Campbell v Midlothian Council: 8000815/2025",
-      "url": "https://www.gov.uk/employment-tribunal-decisions/mrs-a-campbell-v-midlothian-council-8000815-slash-2025",
-      "date": "2026-12-18T12:52:53+00:00"
-    },
-    {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/employment-tribunal-decisions/mr-windsor-v-north-star-community-trust-ltd-and-others-3302620-slash-2022-and-others",
-      "title": "Mr Windsor v North Star Community Trust Ltd and Others: 3302620/2022 and Others",
-      "url": "https://www.gov.uk/employment-tribunal-decisions/mr-windsor-v-north-star-community-trust-ltd-and-others-3302620-slash-2022-and-others",
-      "date": "2026-12-18T12:52:32+00:00"
-    },
-    {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/employment-appeal-tribunal-decisions/mr-alexander-akinjayeju-v-capita-business-services-ltd-2026-eat-203",
-      "title": "Mr Alexander Akinjayeju v Capita Business Services Ltd: [2026] EAT 203",
-      "url": "https://www.gov.uk/employment-appeal-tribunal-decisions/mr-alexander-akinjayeju-v-capita-business-services-ltd-2026-eat-203",
-      "date": "2026-12-18T12:00:15+00:00"
-    },
-    {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/guidance/decarbonisation-including-energy-efficiency-and-alternative-fuels-uk-maritime-innovation-hub",
-      "title": "Decarbonisation (including energy efficiency and alternative fuels) – UK Maritime Innovation Hub",
-      "url": "https://www.gov.uk/guidance/decarbonisation-including-energy-efficiency-and-alternative-fuels-uk-maritime-innovation-hub",
-      "date": "2026-12-18T12:00:00+00:00"
-    },
-    {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-force-of-law-notice-and-reference-document",
-      "title": "Carbon Border Adjustment Mechanism: force of law notices and reference document",
-      "url": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-force-of-law-notice-and-reference-document",
-      "date": "2026-12-18T11:08:35+00:00"
-    },
-    {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/eu-settlement-scheme-caseworker-guidance",
-      "title": "EU Settlement Scheme: caseworker guidance",
-      "url": "https://www.gov.uk/government/publications/eu-settlement-scheme-caseworker-guidance",
-      "date": "2026-12-18T10:38:58+00:00"
-    }
-  ],
-  "page_changes": [
-    {
-      "source": "nist-ai-news",
-      "label": "NIST AI news",
+      "source": "fr-ai",
+      "label": "US Federal Register: artificial intelligence",
       "jurisdiction": "US",
-      "url": "https://www.nist.gov/artificial-intelligence",
-      "signal": false
+      "id": "2026-25945",
+      "title": "Notice Announcing Upward Bound Program Competition",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25945/notice-announcing-upward-bound-program-competition",
+      "date": "2026-12-21",
+      "extra": "Notice"
     },
     {
-      "source": "regulations-ai",
-      "label": "regulations.ai global tracker (secondary signal)",
-      "jurisdiction": "INT",
-      "url": "https://regulations.ai/",
-      "signal": true
+      "source": "fr-ai",
+      "label": "US Federal Register: artificial intelligence",
+      "jurisdiction": "US",
+      "id": "2026-25906",
+      "title": "Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor",
+      "date": "2026-12-21",
+      "extra": "Proposed Rule"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/publications/vtq-malpractice-guide-to-the-data-submission-process",
+      "title": "VTQ Malpractice: guide to the data submission process",
+      "url": "https://www.gov.uk/government/publications/vtq-malpractice-guide-to-the-data-submission-process",
+      "date": "2026-12-18T17:41:13+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/news/new-crackdown-on-criminal-gangs-exploiting-ports-to-smuggle-drugs",
+      "title": "New crackdown on criminal gangs exploiting ports to smuggle drugs",
+      "url": "https://www.gov.uk/government/news/new-crackdown-on-criminal-gangs-exploiting-ports-to-smuggle-drugs",
+      "date": "2026-12-18T17:30:40+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement",
+      "title": "Data Use and Access Act 2025: plans for commencement",
+      "url": "https://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement",
+      "date": "2026-12-18T17:15:17+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/guidance/product-safety-advice-for-businesses",
+      "title": "Product safety advice for businesses",
+      "url": "https://www.gov.uk/guidance/product-safety-advice-for-businesses",
+      "date": "2026-12-18T17:12:55+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/publications/uk-singapore-trade-agreement-documents",
+      "title": "UK-Singapore trade agreement documents",
+      "url": "https://www.gov.uk/government/publications/uk-singapore-trade-agreement-documents",
+      "date": "2026-12-18T16:51:32+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/administrative-appeals-tribunal-decisions/adam-davies-v-1-information-commissioner-2-transport-for-london-2026-ukut-477-aac",
+      "title": "Adam Davies v (1) Information Commissioner (2) Transport for London: [2026] UKUT 477 (AAC)",
+      "url": "https://www.gov.uk/administrative-appeals-tribunal-decisions/adam-davies-v-1-information-commissioner-2-transport-for-london-2026-ukut-477-aac",
+      "date": "2026-12-18T16:16:47+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/publications/charities-detailed-guidance-notes",
+      "title": "Detailed tax guidance for charities",
+      "url": "https://www.gov.uk/government/publications/charities-detailed-guidance-notes",
+      "date": "2026-12-18T16:13:09+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/news/iagci-invites-tenders-to-evaluate-selected-home-office-country-information-products",
+      "title": "IAGCI invites tenders to evaluate selected Home Office country information products",
+      "url": "https://www.gov.uk/government/news/iagci-invites-tenders-to-evaluate-selected-home-office-country-information-products",
+      "date": "2026-12-18T15:41:00+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/algorithmic-transparency-records/office-for-national-statistics-survey-assist",
+      "title": "Office for National Statistics: Survey Assist",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/office-for-national-statistics-survey-assist",
+      "date": "2026-12-18T15:27:18+00:00"
     }
   ],
+  "page_changes": [],
   "errors": [
     {
       "source": "coe-ai-news",
