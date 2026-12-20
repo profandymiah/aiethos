@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-19T12:15:52.781Z",
+  "run_at": "2026-12-20T12:24:34.898Z",
   "changed": [
     {
       "id": "cn-cac",
@@ -7,8 +7,8 @@
       "url": "https://www.cac.gov.cn/",
       "jurisdiction": "CN",
       "priority": "medium",
-      "chars_before": 5308,
-      "chars_after": 5341
+      "chars_before": 5341,
+      "chars_after": 2958
     },
     {
       "id": "vn-gov",
@@ -16,8 +16,8 @@
       "url": "https://xaydungchinhsach.chinhphu.vn/",
       "jurisdiction": "VN",
       "priority": "low",
-      "chars_before": 28020,
-      "chars_after": 28727
+      "chars_before": 28727,
+      "chars_after": 28450
     },
     {
       "id": "br-pl2338",
@@ -25,17 +25,8 @@
       "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/157233",
       "jurisdiction": "BR",
       "priority": "high",
-      "chars_before": 230244,
+      "chars_before": 230241,
       "chars_after": 230241
-    },
-    {
-      "id": "br-camara",
-      "title": "PL 2338/2023 Chamber of Deputies proceeding",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262",
-      "jurisdiction": "BR",
-      "priority": "medium",
-      "chars_before": 229303,
-      "chars_after": 231677
     },
     {
       "id": "us-eo-14179",
@@ -52,12 +43,18 @@
       "url": "https://elaw.klri.re.kr/eng_service/main.do",
       "jurisdiction": "KR",
       "priority": "high",
-      "chars_before": 2162,
-      "chars_after": 2167
+      "chars_before": 2167,
+      "chars_after": 2161
     }
   ],
   "new": [],
   "failed": [
+    {
+      "id": "coe-treaty-page",
+      "title": "CETS 225 treaty status page (signatures and ratifications)",
+      "url": "https://www.coe.int/en/web/conventions/full-list?module=treaty-detail&treatynum=225",
+      "error": "HTTP 403"
+    },
     {
       "id": "unesco-rec",
       "title": "UNESCO Recommendation on the Ethics of Artificial Intelligence",
@@ -77,16 +74,10 @@
       "error": "HTTP 403"
     },
     {
-      "id": "eu-ai-act",
-      "title": "Regulation (EU) 2024/1689 (AI Act), Official Journal",
-      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202401689",
-      "error": "empty response"
-    },
-    {
-      "id": "eu-eed",
-      "title": "Directive (EU) 2023/1791 Energy Efficiency Directive (data centre reporting)",
-      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023L1791",
-      "error": "empty response"
+      "id": "us-ca-sb53",
+      "title": "California SB 53 (Transparency in Frontier AI Act)",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53",
+      "error": "HTTP 403"
     },
     {
       "id": "au-industry-ai",
