@@ -13,6 +13,7 @@ Close notifications
 Home
 Organisations
 Resources
+Show Resources pages
 Guidance by Topic
 Singapore’s Approach to AI Governance
 Publications

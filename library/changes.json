@@ -1,14 +1,32 @@
 {
-  "run_at": "2026-12-20T12:24:34.898Z",
+  "run_at": "2026-12-21T15:31:08.776Z",
   "changed": [
+    {
+      "id": "jp-cao-ai",
+      "title": "Cabinet Office AI policy page (AI Promotion Act, Basic Plan)",
+      "url": "https://www8.cao.go.jp/cstp/ai/index.html",
+      "jurisdiction": "JP",
+      "priority": "high",
+      "chars_before": 1435,
+      "chars_after": 1456
+    },
+    {
+      "id": "sg-model-framework",
+      "title": "Model AI Governance Framework",
+      "url": "https://www.pdpc.gov.sg/help-and-resources/2020/01/model-ai-governance-framework",
+      "jurisdiction": "SG",
+      "priority": "high",
+      "chars_before": 12973,
+      "chars_after": 12994
+    },
     {
       "id": "cn-cac",
       "title": "Cyberspace Administration of China (English site)",
       "url": "https://www.cac.gov.cn/",
       "jurisdiction": "CN",
       "priority": "medium",
-      "chars_before": 5341,
-      "chars_after": 2958
+      "chars_before": 2958,
+      "chars_after": 5355
     },
     {
       "id": "vn-gov",
@@ -16,8 +34,8 @@
       "url": "https://xaydungchinhsach.chinhphu.vn/",
       "jurisdiction": "VN",
       "priority": "low",
-      "chars_before": 28727,
-      "chars_after": 28450
+      "chars_before": 28450,
+      "chars_after": 27402
     },
     {
       "id": "br-pl2338",
@@ -29,13 +47,22 @@
       "chars_after": 230241
     },
     {
+      "id": "br-camara",
+      "title": "PL 2338/2023 Chamber of Deputies proceeding",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262",
+      "jurisdiction": "BR",
+      "priority": "medium",
+      "chars_before": 231677,
+      "chars_after": 231674
+    },
+    {
       "id": "us-eo-14179",
       "title": "Executive Order 14179: Removing Barriers to American Leadership in AI",
       "url": "https://www.federalregister.gov/documents/2025/01/31/2025-02172/removing-barriers-to-american-leadership-in-artificial-intelligence",
       "jurisdiction": "US",
       "priority": "high",
       "chars_before": 13782,
-      "chars_after": 13782
+      "chars_after": 13783
     },
     {
       "id": "kr-ai-basic-act",
@@ -43,8 +70,8 @@
       "url": "https://elaw.klri.re.kr/eng_service/main.do",
       "jurisdiction": "KR",
       "priority": "high",
-      "chars_before": 2167,
-      "chars_after": 2161
+      "chars_before": 2161,
+      "chars_after": 2147
     }
   ],
   "new": [],
@@ -74,10 +101,16 @@
       "error": "HTTP 403"
     },
     {
-      "id": "us-ca-sb53",
-      "title": "California SB 53 (Transparency in Frontier AI Act)",
-      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53",
-      "error": "HTTP 403"
+      "id": "eu-ai-act",
+      "title": "Regulation (EU) 2024/1689 (AI Act), Official Journal",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202401689",
+      "error": "empty response"
+    },
+    {
+      "id": "eu-eed",
+      "title": "Directive (EU) 2023/1791 Energy Efficiency Directive (data centre reporting)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023L1791",
+      "error": "empty response"
     },
     {
       "id": "au-industry-ai",

@@ -819,10 +819,10 @@ Portal da Câmara dos Deputados
  Avulsos 
 
  Destaques 
- ( 7 )
+ ( 12 )
 
  Emendas ao Projeto 
- ( 73 )
+ ( 82 )
 
  Emendas ao Substitutivo 
  ( 0 )
@@ -841,7 +841,7 @@ Portal da Câmara dos Deputados
  Redação Final 
 
  Mensagens, Ofícios e Requerimentos 
- ( 206 )
+ ( 219 )
 
  Relatório de conferência de assinaturas 
 
@@ -851,13 +851,13 @@ Portal da Câmara dos Deputados
  Plen&aacute;rio 
 
  Requerimentos
- Procedimentais ( 5 )
+ Procedimentais ( 12 )
 
  Destaques
- e Emendas Aglutinativas ( 14 )
+ e Emendas Aglutinativas ( 24 )
 
  Oradores Inscritos 
- ( 27 )
+ ( 34 )
 
  Pareceres
  Aprovados ou Pendentes de Aprova&ccedil;&atilde;o 
@@ -2615,7 +2615,7 @@ Portal da Câmara dos Deputados
 
  Adriana Ventura (1) 
  Aguinaldo Ribeiro (1) 
- Sargento Fahur (1) 
+ Luiz Lima (1) 
 
  mais deputados 
 
