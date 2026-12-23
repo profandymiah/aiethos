@@ -841,7 +841,7 @@ Portal da Câmara dos Deputados
  Redação Final 
 
  Mensagens, Ofícios e Requerimentos 
- ( 219 )
+ ( 221 )
 
  Relatório de conferência de assinaturas 
 
@@ -851,7 +851,7 @@ Portal da Câmara dos Deputados
  Plen&aacute;rio 
 
  Requerimentos
- Procedimentais ( 12 )
+ Procedimentais ( 10 )
 
  Destaques
  e Emendas Aglutinativas ( 24 )
@@ -2542,6 +2542,16 @@ Portal da Câmara dos Deputados
 
  Inteiro teor
 
+ 17/12/2026 
+
+ Plenário ( PLEN )
+
+ -
+
+ 10:00 Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)
+
+ Matéria não apreciada em face do encerramento da Sessão.
+
  18/12/2026 
 
  Mesa Diretora ( MESA )
@@ -2549,6 +2559,16 @@ Portal da Câmara dos Deputados
  Apresentação do REQ n. 4712/2026 (Requerimento de Retirada de Proposição de Iniciativa Coletiva), pela Deputada Laura Carneiro (PSD/RJ), que "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana".
 
  Inteiro teor
+
+ 21/12/2026 
+
+ Plenário ( PLEN )
+
+ -
+
+ 10:00 Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)
+
+ Matéria não apreciada em face do encerramento da Ordem do Dia.
 
  Vers&otilde;es
  para impress&atilde;o 
@@ -2591,6 +2611,10 @@ Portal da Câmara dos Deputados
 
  Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)
 
+ Áudio 
+
+ Vídeo 
+
  Detalhes 
 
  18/12/2026 - 10h00 
@@ -2613,9 +2637,9 @@ Portal da Câmara dos Deputados
 
  Discursos
 
- Adriana Ventura (1) 
+ Adriana Ventura (3) 
  Aguinaldo Ribeiro (1) 
- Luiz Lima (1) 
+ Eduardo Bismarck (1) 
 
  mais deputados 
 

@@ -1,15 +1,3 @@
-About
-Organisations
-Toggle next level
-Individuals
-Toggle next level
-Media & Events
-Toggle next level
-Toggle search
-
-Be aware of scammers impersonating as PDPC officers and report any suspicious activities to the Police. Do not reveal personal information to unknown parties. You may call PDPC (6377 3131) to verify the identity of the alleged PDPC officer. For scam-related advice, visit www.scamshield.gov.sg.
-
-Close notifications
 Home
 Organisations
 Resources
@@ -56,7 +44,9 @@ Foster a community to contribute to the use and development of AI testing framew
 Create a neutral platform for open collaboration and idea-sharing on testing and governing AI
 Nurture a network of advocates for AI and drive broad adoption of AI testing through education and outreach
 
-AI Verify Foundation has seven premier members, namely, Aicadium, Google, IBM, IMDA, Microsoft, Red Hat and Salesforce, who will set strategic directions and development roadmap of AI Verify. The Foundation also has more than 60 general members. For more information, visit our Foundation website.
+AI Verify Foundation has seven premier members, namely, Aicadium, Google, IBM, IMDA, Microsoft, Red Hat and Salesforce, who will set strategic directions and development roadmap of AI Verify. The Foundation also has more than 60 general members. For more information, visit our Foundation website
+(opens in a new tab)
+.
 
 Model AI Governance Framework
 
@@ -94,7 +84,9 @@ Make communications easy to understand
 
 The second edition includes additional considerations (such as robustness and reproducibility) and refines the original Model Framework for greater relevance and usability. For instance, the section on customer relationship management has been expanded to include considerations on interactions and communications with a broader network of stakeholders. The second edition of the Model Framework continues to take a sector- and technology-agnostic approach that can complement sector-specific requirements and guidelines.
 
-Access the second edition of the Model Framework and the primer.
+Access the second edition of the Model Framework 
+(opens in a new tab)
+and the primer.
 
 Implementation and Self Assessment Guide for Organisations (ISAGO)
 
@@ -102,7 +94,9 @@ Intended as a companion guide to the Model Framework, ISAGO aims to help organis
 
 ISAGO is the result of the collaboration with World Economic Forum's Centre for the Fourth Industrial Revolution to drive further AI and data innovation. ISAGO was developed in close consultation with the industry, with contributions from over 60 organisations.
 
-Access the ISAGO.
+Access the ISAGO
+(opens in a new tab)
+.
 
 Compendium of Use Cases 
 
@@ -110,11 +104,15 @@ Complementing the Model Framework and ISAGO is a Compendium of Use Cases (Compen
 
 Volume 1
 
-Volume 1 features use cases from Callsign, DBS Bank, HSBC, MSD, Ngee Ann Polytechnic, Omada Health, UCARE.AI and Visa Asia Pacific.
+Volume 1
+(opens in a new tab)
+ features use cases from Callsign, DBS Bank, HSBC, MSD, Ngee Ann Polytechnic, Omada Health, UCARE.AI and Visa Asia Pacific.
 
 Volume 2
 
-Volume 2 contains use cases from the City of Darwin (Australia), Google, Microsoft, Taiger as well as special section on how AI Singapore implemented our Model Framework in its 100 Experiments projects with IBM, RenalTeam, Sompo Asia Holdings and VersaFleet.
+Volume 2
+(opens in a new tab)
+ contains use cases from the City of Darwin (Australia), Google, Microsoft, Taiger as well as special section on how AI Singapore implemented our Model Framework in its 100 Experiments projects with IBM, RenalTeam, Sompo Asia Holdings and VersaFleet.
 
 A Guide to Job Redesign in the Age of AI (Guide)
 
@@ -142,7 +140,11 @@ Build a shared understanding within the organisation on “why”, “what”, a
 
 The Guide supports IMDA’s efforts to build a trusted and progressive AI environment that benefits businesses, employees and consumers. For example, the Model Framework guides organisations to deploy AI responsibly and address consumer concerns. Likewise, the Guide encourages organisations to take a human-centric approach to manage the impact of AI adoption by investing in redesigning jobs and reskilling employees. 
 
-Access the Guide and the primer.
+Access the Guide
+(opens in a new tab)
+ and the primer
+(opens in a new tab)
+.
 
 Adoption and Feedback
 
@@ -202,9 +204,13 @@ Individuals
 Media & Events
 Contact
 Facebook
+(opens in a new tab)
 Instagram
+(opens in a new tab)
 LinkedIn
+(opens in a new tab)
 Youtube
+(opens in a new tab)
 Report Vulnerability
 Privacy Statement
 Terms and Conditions

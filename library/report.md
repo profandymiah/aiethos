@@ -1,24 +1,26 @@
 ## Tracked documents that changed
 
-- **cn-cac** (CN, medium): [Cyberspace Administration of China (English site)](https://www.cac.gov.cn/), 5355 to 5307 characters
-- **vn-gov** (VN, low): [Vietnam Government portal (legal documents)](https://xaydungchinhsach.chinhphu.vn/), 27402 to 29280 characters
-- **us-eo-14179** (US, high): [Executive Order 14179: Removing Barriers to American Leadership in AI](https://www.federalregister.gov/documents/2025/01/31/2025-02172/removing-barriers-to-american-leadership-in-artificial-intelligence), 13783 to 1239 characters
-- **kr-ai-basic-act** (KR, high): [AI Basic Act (English translation)](https://elaw.klri.re.kr/eng_service/main.do), 2147 to 2152 characters
+- **sg-model-framework** (SG, high): [Model AI Governance Framework](https://www.pdpc.gov.sg/help-and-resources/2020/01/model-ai-governance-framework), 12994 to 12800 characters
+- **sg-aiverify** (SG, medium): [AI Verify Foundation](https://aiverifyfoundation.sg/), 4982 to 5065 characters
+- **cn-cac** (CN, medium): [Cyberspace Administration of China (English site)](https://www.cac.gov.cn/), 5307 to 5290 characters
+- **vn-gov** (VN, low): [Vietnam Government portal (legal documents)](https://xaydungchinhsach.chinhphu.vn/), 29280 to 27542 characters
+- **br-pl2338** (BR, high): [PL 2338/2023 (AI Legal Framework): Senate bill page](https://www25.senado.leg.br/web/atividade/materias/-/materia/157233), 230241 to 230241 characters
+- **br-camara** (BR, medium): [PL 2338/2023 Chamber of Deputies proceeding](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262), 231674 to 232059 characters
+- **kr-ai-basic-act** (KR, high): [AI Basic Act (English translation)](https://elaw.klri.re.kr/eng_service/main.do), 2152 to 2146 characters
 
 ## New items found
 
-- UK: [Graeme Bickerdike v (1) The Information Commissioner (2) National Highways: [2026] UKUT 458 (AAC)](https://www.gov.uk/administrative-appeals-tribunal-decisions/graeme-bickerdike-v-1-the-information-commissioner-2-national-highways-2026-ukut-458-aac) (GOV.UK updates on artificial intelligence, 2026-12-22T14:00:29+00:00)
-- UK: [PM chairs first Cabinet Committee on Artificial Intelligence at Downing Street: Monday 21 December](https://www.gov.uk/government/news/pm-chairs-first-cabinet-committee-on-artificial-intelligence-at-downing-street-monday-21-december) (GOV.UK updates on artificial intelligence, 2026-12-22T13:31:56+00:00)
-- UK: [Miss V Robinson v DT York Opco Ltd T/a Double Tree by Hilton York: 6012068/2025](https://www.gov.uk/employment-tribunal-decisions/miss-v-robinson-v-dt-york-opco-ltd-t-slash-a-double-tree-by-hilton-york-6012068-slash-2025) (GOV.UK updates on artificial intelligence, 2026-12-22T12:11:19+00:00)
-- UK: [Dr A Aburima v The University of Hull and M McKue: 6013967/2025](https://www.gov.uk/employment-tribunal-decisions/dr-a-aburima-v-the-university-of-hull-and-m-mckue-6013967-slash-2025) (GOV.UK updates on artificial intelligence, 2026-12-22T12:06:43+00:00)
-- UK: [National Data Guardian 2025-2026 report](https://www.gov.uk/government/publications/national-data-guardian-2025-2026-report) (GOV.UK updates on artificial intelligence, 2026-12-22T11:05:27+00:00)
-- UK: [Tighter grip on offenders as new tech tracks criminal movements in minutes](https://www.gov.uk/government/news/tighter-grip-on-offenders-as-new-tech-tracks-criminal-movements-in-minutes) (GOV.UK updates on artificial intelligence, 2026-12-22T10:50:13+00:00)
-- UK: [UKHSA Non-Ionising Radiation (NIR) training courses](https://www.gov.uk/guidance/ukhsa-non-ionising-radiation-nir-training-courses) (GOV.UK updates on artificial intelligence, 2026-12-22T10:44:16+00:00)
-- UK: [Tree Production Innovation Fund: funded projects](https://www.gov.uk/government/publications/tree-production-innovation-fund-funded-projects) (GOV.UK updates on artificial intelligence, 2026-12-22T10:42:39+00:00)
+- UK: [How to do business with Sellafield Ltd](https://www.gov.uk/guidance/how-to-do-business-with-sellafield-ltd) (GOV.UK updates on artificial intelligence, 2026-12-23T12:34:20+00:00)
+- UK: [Miss E Davies v VitaDAO and Others: 2407247/2024](https://www.gov.uk/employment-tribunal-decisions/miss-e-davies-v-vitadao-and-others-2407247-slash-2024) (GOV.UK updates on artificial intelligence, 2026-12-23T12:31:01+00:00)
+- UK: [Trade with Japan](https://www.gov.uk/guidance/summary-of-the-uk-japan-comprehensive-economic-partnership-agreement) (GOV.UK updates on artificial intelligence, 2026-12-23T12:09:47+00:00)
+- UK: [Mr R Dold v Bridgehead Software Ltd: [2026] EAT 187](https://www.gov.uk/employment-appeal-tribunal-decisions/mr-r-dold-v-bridgehead-software-ltd-2026-eat-187) (GOV.UK updates on artificial intelligence, 2026-12-23T10:51:01+00:00)
+- UK: [Fair Work Agency: enforcement policy statement](https://www.gov.uk/government/publications/fair-work-agency-enforcement-policy-statement) (GOV.UK updates on artificial intelligence, 2026-12-23T10:37:35+00:00)
+- UK: [Ms Z Adedoja v Oxleas NHS Foundation Trust: 6010888/2025](https://www.gov.uk/employment-tribunal-decisions/ms-z-adedoja-v-oxleas-nhs-foundation-trust-6010888-slash-2025) (GOV.UK updates on artificial intelligence, 2026-12-23T10:33:54+00:00)
+- UK: [High Street Rental Auctions: Non-statutory guidance](https://www.gov.uk/government/publications/high-street-rental-auctions-non-statutory-guidance) (GOV.UK updates on artificial intelligence, 2026-12-23T10:00:01+00:00)
+- UK: [Privacy notice for applicants, advisers and complainants](https://www.gov.uk/guidance/oisc-privacy-notice) (GOV.UK updates on artificial intelligence, 2026-12-23T09:59:08+00:00)
 
 ## Watched pages that changed
 
-- US: [NIST AI news](https://www.nist.gov/artificial-intelligence)
 - INT: [regulations.ai global tracker (secondary signal)](https://regulations.ai/) (secondary signal)
 
 ## Documents that could not be fetched
@@ -34,13 +36,8 @@
 - au-industry-ai: The operation was aborted due to timeout ([link](https://www.industry.gov.au/science-technology-and-innovation/technology/artificial-intelligence))
 - in-meity: HTTP 403 ([link](https://www.meity.gov.in/))
 - in-pib: HTTP 403 ([link](https://pib.gov.in/allRel.aspx))
-- ca-voluntary-code: fetch failed ([link](https://ised-isde.canada.ca/site/ised/en/voluntary-code-conduct-responsible-development-and-management-advanced-generative-ai-systems))
-- br-pl2338: fetch failed ([link](https://www25.senado.leg.br/web/atividade/materias/-/materia/157233))
-- br-camara: fetch failed ([link](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262))
 - ke-ict: fetch failed ([link](https://www.ict.go.ke/))
 - ch-federal-council: HTTP 404 ([link](https://www.bj.admin.ch/bj/en/home/aktuell/mm.msg-id-104110.html))
-- us-ca-ccpa-adm: empty response ([link](https://cppa.ca.gov/regulations/))
-- us-tx-traiga: empty response ([link](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB149))
 - us-ny-raise: empty response ([link](https://www.nysenate.gov/legislation/bills/2025/S6953))
 - jp-ai-promotion-act: empty response ([link](https://www.japaneselawtranslation.go.jp/en/laws/view/4551))
 - in-it-rules-2026: empty response ([link](https://www.meity.gov.in/documents/act-and-policies))
