@@ -63,21 +63,25 @@ Assurance Sandbox
 
  What Our New Members Say
 
- Capital for impact moves at the speed of trust, so testing the AI that AVPN uses to connect funders with impact organisations across Asia is how we show it is safe, reliable and worthy of that trust. Joining AI Verify Foundation lets us help advance trustworthy AI in the social sector, so charities and funders can adopt it with confidence.
- AVPN
+ At Desay SV Singapore, rigorous testing is central to deploying AI safely and responsibly in vehicles. Through the AI Verify Foundation, we look forward to sharing our automotive engineering and validation experience and working with other members to advance practical approaches to AI assurance.
 
- PRVW works with regulated clients, including financial institutions, where AI has to be shown to be safe before it is trusted. Through AI Verify Foundation, we can have the safeguards on our AI coding agents tested independently, and share what we learn so others can deploy agentic AI with confidence.
- PRVW
+ Desay SV Singapore
 
- As AI becomes increasingly embedded in business and operational workflows, responsible adoption requires more than principles and guidelines. It requires practical testing and evidence that systems are safe, reliable and appropriately governed. Joining AI Verify Foundation gives BHP the opportunity to learn from and contribute to an international community advancing practical approaches to AI testing and ‘machine-speed’ continuous assurance, while bringing the perspective of a global, asset-intensive and safety-critical organisation.
+ The future of finance will still be human, even as it runs supercharged by AI. At SHENTON AI we see a future where agentic AI gives finance teams extraordinary reach and people stay in command. We join the AI Verify Foundation to help build that future with trust that can be shown. So Institutions and people can accelerate agentic AI adoption for finance with confidence. Always in control and with strong safeguards.
 
- BHP
+ SHENTON AI
 
- As a leading employment background screening and MOM qualification verification firm, eeCheck is committed to high standards of compliance and governance. As we develop agentic AI initiatives, we recognise the importance of identifying and mitigating associated risks for our clients. By working closely with the AI Verify Foundation, we aim to strengthen our AI governance and align our practices with recognised industry standards. Maintaining high standards has always been central to our approach and continued success.
- eeCheck
+ At DEX, trust is not just a promise – it is built into how data is exchanged across Singapore&#8217;s national data exchange infrastructure. As we bring AI into the solutions we build for businesses, that trust has to be tested and demonstrated, not assumed, and joining AI Verify Foundation lets us learn from and contribute to a community that is making trustworthy AI practical.
 
- As we bring AI into everyday ERP and HR work for SMEs, our customers need to know that it is accurate, secure and always under human control. Joining AI Verify Foundation helps us build to that standard and share what we learn from running AI in production.
- MUST Technology Pte. Ltd.
+ DEX
+
+ Fangcun AI is committed to advancing AI safety through frontier model evaluations, agent runtime safety solutions and international AI governance. By joining the AI Verify Foundation, we aim to contribute our technical expertise, advance shared evaluation methodologies and assurance standards, and strengthen international collaboration towards safer and more trustworthy AI systems.
+
+ Fangcun AI
+
+ As AI writes more of the world&#8217;s software, trust has to come from independent evidence, not from the code&#8217;s author. ReinforcedAI verifies software against its intended behavior, checks every possible use case, and reproduces every bug it reports, and we joined the AI Verify Foundation to help make evidence-based testing a shared standard for trustworthy AI.
+
+ ReinforcedAI
 
  As AI agents begin to act and transact on people&#8217;s behalf, trust can&#8217;t be assumed; it has to be tested, verified and proven. Joining the AI Verify Foundation lets Affinidi help shape open, interoperable testing standards so responsible AI can be deployed with confidence across borders and industries.
  Affinidi

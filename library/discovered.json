@@ -1,88 +1,81 @@
 {
-  "run_at": "2026-12-23T14:08:29.486Z",
+  "run_at": "2026-12-24T14:10:37.200Z",
   "new_items": [
     {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/guidance/how-to-do-business-with-sellafield-ltd",
-      "title": "How to do business with Sellafield Ltd",
-      "url": "https://www.gov.uk/guidance/how-to-do-business-with-sellafield-ltd",
-      "date": "2026-12-23T12:34:20+00:00"
+      "source": "fr-ai",
+      "label": "US Federal Register: artificial intelligence",
+      "jurisdiction": "US",
+      "id": "2026-26205",
+      "title": "Whistleblower Incentives and Protections",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
+      "date": "2026-12-23",
+      "extra": "Rule"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/employment-tribunal-decisions/miss-e-davies-v-vitadao-and-others-2407247-slash-2024",
-      "title": "Miss E Davies v VitaDAO and Others: 2407247/2024",
-      "url": "https://www.gov.uk/employment-tribunal-decisions/miss-e-davies-v-vitadao-and-others-2407247-slash-2024",
-      "date": "2026-12-23T12:31:01+00:00"
+      "id": "https://www.gov.uk/guidance/reduce-your-risk-from-terrorism-while-abroad",
+      "title": "Reduce your risk from terrorism while abroad",
+      "url": "https://www.gov.uk/guidance/reduce-your-risk-from-terrorism-while-abroad",
+      "date": "2026-12-24T13:13:54+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/guidance/summary-of-the-uk-japan-comprehensive-economic-partnership-agreement",
-      "title": "Trade with Japan",
-      "url": "https://www.gov.uk/guidance/summary-of-the-uk-japan-comprehensive-economic-partnership-agreement",
-      "date": "2026-12-23T12:09:47+00:00"
+      "id": "https://www.gov.uk/government/organisations/department-for-environment-food-rural-affairs/about/personal-information-charter",
+      "title": "Personal information charter - Department for Environment, Food &amp; Rural Affairs",
+      "url": "https://www.gov.uk/government/organisations/department-for-environment-food-rural-affairs/about/personal-information-charter",
+      "date": "2026-12-24T11:45:40+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/employment-appeal-tribunal-decisions/mr-r-dold-v-bridgehead-software-ltd-2026-eat-187",
-      "title": "Mr R Dold v Bridgehead Software Ltd: [2026] EAT 187",
-      "url": "https://www.gov.uk/employment-appeal-tribunal-decisions/mr-r-dold-v-bridgehead-software-ltd-2026-eat-187",
-      "date": "2026-12-23T10:51:01+00:00"
+      "id": "https://www.gov.uk/government/news/2026-government-chemist-conference-report-and-recordings",
+      "title": "2026 Government Chemist Conference report and recordings",
+      "url": "https://www.gov.uk/government/news/2026-government-chemist-conference-report-and-recordings",
+      "date": "2026-12-24T10:59:53+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/fair-work-agency-enforcement-policy-statement",
-      "title": "Fair Work Agency: enforcement policy statement",
-      "url": "https://www.gov.uk/government/publications/fair-work-agency-enforcement-policy-statement",
-      "date": "2026-12-23T10:37:35+00:00"
+      "id": "https://www.gov.uk/guidance/guidance-for-driving-examiners-carrying-out-driving-tests-dt1/1-car-driving-test",
+      "title": "1. Car driving test",
+      "url": "https://www.gov.uk/guidance/guidance-for-driving-examiners-carrying-out-driving-tests-dt1/1-car-driving-test",
+      "date": "2026-12-24T10:20:13+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/employment-tribunal-decisions/ms-z-adedoja-v-oxleas-nhs-foundation-trust-6010888-slash-2025",
-      "title": "Ms Z Adedoja v Oxleas NHS Foundation Trust: 6010888/2025",
-      "url": "https://www.gov.uk/employment-tribunal-decisions/ms-z-adedoja-v-oxleas-nhs-foundation-trust-6010888-slash-2025",
-      "date": "2026-12-23T10:33:54+00:00"
+      "id": "https://www.gov.uk/government/publications/turkey-country-policy-and-information-notes",
+      "title": "Turkey: country policy and information notes",
+      "url": "https://www.gov.uk/government/publications/turkey-country-policy-and-information-notes",
+      "date": "2026-12-24T09:05:59+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/high-street-rental-auctions-non-statutory-guidance",
-      "title": "High Street Rental Auctions: Non-statutory guidance",
-      "url": "https://www.gov.uk/government/publications/high-street-rental-auctions-non-statutory-guidance",
-      "date": "2026-12-23T10:00:01+00:00"
+      "id": "https://www.gov.uk/government/news/man-arrested-for-waste-dumping-at-knowsley-site",
+      "title": "Man arrested for waste dumping at Knowsley site",
+      "url": "https://www.gov.uk/government/news/man-arrested-for-waste-dumping-at-knowsley-site",
+      "date": "2026-12-23T15:29:22+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/guidance/oisc-privacy-notice",
-      "title": "Privacy notice for applicants, advisers and complainants",
-      "url": "https://www.gov.uk/guidance/oisc-privacy-notice",
-      "date": "2026-12-23T09:59:08+00:00"
+      "id": "https://www.gov.uk/government/statistics/building-materials-and-components-statistics-march-2025",
+      "title": "Building materials and components statistics: March 2025",
+      "url": "https://www.gov.uk/government/statistics/building-materials-and-components-statistics-march-2025",
+      "date": "2026-12-23T15:16:57+00:00"
     }
   ],
-  "page_changes": [
-    {
-      "source": "regulations-ai",
-      "label": "regulations.ai global tracker (secondary signal)",
-      "jurisdiction": "INT",
-      "url": "https://regulations.ai/",
-      "signal": true
-    }
-  ],
+  "page_changes": [],
   "errors": [
     {
       "source": "coe-ai-news",
