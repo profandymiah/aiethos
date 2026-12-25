@@ -1,78 +1,14 @@
 {
-  "run_at": "2026-12-24T14:10:37.200Z",
+  "run_at": "2026-12-25T14:05:41.121Z",
   "new_items": [
     {
-      "source": "fr-ai",
-      "label": "US Federal Register: artificial intelligence",
-      "jurisdiction": "US",
-      "id": "2026-26205",
-      "title": "Whistleblower Incentives and Protections",
-      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
-      "date": "2026-12-23",
-      "extra": "Rule"
-    },
-    {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/guidance/reduce-your-risk-from-terrorism-while-abroad",
-      "title": "Reduce your risk from terrorism while abroad",
-      "url": "https://www.gov.uk/guidance/reduce-your-risk-from-terrorism-while-abroad",
-      "date": "2026-12-24T13:13:54+00:00"
-    },
-    {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/organisations/department-for-environment-food-rural-affairs/about/personal-information-charter",
-      "title": "Personal information charter - Department for Environment, Food &amp; Rural Affairs",
-      "url": "https://www.gov.uk/government/organisations/department-for-environment-food-rural-affairs/about/personal-information-charter",
-      "date": "2026-12-24T11:45:40+00:00"
-    },
-    {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/news/2026-government-chemist-conference-report-and-recordings",
-      "title": "2026 Government Chemist Conference report and recordings",
-      "url": "https://www.gov.uk/government/news/2026-government-chemist-conference-report-and-recordings",
-      "date": "2026-12-24T10:59:53+00:00"
-    },
-    {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/guidance/guidance-for-driving-examiners-carrying-out-driving-tests-dt1/1-car-driving-test",
-      "title": "1. Car driving test",
-      "url": "https://www.gov.uk/guidance/guidance-for-driving-examiners-carrying-out-driving-tests-dt1/1-car-driving-test",
-      "date": "2026-12-24T10:20:13+00:00"
-    },
-    {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/turkey-country-policy-and-information-notes",
-      "title": "Turkey: country policy and information notes",
-      "url": "https://www.gov.uk/government/publications/turkey-country-policy-and-information-notes",
-      "date": "2026-12-24T09:05:59+00:00"
-    },
-    {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/news/man-arrested-for-waste-dumping-at-knowsley-site",
-      "title": "Man arrested for waste dumping at Knowsley site",
-      "url": "https://www.gov.uk/government/news/man-arrested-for-waste-dumping-at-knowsley-site",
-      "date": "2026-12-23T15:29:22+00:00"
-    },
-    {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/statistics/building-materials-and-components-statistics-march-2025",
-      "title": "Building materials and components statistics: March 2025",
-      "url": "https://www.gov.uk/government/statistics/building-materials-and-components-statistics-march-2025",
-      "date": "2026-12-23T15:16:57+00:00"
+      "id": "https://www.gov.uk/government/publications/russia-country-policy-and-information-notes",
+      "title": "Russia: country policy and information notes",
+      "url": "https://www.gov.uk/government/publications/russia-country-policy-and-information-notes",
+      "date": "2026-12-24T15:20:16+00:00"
     }
   ],
   "page_changes": [],
