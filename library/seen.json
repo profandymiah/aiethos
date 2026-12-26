@@ -76,7 +76,7 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-25T14:05:41.121Z"
+    "last_checked": "2026-12-26T13:27:47.912Z"
   },
   "uk-bills": {
     "ids": [
@@ -87,10 +87,11 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-25T14:05:41.121Z"
+    "last_checked": "2026-12-26T13:27:47.912Z"
   },
   "govuk-ai": {
     "ids": [
+      "https://www.gov.uk/government/consultations/consultation-on-banning-unlicensed-gambling-sponsorship",
       "https://www.gov.uk/government/publications/bovine-tb-historical-compensation-value-tables",
       "https://www.gov.uk/government/publications/russia-country-policy-and-information-notes",
       "https://www.gov.uk/government/statistics/national-flu-and-covid-19-surveillance-reports-2026-to-2027-season",
@@ -507,7 +508,7 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-25T14:05:41.121Z"
+    "last_checked": "2026-12-26T13:27:47.912Z"
   },
   "ec-ai-news": {
     "ids": [
@@ -540,13 +541,13 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-25T14:05:41.121Z"
+    "last_checked": "2026-12-26T13:27:47.912Z"
   },
   "oecd-ai-news": {
     "ids": [],
     "page_hash": "3715bb5661e197c4b7035d39cc91e1e7986cec269b8eea1670999ee966ff1b2c",
     "initialised": true,
-    "last_checked": "2026-12-25T14:05:41.121Z"
+    "last_checked": "2026-12-26T13:27:47.912Z"
   },
   "coe-ai-news": {
     "ids": [],
@@ -557,18 +558,18 @@
     "ids": [],
     "page_hash": "0ee6ad043e1548a3b66d371c459d0f060c3a8f136d39c9c66fa18ecc792b1be0",
     "initialised": true,
-    "last_checked": "2026-12-25T14:05:41.121Z"
+    "last_checked": "2026-12-26T13:27:47.912Z"
   },
   "nist-ai-news": {
     "ids": [],
     "page_hash": "488f3cc27c839e292d20c6d2c397d3ed73e861a5d42e71302e40a507bd3a3d31",
     "initialised": true,
-    "last_checked": "2026-12-25T14:05:41.121Z"
+    "last_checked": "2026-12-26T13:27:47.912Z"
   },
   "regulations-ai": {
     "ids": [],
     "page_hash": "039277f46c92586411b03cd4c6a8e8b77dca3ee7253d7c2a41daaa29cb5864b4",
     "initialised": true,
-    "last_checked": "2026-12-25T14:05:41.121Z"
+    "last_checked": "2026-12-26T13:27:47.912Z"
   }
 }

@@ -1,14 +1,14 @@
 {
-  "run_at": "2026-12-25T14:05:41.121Z",
+  "run_at": "2026-12-26T13:27:47.912Z",
   "new_items": [
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/russia-country-policy-and-information-notes",
-      "title": "Russia: country policy and information notes",
-      "url": "https://www.gov.uk/government/publications/russia-country-policy-and-information-notes",
-      "date": "2026-12-24T15:20:16+00:00"
+      "id": "https://www.gov.uk/government/consultations/consultation-on-banning-unlicensed-gambling-sponsorship",
+      "title": "Consultation on banning unlicensed gambling sponsorship",
+      "url": "https://www.gov.uk/government/consultations/consultation-on-banning-unlicensed-gambling-sponsorship",
+      "date": "2026-12-26T00:01:04+00:00"
     }
   ],
   "page_changes": [],

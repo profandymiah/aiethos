@@ -1,14 +1,23 @@
 {
-  "run_at": "2026-12-25T13:53:34.817Z",
+  "run_at": "2026-12-26T13:16:30.260Z",
   "changed": [
     {
-      "id": "jp-cao-ai",
-      "title": "Cabinet Office AI policy page (AI Promotion Act, Basic Plan)",
-      "url": "https://www8.cao.go.jp/cstp/ai/index.html",
-      "jurisdiction": "JP",
+      "id": "eu-ai-act",
+      "title": "Regulation (EU) 2024/1689 (AI Act), Official Journal",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202401689",
+      "jurisdiction": "EU",
       "priority": "high",
-      "chars_before": 1456,
-      "chars_after": 1475
+      "chars_before": 699833,
+      "chars_after": 1546
+    },
+    {
+      "id": "eu-eed",
+      "title": "Directive (EU) 2023/1791 Energy Efficiency Directive (data centre reporting)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023L1791",
+      "jurisdiction": "EU",
+      "priority": "medium",
+      "chars_before": 454699,
+      "chars_after": 1546
     },
     {
       "id": "cn-cac",
@@ -16,8 +25,8 @@
       "url": "https://www.cac.gov.cn/",
       "jurisdiction": "CN",
       "priority": "medium",
-      "chars_before": 5279,
-      "chars_after": 5281
+      "chars_before": 5281,
+      "chars_after": 5296
     },
     {
       "id": "vn-gov",
@@ -25,8 +34,8 @@
       "url": "https://xaydungchinhsach.chinhphu.vn/",
       "jurisdiction": "VN",
       "priority": "low",
-      "chars_before": 27216,
-      "chars_after": 27898
+      "chars_before": 27898,
+      "chars_after": 30626
     },
     {
       "id": "br-pl2338",
@@ -36,6 +45,15 @@
       "priority": "high",
       "chars_before": 230241,
       "chars_after": 230241
+    },
+    {
+      "id": "eu-ai-act-eli",
+      "title": "Regulation (EU) 2024/1689 via ELI link",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng",
+      "jurisdiction": "EU",
+      "priority": "high",
+      "chars_before": 592992,
+      "chars_after": 1546
     },
     {
       "id": "us-eo-14179",
@@ -52,8 +70,8 @@
       "url": "https://elaw.klri.re.kr/eng_service/main.do",
       "jurisdiction": "KR",
       "priority": "high",
-      "chars_before": 2191,
-      "chars_after": 2197
+      "chars_before": 2197,
+      "chars_after": 2195
     }
   ],
   "new": [],
@@ -105,12 +123,6 @@
       "title": "PIB press releases on AI (watch page)",
       "url": "https://pib.gov.in/allRel.aspx",
       "error": "HTTP 403"
-    },
-    {
-      "id": "br-camara",
-      "title": "PL 2338/2023 Chamber of Deputies proceeding",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262",
-      "error": "fetch failed"
     },
     {
       "id": "ke-ict",
