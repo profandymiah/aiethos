@@ -1,17 +1,16 @@
 ## Tracked documents that changed
 
-- **eu-ai-act** (EU, high): [Regulation (EU) 2024/1689 (AI Act), Official Journal](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202401689), 699833 to 1546 characters
-- **eu-eed** (EU, medium): [Directive (EU) 2023/1791 Energy Efficiency Directive (data centre reporting)](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023L1791), 454699 to 1546 characters
-- **cn-cac** (CN, medium): [Cyberspace Administration of China (English site)](https://www.cac.gov.cn/), 5281 to 5296 characters
-- **vn-gov** (VN, low): [Vietnam Government portal (legal documents)](https://xaydungchinhsach.chinhphu.vn/), 27898 to 30626 characters
+- **eu-ai-act** (EU, high): [Regulation (EU) 2024/1689 (AI Act), Official Journal](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202401689), 1546 to 1531 characters
+- **eu-eed** (EU, medium): [Directive (EU) 2023/1791 Energy Efficiency Directive (data centre reporting)](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023L1791), 1546 to 1531 characters
+- **vn-gov** (VN, low): [Vietnam Government portal (legal documents)](https://xaydungchinhsach.chinhphu.vn/), 30626 to 29898 characters
 - **br-pl2338** (BR, high): [PL 2338/2023 (AI Legal Framework): Senate bill page](https://www25.senado.leg.br/web/atividade/materias/-/materia/157233), 230241 to 230241 characters
-- **eu-ai-act-eli** (EU, high): [Regulation (EU) 2024/1689 via ELI link](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng), 592992 to 1546 characters
+- **eu-ai-act-eli** (EU, high): [Regulation (EU) 2024/1689 via ELI link](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng), 1546 to 1531 characters
 - **us-eo-14179** (US, high): [Executive Order 14179: Removing Barriers to American Leadership in AI](https://www.federalregister.gov/documents/2025/01/31/2025-02172/removing-barriers-to-american-leadership-in-artificial-intelligence), 13782 to 13782 characters
-- **kr-ai-basic-act** (KR, high): [AI Basic Act (English translation)](https://elaw.klri.re.kr/eng_service/main.do), 2197 to 2195 characters
+- **kr-ai-basic-act** (KR, high): [AI Basic Act (English translation)](https://elaw.klri.re.kr/eng_service/main.do), 2195 to 2119 characters
 
-## New items found
+## Watched pages that changed
 
-- UK: [Consultation on banning unlicensed gambling sponsorship](https://www.gov.uk/government/consultations/consultation-on-banning-unlicensed-gambling-sponsorship) (GOV.UK updates on artificial intelligence, 2026-12-26T00:01:04+00:00)
+- INT: [regulations.ai global tracker (secondary signal)](https://regulations.ai/) (secondary signal)
 
 ## Documents that could not be fetched
 

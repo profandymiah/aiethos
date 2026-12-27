@@ -1,17 +1,15 @@
 {
-  "run_at": "2026-12-26T13:27:47.912Z",
-  "new_items": [
+  "run_at": "2026-12-27T13:36:08.860Z",
+  "new_items": [],
+  "page_changes": [
     {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/consultations/consultation-on-banning-unlicensed-gambling-sponsorship",
-      "title": "Consultation on banning unlicensed gambling sponsorship",
-      "url": "https://www.gov.uk/government/consultations/consultation-on-banning-unlicensed-gambling-sponsorship",
-      "date": "2026-12-26T00:01:04+00:00"
+      "source": "regulations-ai",
+      "label": "regulations.ai global tracker (secondary signal)",
+      "jurisdiction": "INT",
+      "url": "https://regulations.ai/",
+      "signal": true
     }
   ],
-  "page_changes": [],
   "errors": [
     {
       "source": "coe-ai-news",

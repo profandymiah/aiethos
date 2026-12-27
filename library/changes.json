@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-26T13:16:30.260Z",
+  "run_at": "2026-12-27T13:25:06.708Z",
   "changed": [
     {
       "id": "eu-ai-act",
@@ -7,8 +7,8 @@
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202401689",
       "jurisdiction": "EU",
       "priority": "high",
-      "chars_before": 699833,
-      "chars_after": 1546
+      "chars_before": 1546,
+      "chars_after": 1531
     },
     {
       "id": "eu-eed",
@@ -16,17 +16,8 @@
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023L1791",
       "jurisdiction": "EU",
       "priority": "medium",
-      "chars_before": 454699,
-      "chars_after": 1546
-    },
-    {
-      "id": "cn-cac",
-      "title": "Cyberspace Administration of China (English site)",
-      "url": "https://www.cac.gov.cn/",
-      "jurisdiction": "CN",
-      "priority": "medium",
-      "chars_before": 5281,
-      "chars_after": 5296
+      "chars_before": 1546,
+      "chars_after": 1531
     },
     {
       "id": "vn-gov",
@@ -34,8 +25,8 @@
       "url": "https://xaydungchinhsach.chinhphu.vn/",
       "jurisdiction": "VN",
       "priority": "low",
-      "chars_before": 27898,
-      "chars_after": 30626
+      "chars_before": 30626,
+      "chars_after": 29898
     },
     {
       "id": "br-pl2338",
@@ -52,8 +43,8 @@
       "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng",
       "jurisdiction": "EU",
       "priority": "high",
-      "chars_before": 592992,
-      "chars_after": 1546
+      "chars_before": 1546,
+      "chars_after": 1531
     },
     {
       "id": "us-eo-14179",
@@ -70,8 +61,8 @@
       "url": "https://elaw.klri.re.kr/eng_service/main.do",
       "jurisdiction": "KR",
       "priority": "high",
-      "chars_before": 2197,
-      "chars_after": 2195
+      "chars_before": 2195,
+      "chars_after": 2119
     }
   ],
   "new": [],
