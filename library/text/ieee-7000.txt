@@ -109,17 +109,9 @@ Learn More About IEEE CertifAIEd™ Training
 
 Related Standards
 Adaptive Instructional Systems
-IEEE P2247.1™
-
-Standard for the Classification of Adaptive Instructional Systems
-
 IEEE P2247.2™
 
 Interoperability Standards for Adaptive Instructional Systems (AISs)
-
-IEEE P2247.3™
-
-Recommended Practices for Evaluation of Adaptive Instructional Systems
 
 IEEE P2247.4™
 

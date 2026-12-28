@@ -1,23 +1,14 @@
 {
-  "run_at": "2026-12-27T13:25:06.708Z",
+  "run_at": "2026-12-28T16:45:58.167Z",
   "changed": [
     {
-      "id": "eu-ai-act",
-      "title": "Regulation (EU) 2024/1689 (AI Act), Official Journal",
-      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202401689",
-      "jurisdiction": "EU",
-      "priority": "high",
-      "chars_before": 1546,
-      "chars_after": 1531
-    },
-    {
-      "id": "eu-eed",
-      "title": "Directive (EU) 2023/1791 Energy Efficiency Directive (data centre reporting)",
-      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023L1791",
-      "jurisdiction": "EU",
+      "id": "cn-cac",
+      "title": "Cyberspace Administration of China (English site)",
+      "url": "https://www.cac.gov.cn/",
+      "jurisdiction": "CN",
       "priority": "medium",
-      "chars_before": 1546,
-      "chars_after": 1531
+      "chars_before": 5296,
+      "chars_after": 5278
     },
     {
       "id": "vn-gov",
@@ -25,8 +16,8 @@
       "url": "https://xaydungchinhsach.chinhphu.vn/",
       "jurisdiction": "VN",
       "priority": "low",
-      "chars_before": 30626,
-      "chars_after": 29898
+      "chars_before": 29898,
+      "chars_after": 29797
     },
     {
       "id": "br-pl2338",
@@ -43,8 +34,8 @@
       "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng",
       "jurisdiction": "EU",
       "priority": "high",
-      "chars_before": 1546,
-      "chars_after": 1531
+      "chars_before": 1531,
+      "chars_after": 592992
     },
     {
       "id": "us-eo-14179",
@@ -53,7 +44,7 @@
       "jurisdiction": "US",
       "priority": "high",
       "chars_before": 13782,
-      "chars_after": 13782
+      "chars_after": 13740
     },
     {
       "id": "kr-ai-basic-act",
@@ -61,8 +52,26 @@
       "url": "https://elaw.klri.re.kr/eng_service/main.do",
       "jurisdiction": "KR",
       "priority": "high",
-      "chars_before": 2195,
-      "chars_after": 2119
+      "chars_before": 2119,
+      "chars_after": 2176
+    },
+    {
+      "id": "oecd-dd-guidance",
+      "title": "OECD Due Diligence Guidance for Responsible AI",
+      "url": "https://www.oecd.org/en/publications.html",
+      "jurisdiction": "INT",
+      "priority": "medium",
+      "chars_before": 4517,
+      "chars_after": 4501
+    },
+    {
+      "id": "ieee-7000",
+      "title": "IEEE 7000 series ethics standards overview",
+      "url": "https://standards.ieee.org/initiatives/autonomous-intelligence-systems/",
+      "jurisdiction": "INT",
+      "priority": "low",
+      "chars_before": 7926,
+      "chars_after": 7757
     }
   ],
   "new": [],
@@ -90,6 +99,18 @@
       "title": "Energy and AI (IEA report on data centre electricity demand)",
       "url": "https://www.iea.org/reports/energy-and-ai",
       "error": "HTTP 403"
+    },
+    {
+      "id": "eu-ai-act",
+      "title": "Regulation (EU) 2024/1689 (AI Act), Official Journal",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202401689",
+      "error": "empty response"
+    },
+    {
+      "id": "eu-eed",
+      "title": "Directive (EU) 2023/1791 Energy Efficiency Directive (data centre reporting)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023L1791",
+      "error": "empty response"
     },
     {
       "id": "us-ca-sb53",
@@ -155,12 +176,6 @@
       "id": "sg-agentic",
       "title": "Model AI Governance Framework for Agentic AI",
       "url": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches",
-      "error": "empty response"
-    },
-    {
-      "id": "oecd-dd-guidance",
-      "title": "OECD Due Diligence Guidance for Responsible AI",
-      "url": "https://www.oecd.org/en/publications.html",
       "error": "empty response"
     }
   ]
