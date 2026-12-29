@@ -1,6 +1,25 @@
 {
-  "run_at": "2026-12-28T16:56:01.796Z",
-  "new_items": [],
+  "run_at": "2026-12-29T15:17:44.569Z",
+  "new_items": [
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/publications/russian-oil-services-ban",
+      "title": "Maritime Services Ban and Oil Price Cap: licences and reporting forms",
+      "url": "https://www.gov.uk/government/publications/russian-oil-services-ban",
+      "date": "2026-12-29T10:53:35+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/publications/report-receipt-of-waste-choose-a-software-provider",
+      "title": "Report receipt of waste: choose a software provider",
+      "url": "https://www.gov.uk/government/publications/report-receipt-of-waste-choose-a-software-provider",
+      "date": "2026-12-29T10:38:22+00:00"
+    }
+  ],
   "page_changes": [
     {
       "source": "regulations-ai",

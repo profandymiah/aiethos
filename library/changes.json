@@ -1,14 +1,32 @@
 {
-  "run_at": "2026-12-28T16:45:58.167Z",
+  "run_at": "2026-12-29T15:05:05.841Z",
   "changed": [
+    {
+      "id": "un-panel-page",
+      "title": "UN Independent International Scientific Panel on AI",
+      "url": "https://www.un.org/independent-international-scientific-panel-ai/en",
+      "jurisdiction": "INT",
+      "priority": "high",
+      "chars_before": 2956,
+      "chars_after": 2956
+    },
+    {
+      "id": "un-dialogue-page",
+      "title": "UN Global Dialogue on AI Governance",
+      "url": "https://www.un.org/global-dialogue-ai-governance/en",
+      "jurisdiction": "INT",
+      "priority": "high",
+      "chars_before": 4043,
+      "chars_after": 4094
+    },
     {
       "id": "cn-cac",
       "title": "Cyberspace Administration of China (English site)",
       "url": "https://www.cac.gov.cn/",
       "jurisdiction": "CN",
       "priority": "medium",
-      "chars_before": 5296,
-      "chars_after": 5278
+      "chars_before": 5278,
+      "chars_after": 2934
     },
     {
       "id": "vn-gov",
@@ -16,8 +34,8 @@
       "url": "https://xaydungchinhsach.chinhphu.vn/",
       "jurisdiction": "VN",
       "priority": "low",
-      "chars_before": 29898,
-      "chars_after": 29797
+      "chars_before": 29797,
+      "chars_after": 28938
     },
     {
       "id": "br-pl2338",
@@ -29,22 +47,13 @@
       "chars_after": 230241
     },
     {
-      "id": "eu-ai-act-eli",
-      "title": "Regulation (EU) 2024/1689 via ELI link",
-      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng",
-      "jurisdiction": "EU",
-      "priority": "high",
-      "chars_before": 1531,
-      "chars_after": 592992
-    },
-    {
       "id": "us-eo-14179",
       "title": "Executive Order 14179: Removing Barriers to American Leadership in AI",
       "url": "https://www.federalregister.gov/documents/2025/01/31/2025-02172/removing-barriers-to-american-leadership-in-artificial-intelligence",
       "jurisdiction": "US",
       "priority": "high",
-      "chars_before": 13782,
-      "chars_after": 13740
+      "chars_before": 13740,
+      "chars_after": 13882
     },
     {
       "id": "kr-ai-basic-act",
@@ -52,26 +61,17 @@
       "url": "https://elaw.klri.re.kr/eng_service/main.do",
       "jurisdiction": "KR",
       "priority": "high",
-      "chars_before": 2119,
-      "chars_after": 2176
+      "chars_before": 2176,
+      "chars_after": 2190
     },
     {
-      "id": "oecd-dd-guidance",
-      "title": "OECD Due Diligence Guidance for Responsible AI",
-      "url": "https://www.oecd.org/en/publications.html",
+      "id": "paris-statement",
+      "title": "Statement on Inclusive and Sustainable AI (Paris AI Action Summit)",
+      "url": "https://www.elysee.fr/en/emmanuel-macron/2025/02/11/statement-on-inclusive-and-sustainable-artificial-intelligence-for-people-and-the-planet",
       "jurisdiction": "INT",
-      "priority": "medium",
-      "chars_before": 4517,
-      "chars_after": 4501
-    },
-    {
-      "id": "ieee-7000",
-      "title": "IEEE 7000 series ethics standards overview",
-      "url": "https://standards.ieee.org/initiatives/autonomous-intelligence-systems/",
-      "jurisdiction": "INT",
-      "priority": "low",
-      "chars_before": 7926,
-      "chars_after": 7757
+      "priority": "high",
+      "chars_before": 7534,
+      "chars_after": 7522
     }
   ],
   "new": [],
@@ -122,7 +122,7 @@
       "id": "au-industry-ai",
       "title": "Australian Government: Safe and responsible AI",
       "url": "https://www.industry.gov.au/science-technology-and-innovation/technology/artificial-intelligence",
-      "error": "HTTP 403"
+      "error": "The operation was aborted due to timeout"
     },
     {
       "id": "in-meity",
@@ -176,6 +176,12 @@
       "id": "sg-agentic",
       "title": "Model AI Governance Framework for Agentic AI",
       "url": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches",
+      "error": "empty response"
+    },
+    {
+      "id": "oecd-dd-guidance",
+      "title": "OECD Due Diligence Guidance for Responsible AI",
+      "url": "https://www.oecd.org/en/publications.html",
       "error": "empty response"
     }
   ]
