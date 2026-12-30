@@ -36,14 +36,14 @@ CIVIL ACT
 FRAMEWORK ACT ON THE DEVELOPMENT O...
 CRIMINAL ACT
 Recently Viewed
+ENFORCEMENT DECREE OF THE ACT ON R...
+미입력
+FRAMEWORK ACT ON KOREAN LANGUAGE
+ENFORCEMENT DECREE OF THE LICENSED...
+PROSECUTION SERVICE ACT
 ENFORCEMENT DECREE OF THE ENVIRONM...
 ENFORCEMENT DECREE OF YOUTH ACTIVI...
 ENFORCEMENT DECREE OF THE FRAMEWOR...
-ENFORCEMENT DECREE OF THE INCOME T...
-FRAMEWORK ACT ON SOCIAL SECURITY
-NATIONAL GAMBLING CONTROL COMMISSI...
-NON-CONTENTIOUS CASE PROCEDURE ACT...
-ENFORCEMENT DECREE OF THE ACT ON S...
 By Legal Field By Ministry By Subject
 Constitution
 Administration
@@ -74,16 +74,16 @@ If you have any questions or comments about our servies, let us know. We will ge
 
 Go to
 Translation Statistics
-Current Laws 3,114
-Former Laws 21,652
+Current Laws 3,116
+Former Laws 21,655
 Current 1
 Former 0
 Constitution
 Current 1,608
 Former 12,542
 Statutes
-Current 1,419
-Former 9,037
+Current 1,421
+Former 9,040
 Enforcement Decrees
 Current 3
 Former 9

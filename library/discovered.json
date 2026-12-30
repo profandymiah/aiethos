@@ -1,23 +1,60 @@
 {
-  "run_at": "2026-12-29T15:17:44.569Z",
+  "run_at": "2026-12-30T14:36:10.080Z",
   "new_items": [
     {
-      "source": "govuk-ai",
-      "label": "GOV.UK updates on artificial intelligence",
-      "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/russian-oil-services-ban",
-      "title": "Maritime Services Ban and Oil Price Cap: licences and reporting forms",
-      "url": "https://www.gov.uk/government/publications/russian-oil-services-ban",
-      "date": "2026-12-29T10:53:35+00:00"
+      "source": "fr-ai",
+      "label": "US Federal Register: artificial intelligence",
+      "jurisdiction": "US",
+      "id": "2026-26468",
+      "title": "Joint Employer Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act",
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26468/joint-employer-status-under-the-fair-labor-standards-act-family-and-medical-leave-act-and-migrant",
+      "date": "2026-12-29",
+      "extra": "Rule"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/report-receipt-of-waste-choose-a-software-provider",
-      "title": "Report receipt of waste: choose a software provider",
-      "url": "https://www.gov.uk/government/publications/report-receipt-of-waste-choose-a-software-provider",
-      "date": "2026-12-29T10:38:22+00:00"
+      "id": "https://www.gov.uk/government/publications/training-and-development-under-the-animals-scientific-procedures-act",
+      "title": "Training and development under the Animals (Scientific Procedures) Act 1986",
+      "url": "https://www.gov.uk/government/publications/training-and-development-under-the-animals-scientific-procedures-act",
+      "date": "2026-12-30T13:56:35+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/publications/mhra-womens-health-programme-2026-2030",
+      "title": "MHRA Women’s Health Programme 2026-2030",
+      "url": "https://www.gov.uk/government/publications/mhra-womens-health-programme-2026-2030",
+      "date": "2026-12-30T11:28:20+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/employment-tribunal-decisions/ms-n-mcpherson-v-dental-rooms-group-ltd-2302173-slash-2023",
+      "title": "Ms N McPherson v Dental Rooms Group Ltd: 2302173/2023",
+      "url": "https://www.gov.uk/employment-tribunal-decisions/ms-n-mcpherson-v-dental-rooms-group-ltd-2302173-slash-2023",
+      "date": "2026-12-30T09:12:05+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/hmrc-internal-manuals/enquiry-manual/em1350",
+      "title": "EM1350 - Human Rights Act 1998 and Enquiries",
+      "url": "https://www.gov.uk/hmrc-internal-manuals/enquiry-manual/em1350",
+      "date": "2026-12-30T00:00:00+00:00"
+    },
+    {
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/news/uk-government-position-on-us-strikes-on-cuba-29-december",
+      "title": "UK Government position on US strikes on Cuba: 29 December",
+      "url": "https://www.gov.uk/government/news/uk-government-position-on-us-strikes-on-cuba-29-december",
+      "date": "2026-12-29T21:45:00+00:00"
     }
   ],
   "page_changes": [
