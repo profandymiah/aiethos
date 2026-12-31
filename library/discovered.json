@@ -1,63 +1,69 @@
 {
-  "run_at": "2026-12-30T14:36:10.080Z",
+  "run_at": "2026-12-31T14:47:36.741Z",
   "new_items": [
     {
-      "source": "fr-ai",
-      "label": "US Federal Register: artificial intelligence",
-      "jurisdiction": "US",
-      "id": "2026-26468",
-      "title": "Joint Employer Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act",
-      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26468/joint-employer-status-under-the-fair-labor-standards-act-family-and-medical-leave-act-and-migrant",
-      "date": "2026-12-29",
-      "extra": "Rule"
+      "source": "govuk-ai",
+      "label": "GOV.UK updates on artificial intelligence",
+      "jurisdiction": "UK",
+      "id": "https://www.gov.uk/government/news/2026-wraps-with-the-lowest-small-boat-arrivals-in-6-years",
+      "title": "2026 wraps with the lowest small boat arrivals in 6 years",
+      "url": "https://www.gov.uk/government/news/2026-wraps-with-the-lowest-small-boat-arrivals-in-6-years",
+      "date": "2026-12-31T13:33:16+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/training-and-development-under-the-animals-scientific-procedures-act",
-      "title": "Training and development under the Animals (Scientific Procedures) Act 1986",
-      "url": "https://www.gov.uk/government/publications/training-and-development-under-the-animals-scientific-procedures-act",
-      "date": "2026-12-30T13:56:35+00:00"
+      "id": "https://www.gov.uk/employment-tribunal-decisions/a-hughes-v-pacifica-appliance-services-ltd-6022182-slash-2025",
+      "title": "A Hughes v Pacifica Appliance Services Ltd: 6022182/2025",
+      "url": "https://www.gov.uk/employment-tribunal-decisions/a-hughes-v-pacifica-appliance-services-ltd-6022182-slash-2025",
+      "date": "2026-12-31T10:41:58+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/publications/mhra-womens-health-programme-2026-2030",
-      "title": "MHRA Women’s Health Programme 2026-2030",
-      "url": "https://www.gov.uk/government/publications/mhra-womens-health-programme-2026-2030",
-      "date": "2026-12-30T11:28:20+00:00"
+      "id": "https://www.gov.uk/employment-tribunal-decisions/mrs-t-wild-v-sales-group-support-and-others-6006261-slash-2024",
+      "title": "Mrs T Wild v Sales Group Support and Others: 6006261/2024",
+      "url": "https://www.gov.uk/employment-tribunal-decisions/mrs-t-wild-v-sales-group-support-and-others-6006261-slash-2024",
+      "date": "2026-12-31T09:58:13+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/employment-tribunal-decisions/ms-n-mcpherson-v-dental-rooms-group-ltd-2302173-slash-2023",
-      "title": "Ms N McPherson v Dental Rooms Group Ltd: 2302173/2023",
-      "url": "https://www.gov.uk/employment-tribunal-decisions/ms-n-mcpherson-v-dental-rooms-group-ltd-2302173-slash-2023",
-      "date": "2026-12-30T09:12:05+00:00"
+      "id": "https://www.gov.uk/government/groups/defence-medical",
+      "title": "Defence Medical",
+      "url": "https://www.gov.uk/government/groups/defence-medical",
+      "date": "2026-12-31T09:30:44+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/hmrc-internal-manuals/enquiry-manual/em1350",
-      "title": "EM1350 - Human Rights Act 1998 and Enquiries",
-      "url": "https://www.gov.uk/hmrc-internal-manuals/enquiry-manual/em1350",
-      "date": "2026-12-30T00:00:00+00:00"
+      "id": "https://www.gov.uk/government/groups/defence-medical-services",
+      "title": "Defence Medical Services (DMS)",
+      "url": "https://www.gov.uk/government/groups/defence-medical-services",
+      "date": "2026-12-31T09:29:48+00:00"
     },
     {
       "source": "govuk-ai",
       "label": "GOV.UK updates on artificial intelligence",
       "jurisdiction": "UK",
-      "id": "https://www.gov.uk/government/news/uk-government-position-on-us-strikes-on-cuba-29-december",
-      "title": "UK Government position on US strikes on Cuba: 29 December",
-      "url": "https://www.gov.uk/government/news/uk-government-position-on-us-strikes-on-cuba-29-december",
-      "date": "2026-12-29T21:45:00+00:00"
+      "id": "https://www.gov.uk/guidance/risley-prison",
+      "title": "Risley Prison",
+      "url": "https://www.gov.uk/guidance/risley-prison",
+      "date": "2026-12-31T09:02:41+00:00"
     }
   ],
   "page_changes": [
+    {
+      "source": "nist-ai-news",
+      "label": "NIST AI news",
+      "jurisdiction": "US",
+      "url": "https://www.nist.gov/artificial-intelligence",
+      "signal": false
+    },
     {
       "source": "regulations-ai",
       "label": "regulations.ai global tracker (secondary signal)",

@@ -77,7 +77,7 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-30T14:36:10.080Z"
+    "last_checked": "2026-12-31T14:47:36.741Z"
   },
   "uk-bills": {
     "ids": [
@@ -88,10 +88,20 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-30T14:36:10.080Z"
+    "last_checked": "2026-12-31T14:47:36.741Z"
   },
   "govuk-ai": {
     "ids": [
+      "https://www.gov.uk/government/news/2026-wraps-with-the-lowest-small-boat-arrivals-in-6-years",
+      "https://www.gov.uk/guidance/check-genuine-hmrc-contact-that-uses-more-than-one-communication-method",
+      "https://www.gov.uk/employment-tribunal-decisions/a-hughes-v-pacifica-appliance-services-ltd-6022182-slash-2025",
+      "https://www.gov.uk/employment-tribunal-decisions/mrs-t-wild-v-sales-group-support-and-others-6006261-slash-2024",
+      "https://www.gov.uk/government/publications/slc-board-meeting-minutes-2026",
+      "https://www.gov.uk/government/groups/defence-medical",
+      "https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026",
+      "https://www.gov.uk/government/groups/defence-medical-services",
+      "https://www.gov.uk/government/organisations/food-standards-agency/about/recruitment",
+      "https://www.gov.uk/guidance/risley-prison",
       "https://www.gov.uk/government/publications/training-and-development-under-the-animals-scientific-procedures-act",
       "https://www.gov.uk/government/publications/mhra-womens-health-programme-2026-2030",
       "https://www.gov.uk/government/publications/planning-appeals-procedural-guide",
@@ -114,7 +124,6 @@
       "https://www.gov.uk/government/organisations/department-for-environment-food-rural-affairs/about/personal-information-charter",
       "https://www.gov.uk/government/news/2026-government-chemist-conference-report-and-recordings",
       "https://www.gov.uk/guidance/guidance-for-driving-examiners-carrying-out-driving-tests-dt1/1-car-driving-test",
-      "https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026",
       "https://www.gov.uk/government/publications/syria-country-policy-and-information-notes",
       "https://www.gov.uk/government/news/man-arrested-for-waste-dumping-at-knowsley-site",
       "https://www.gov.uk/government/statistics/building-materials-and-components-statistics-march-2025",
@@ -154,7 +163,6 @@
       "https://www.gov.uk/government/publications/uk-singapore-trade-agreement-documents",
       "https://www.gov.uk/administrative-appeals-tribunal-decisions/adam-davies-v-1-information-commissioner-2-transport-for-london-2026-ukut-477-aac",
       "https://www.gov.uk/government/publications/charities-detailed-guidance-notes",
-      "https://www.gov.uk/government/organisations/food-standards-agency/about/recruitment",
       "https://www.gov.uk/government/news/iagci-invites-tenders-to-evaluate-selected-home-office-country-information-products",
       "https://www.gov.uk/algorithmic-transparency-records/office-for-national-statistics-survey-assist",
       "https://www.gov.uk/government/publications/service-leavers-pack",
@@ -285,7 +293,6 @@
       "https://www.gov.uk/government/consultations/local-audit-account-publication-requirements-and-psaa-surplus-funds",
       "https://www.gov.uk/government/speeches/partnership-with-europe-not-separation-the-answer-for-britain",
       "https://www.gov.uk/guidance/case-management-guidance/how-to-work-with-children",
-      "https://www.gov.uk/government/publications/slc-board-meeting-minutes-2026",
       "https://www.gov.uk/government/publications/revised-statutory-guidance-for-the-conduct-of-domestic-homicide-reviews",
       "https://www.gov.uk/employment-tribunal-decisions/ms-b-hutchinson-and-others-v-county-durham-and-darlington-nhs-foundation-trust-2501192-slash-2024-and-others",
       "https://www.gov.uk/government/publications/replacing-animals-in-science-strategy-one-year-on",
@@ -406,7 +413,6 @@
       "https://www.gov.uk/government/publications/innovative-licensing-and-access-pathway-ilap",
       "https://www.gov.uk/government/collections/defence-export-support",
       "https://www.gov.uk/administrative-appeals-tribunal-decisions/z-and-z-v-norfolk-county-council-sen-2026-ukut-401-aac",
-      "https://www.gov.uk/guidance/check-genuine-hmrc-contact-that-uses-more-than-one-communication-method",
       "https://www.gov.uk/government/organisations/intellectual-property-office/about/complaints-procedure",
       "https://www.gov.uk/residential-property-tribunal-decisions/10-waldegrave-court-upminster-rm14-1uu-lon-slash-00ar-slash-mra-slash-2026-slash-0267",
       "https://www.gov.uk/residential-property-tribunal-decisions/14-moody-road-london-se15-5jb-lon-slash-00be-slash-hin-slash-2025-slash-0630",
@@ -516,7 +522,7 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-30T14:36:10.080Z"
+    "last_checked": "2026-12-31T14:47:36.741Z"
   },
   "ec-ai-news": {
     "ids": [
@@ -549,13 +555,13 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-30T14:36:10.080Z"
+    "last_checked": "2026-12-31T14:47:36.741Z"
   },
   "oecd-ai-news": {
     "ids": [],
     "page_hash": "3715bb5661e197c4b7035d39cc91e1e7986cec269b8eea1670999ee966ff1b2c",
     "initialised": true,
-    "last_checked": "2026-12-30T14:36:10.080Z"
+    "last_checked": "2026-12-31T14:47:36.741Z"
   },
   "coe-ai-news": {
     "ids": [],
@@ -566,18 +572,18 @@
     "ids": [],
     "page_hash": "0ee6ad043e1548a3b66d371c459d0f060c3a8f136d39c9c66fa18ecc792b1be0",
     "initialised": true,
-    "last_checked": "2026-12-30T14:36:10.080Z"
+    "last_checked": "2026-12-31T14:47:36.741Z"
   },
   "nist-ai-news": {
     "ids": [],
-    "page_hash": "488f3cc27c839e292d20c6d2c397d3ed73e861a5d42e71302e40a507bd3a3d31",
+    "page_hash": "41b46e2258f8ed7c1fcdbd56de89bf6c1d8a0e008c53057f7d299b6094c25607",
     "initialised": true,
-    "last_checked": "2026-12-30T14:36:10.080Z"
+    "last_checked": "2026-12-31T14:47:36.741Z"
   },
   "regulations-ai": {
     "ids": [],
-    "page_hash": "2bba01f501babefdab08942d4b50d0ef4753cb2984cd44d9a8b719c7c76540df",
+    "page_hash": "f7c89b1834dfc1c80e0ee1698dad63f9cad9e487ff60a2eaeb8762e83d90180b",
     "initialised": true,
-    "last_checked": "2026-12-30T14:36:10.080Z"
+    "last_checked": "2026-12-31T14:47:36.741Z"
   }
 }

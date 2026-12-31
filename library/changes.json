@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-30T14:24:54.182Z",
+  "run_at": "2026-12-31T14:37:14.033Z",
   "changed": [
     {
       "id": "cn-cac",
@@ -7,8 +7,8 @@
       "url": "https://www.cac.gov.cn/",
       "jurisdiction": "CN",
       "priority": "medium",
-      "chars_before": 2934,
-      "chars_after": 5253
+      "chars_before": 5253,
+      "chars_after": 5210
     },
     {
       "id": "vn-gov",
@@ -16,8 +16,8 @@
       "url": "https://xaydungchinhsach.chinhphu.vn/",
       "jurisdiction": "VN",
       "priority": "low",
-      "chars_before": 28938,
-      "chars_after": 28329
+      "chars_before": 28329,
+      "chars_after": 29042
     },
     {
       "id": "br-pl2338",
@@ -29,22 +29,13 @@
       "chars_after": 230241
     },
     {
-      "id": "br-camara",
-      "title": "PL 2338/2023 Chamber of Deputies proceeding",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262",
-      "jurisdiction": "BR",
-      "priority": "medium",
-      "chars_before": 232051,
-      "chars_after": 232051
-    },
-    {
       "id": "us-eo-14179",
       "title": "Executive Order 14179: Removing Barriers to American Leadership in AI",
       "url": "https://www.federalregister.gov/documents/2025/01/31/2025-02172/removing-barriers-to-american-leadership-in-artificial-intelligence",
       "jurisdiction": "US",
       "priority": "high",
-      "chars_before": 13882,
-      "chars_after": 13884
+      "chars_before": 13884,
+      "chars_after": 1239
     },
     {
       "id": "kr-ai-basic-act",
@@ -52,8 +43,8 @@
       "url": "https://elaw.klri.re.kr/eng_service/main.do",
       "jurisdiction": "KR",
       "priority": "high",
-      "chars_before": 2190,
-      "chars_after": 2142
+      "chars_before": 2142,
+      "chars_after": 2148
     }
   ],
   "new": [],
@@ -134,12 +125,6 @@
       "id": "us-ny-raise",
       "title": "New York RAISE Act (frontier AI safety)",
       "url": "https://www.nysenate.gov/legislation/bills/2025/S6953",
-      "error": "empty response"
-    },
-    {
-      "id": "cn-labelling",
-      "title": "Measures for Labeling AI-Generated Synthetic Content (translation)",
-      "url": "https://www.chinalawtranslate.com/en/ai-labeling/",
       "error": "empty response"
     },
     {

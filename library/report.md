@@ -1,23 +1,23 @@
 ## Tracked documents that changed
 
-- **cn-cac** (CN, medium): [Cyberspace Administration of China (English site)](https://www.cac.gov.cn/), 2934 to 5253 characters
-- **vn-gov** (VN, low): [Vietnam Government portal (legal documents)](https://xaydungchinhsach.chinhphu.vn/), 28938 to 28329 characters
+- **cn-cac** (CN, medium): [Cyberspace Administration of China (English site)](https://www.cac.gov.cn/), 5253 to 5210 characters
+- **vn-gov** (VN, low): [Vietnam Government portal (legal documents)](https://xaydungchinhsach.chinhphu.vn/), 28329 to 29042 characters
 - **br-pl2338** (BR, high): [PL 2338/2023 (AI Legal Framework): Senate bill page](https://www25.senado.leg.br/web/atividade/materias/-/materia/157233), 230241 to 230241 characters
-- **br-camara** (BR, medium): [PL 2338/2023 Chamber of Deputies proceeding](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262), 232051 to 232051 characters
-- **us-eo-14179** (US, high): [Executive Order 14179: Removing Barriers to American Leadership in AI](https://www.federalregister.gov/documents/2025/01/31/2025-02172/removing-barriers-to-american-leadership-in-artificial-intelligence), 13882 to 13884 characters
-- **kr-ai-basic-act** (KR, high): [AI Basic Act (English translation)](https://elaw.klri.re.kr/eng_service/main.do), 2190 to 2142 characters
+- **us-eo-14179** (US, high): [Executive Order 14179: Removing Barriers to American Leadership in AI](https://www.federalregister.gov/documents/2025/01/31/2025-02172/removing-barriers-to-american-leadership-in-artificial-intelligence), 13884 to 1239 characters
+- **kr-ai-basic-act** (KR, high): [AI Basic Act (English translation)](https://elaw.klri.re.kr/eng_service/main.do), 2142 to 2148 characters
 
 ## New items found
 
-- US: [Joint Employer Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act](https://www.federalregister.gov/documents/2026/12/29/2026-26468/joint-employer-status-under-the-fair-labor-standards-act-family-and-medical-leave-act-and-migrant) (US Federal Register: artificial intelligence, 2026-12-29)
-- UK: [Training and development under the Animals (Scientific Procedures) Act 1986](https://www.gov.uk/government/publications/training-and-development-under-the-animals-scientific-procedures-act) (GOV.UK updates on artificial intelligence, 2026-12-30T13:56:35+00:00)
-- UK: [MHRA Women’s Health Programme 2026-2030](https://www.gov.uk/government/publications/mhra-womens-health-programme-2026-2030) (GOV.UK updates on artificial intelligence, 2026-12-30T11:28:20+00:00)
-- UK: [Ms N McPherson v Dental Rooms Group Ltd: 2302173/2023](https://www.gov.uk/employment-tribunal-decisions/ms-n-mcpherson-v-dental-rooms-group-ltd-2302173-slash-2023) (GOV.UK updates on artificial intelligence, 2026-12-30T09:12:05+00:00)
-- UK: [EM1350 - Human Rights Act 1998 and Enquiries](https://www.gov.uk/hmrc-internal-manuals/enquiry-manual/em1350) (GOV.UK updates on artificial intelligence, 2026-12-30T00:00:00+00:00)
-- UK: [UK Government position on US strikes on Cuba: 29 December](https://www.gov.uk/government/news/uk-government-position-on-us-strikes-on-cuba-29-december) (GOV.UK updates on artificial intelligence, 2026-12-29T21:45:00+00:00)
+- UK: [2026 wraps with the lowest small boat arrivals in 6 years](https://www.gov.uk/government/news/2026-wraps-with-the-lowest-small-boat-arrivals-in-6-years) (GOV.UK updates on artificial intelligence, 2026-12-31T13:33:16+00:00)
+- UK: [A Hughes v Pacifica Appliance Services Ltd: 6022182/2025](https://www.gov.uk/employment-tribunal-decisions/a-hughes-v-pacifica-appliance-services-ltd-6022182-slash-2025) (GOV.UK updates on artificial intelligence, 2026-12-31T10:41:58+00:00)
+- UK: [Mrs T Wild v Sales Group Support and Others: 6006261/2024](https://www.gov.uk/employment-tribunal-decisions/mrs-t-wild-v-sales-group-support-and-others-6006261-slash-2024) (GOV.UK updates on artificial intelligence, 2026-12-31T09:58:13+00:00)
+- UK: [Defence Medical](https://www.gov.uk/government/groups/defence-medical) (GOV.UK updates on artificial intelligence, 2026-12-31T09:30:44+00:00)
+- UK: [Defence Medical Services (DMS)](https://www.gov.uk/government/groups/defence-medical-services) (GOV.UK updates on artificial intelligence, 2026-12-31T09:29:48+00:00)
+- UK: [Risley Prison](https://www.gov.uk/guidance/risley-prison) (GOV.UK updates on artificial intelligence, 2026-12-31T09:02:41+00:00)
 
 ## Watched pages that changed
 
+- US: [NIST AI news](https://www.nist.gov/artificial-intelligence)
 - INT: [regulations.ai global tracker (secondary signal)](https://regulations.ai/) (secondary signal)
 
 ## Documents that could not be fetched
@@ -35,7 +35,6 @@
 - ke-ict: fetch failed ([link](https://www.ict.go.ke/))
 - ch-federal-council: HTTP 404 ([link](https://www.bj.admin.ch/bj/en/home/aktuell/mm.msg-id-104110.html))
 - us-ny-raise: empty response ([link](https://www.nysenate.gov/legislation/bills/2025/S6953))
-- cn-labelling: empty response ([link](https://www.chinalawtranslate.com/en/ai-labeling/))
 - jp-ai-promotion-act: empty response ([link](https://www.japaneselawtranslation.go.jp/en/laws/view/4551))
 - in-it-rules-2026: empty response ([link](https://www.meity.gov.in/documents/act-and-policies))
 - sg-agentic: empty response ([link](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches))
