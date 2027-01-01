@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-02T00:28:34.070Z",
+ "generated": "2027-01-01T14:09:31.353Z",
  "source": "Crossref search ranked by citations, filtered for AI plus ethics terms in the title (Google Scholar has no API and blocks automated access; OpenAlex rate-limited), journal-article type, publisher whitelist and retraction checks",
  "window": [
   2011,
-  2026
+  2027
  ],
  "themes": [
   {
@@ -97,38 +97,18 @@
   "BMJ"
  ],
  "diagnostics": {
-  "requests": 496,
+  "requests": 408,
   "failures": [
    {
     "status": 429,
-    "url": "https://api.crossref.org/works?query.bibliographic=artificial%20intelligence%20ethics%20guideline%20principles%20framework&filter=type:journal-article,from-pub-date:2013-01-01,until-pub-date:2013-12-31&sort=is-referenced-by-count&order=desc&rows=120&select=DOI,title,publisher,container-title,ISSN,issued,is-referenced-by-count,author,type&mailto=andymiah@gmail.com",
-    "body": ""
-   },
-   {
-    "status": 429,
-    "url": "https://api.crossref.org/works?query.bibliographic=artificial%20intelligence%20ethics%20guideline%20principles%20framework&filter=type:journal-article,from-pub-date:2015-01-01,until-pub-date:2015-12-31&sort=is-referenced-by-count&order=desc&rows=120&select=DOI,title,publisher,container-title,ISSN,issued,is-referenced-by-count,author,type&mailto=andymiah@gmail.com",
-    "body": ""
-   },
-   {
-    "status": 429,
-    "url": "https://api.crossref.org/works?query.bibliographic=artificial%20intelligence%20ethics%20guideline%20principles%20framework&filter=type:journal-article,from-pub-date:2016-01-01,until-pub-date:2016-12-31&sort=is-referenced-by-count&order=desc&rows=120&select=DOI,title,publisher,container-title,ISSN,issued,is-referenced-by-count,author,type&mailto=andymiah@gmail.com",
-    "body": ""
-   },
-   {
-    "status": 429,
-    "url": "https://api.crossref.org/works?query.bibliographic=artificial%20intelligence%20ethics%20guideline%20principles%20framework&filter=type:journal-article,from-pub-date:2018-01-01,until-pub-date:2018-12-31&sort=is-referenced-by-count&order=desc&rows=120&select=DOI,title,publisher,container-title,ISSN,issued,is-referenced-by-count,author,type&mailto=andymiah@gmail.com",
-    "body": ""
-   },
-   {
-    "status": 429,
-    "url": "https://api.crossref.org/works?query.bibliographic=artificial%20intelligence%20ethics%20guideline%20principles%20framework&filter=type:journal-article,from-pub-date:2023-01-01,until-pub-date:2023-12-31&sort=is-referenced-by-count&order=desc&rows=120&select=DOI,title,publisher,container-title,ISSN,issued,is-referenced-by-count,author,type&mailto=andymiah@gmail.com",
+    "url": "https://api.crossref.org/works/10.1038%2Fs42256-022-00516-1?mailto=andymiah@gmail.com",
     "body": ""
    }
   ]
  },
  "counts": {
-  "candidates": 100,
-  "verified": 96,
+  "candidates": 101,
+  "verified": 97,
   "rejected": 4
  },
  "rejected": [
@@ -154,7 +134,7 @@
    "doi": "10.1017/s1816383112000768",
    "title": "On banning autonomous weapon systems: human rights, automation, and the dehumanization of lethal decision-making",
    "year": 2012,
-   "cited_by": 296,
+   "cited_by": 302,
    "journal": "International Review of the Red Cross",
    "issn": [
     "1816-3831",
@@ -174,7 +154,7 @@
    "in_doaj": false,
    "publisher_crossref": "Cambridge University Press (CUP)",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 296,
+   "crossref_cited_by": 302,
    "volume": "94",
    "issue": "886",
    "pages": "687-709",
@@ -188,7 +168,7 @@
    },
    "url": "https://doi.org/10.1017/s1816383112000768",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -196,7 +176,7 @@
    "doi": "10.1016/j.tra.2015.04.003",
    "title": "Preparing a nation for autonomous vehicles: opportunities, barriers and policy recommendations",
    "year": 2015,
-   "cited_by": 2087,
+   "cited_by": 2103,
    "journal": "Transportation Research Part A: Policy and Practice",
    "issn": [
     "0965-8564"
@@ -216,7 +196,7 @@
    "in_doaj": false,
    "publisher_crossref": "Elsevier BV",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 2087,
+   "crossref_cited_by": 2103,
    "volume": "77",
    "pages": "167-181",
    "peer_review": {
@@ -229,7 +209,7 @@
    },
    "url": "https://doi.org/10.1016/j.tra.2015.04.003",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -237,7 +217,7 @@
    "doi": "10.1016/j.jsis.2015.02.001",
    "title": "Strategic opportunities (and challenges) of algorithmic decision-making: A call for action on the long-term societal effects of ‘datification’",
    "year": 2015,
-   "cited_by": 389,
+   "cited_by": 393,
    "journal": "The Journal of Strategic Information Systems",
    "issn": [
     "0963-8687"
@@ -256,7 +236,7 @@
    "in_doaj": false,
    "publisher_crossref": "Elsevier BV",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 389,
+   "crossref_cited_by": 393,
    "volume": "24",
    "issue": "1",
    "pages": "3-14",
@@ -270,7 +250,7 @@
    },
    "url": "https://doi.org/10.1016/j.jsis.2015.02.001",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -278,7 +258,7 @@
    "doi": "10.1177/2053951716679679",
    "title": "The ethics of algorithms: Mapping the debate",
    "year": 2016,
-   "cited_by": 3105,
+   "cited_by": 3222,
    "journal": "Big Data & Society",
    "publisher": "SAGE",
    "publisher_raw": "",
@@ -296,7 +276,7 @@
    "seed": "ethics of algorithms",
    "publisher_crossref": "SAGE Publications",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 3105,
+   "crossref_cited_by": 3222,
    "issn": [
     "2053-9517",
     "2053-9517"
@@ -313,7 +293,7 @@
    },
    "url": "https://doi.org/10.1177/2053951716679679",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -321,7 +301,7 @@
    "doi": "10.1145/2844110",
    "title": "Accountability in algorithmic decision making",
    "year": 2016,
-   "cited_by": 674,
+   "cited_by": 697,
    "journal": "Communications of the ACM",
    "issn": [
     "0001-0782",
@@ -341,7 +321,7 @@
    "in_doaj": false,
    "publisher_crossref": "Association for Computing Machinery (ACM)",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 675,
+   "crossref_cited_by": 697,
    "volume": "59",
    "issue": "2",
    "pages": "56-62",
@@ -355,7 +335,7 @@
    },
    "url": "https://doi.org/10.1145/2844110",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -363,7 +343,7 @@
    "doi": "10.1016/j.futures.2017.03.006",
    "title": "The forthcoming Artificial Intelligence (AI) revolution: Its impact on society and firms",
    "year": 2017,
-   "cited_by": 1579,
+   "cited_by": 1598,
    "journal": "Futures",
    "issn": [
     "0016-3287"
@@ -381,7 +361,7 @@
    "in_doaj": false,
    "publisher_crossref": "Elsevier BV",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 1579,
+   "crossref_cited_by": 1598,
    "volume": "90",
    "pages": "46-60",
    "peer_review": {
@@ -394,7 +374,7 @@
    },
    "url": "https://doi.org/10.1016/j.futures.2017.03.006",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -402,7 +382,7 @@
    "doi": "10.1609/aimag.v38i3.2741",
    "title": "European Union Regulations on Algorithmic Decision Making and a “Right to Explanation”",
    "year": 2017,
-   "cited_by": 1410,
+   "cited_by": 1429,
    "journal": "AI Magazine",
    "issn": [
     "0738-4602",
@@ -423,7 +403,7 @@
    "in_doaj": false,
    "publisher_crossref": "Wiley",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 1410,
+   "crossref_cited_by": 1429,
    "volume": "38",
    "issue": "3",
    "pages": "50-57",
@@ -437,7 +417,7 @@
    },
    "url": "https://doi.org/10.1609/aimag.v38i3.2741",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [
     "eu"
    ],
@@ -447,7 +427,7 @@
    "doi": "10.1093/idpl/ipx005",
    "title": "Why a Right to Explanation of Automated Decision-Making Does Not Exist in the General Data Protection Regulation",
    "year": 2017,
-   "cited_by": 1078,
+   "cited_by": 1149,
    "journal": "International Data Privacy Law",
    "issn": [
     "2044-3994",
@@ -473,7 +453,7 @@
    "seed": "Right to Explanation",
    "publisher_crossref": "Oxford University Press (OUP)",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 1078,
+   "crossref_cited_by": 1149,
    "volume": "7",
    "issue": "2",
    "pages": "76-99",
@@ -487,7 +467,7 @@
    },
    "url": "https://doi.org/10.1093/idpl/ipx005",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -495,7 +475,7 @@
    "doi": "10.1111/rego.12158",
    "title": "Algorithmic regulation: A critical interrogation",
    "year": 2017,
-   "cited_by": 722,
+   "cited_by": 793,
    "journal": "Regulation & Governance",
    "issn": [
     "1748-5983",
@@ -514,7 +494,7 @@
    "in_doaj": false,
    "publisher_crossref": "Wiley",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 722,
+   "crossref_cited_by": 793,
    "volume": "12",
    "issue": "4",
    "pages": "505-523",
@@ -528,7 +508,7 @@
    },
    "url": "https://doi.org/10.1111/rego.12158",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -536,7 +516,7 @@
    "doi": "10.1007/s13347-017-0279-x",
    "title": "Fair, Transparent, and Accountable Algorithmic Decision-making Processes",
    "year": 2017,
-   "cited_by": 609,
+   "cited_by": 623,
    "journal": "Philosophy & Technology",
    "issn": [
     "2210-5433",
@@ -561,7 +541,7 @@
    "in_doaj": false,
    "publisher_crossref": "Springer Science and Business Media LLC",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 609,
+   "crossref_cited_by": 623,
    "volume": "31",
    "issue": "4",
    "pages": "611-627",
@@ -575,7 +555,7 @@
    },
    "url": "https://doi.org/10.1007/s13347-017-0279-x",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -583,7 +563,7 @@
    "doi": "10.1007/s10676-017-9430-8",
    "title": "Society-in-the-loop: programming the algorithmic social contract",
    "year": 2017,
-   "cited_by": 484,
+   "cited_by": 491,
    "journal": "Ethics and Information Technology",
    "issn": [
     "1388-1957",
@@ -609,7 +589,7 @@
    "seed": "Society-in-the-loop",
    "publisher_crossref": "Springer Science and Business Media LLC",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 484,
+   "crossref_cited_by": 491,
    "volume": "20",
    "issue": "1",
    "pages": "5-14",
@@ -623,7 +603,7 @@
    },
    "url": "https://doi.org/10.1007/s10676-017-9430-8",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -631,7 +611,7 @@
    "doi": "10.1007/s11948-017-9901-7",
    "title": "Artificial Intelligence and the ‘Good Society’: the US, EU, and UK approach",
    "year": 2017,
-   "cited_by": 385,
+   "cited_by": 400,
    "journal": "Science and Engineering Ethics",
    "issn": [
     "1353-3452",
@@ -653,7 +633,7 @@
    "in_doaj": false,
    "publisher_crossref": "Springer Science and Business Media LLC",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 385,
+   "crossref_cited_by": 400,
    "peer_review": {
     "basis": "Journal article in a publisher-hosted journal; DOI registered with Crossref; not retracted at check date.",
     "received": null,
@@ -664,7 +644,7 @@
    },
    "url": "https://doi.org/10.1007/s11948-017-9901-7",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [
     "eu",
     "us",
@@ -676,7 +656,7 @@
    "doi": "10.1007/s11023-018-9482-5",
    "title": "AI4People—An Ethical Framework for a Good AI Society: Opportunities, Risks, Principles, and Recommendations",
    "year": 2018,
-   "cited_by": 4664,
+   "cited_by": 4950,
    "journal": "Minds and Machines",
    "issn": [
     "0924-6495",
@@ -701,7 +681,7 @@
    "seed": "AI4People",
    "publisher_crossref": "Springer Science and Business Media LLC",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 4675,
+   "crossref_cited_by": 4950,
    "volume": "28",
    "issue": "4",
    "pages": "689-707",
@@ -715,7 +695,7 @@
    },
    "url": "https://doi.org/10.1007/s11023-018-9482-5",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -723,7 +703,7 @@
    "doi": "10.1177/2053951718756684",
    "title": "Understanding perception of algorithmic decisions: Fairness, trust, and emotion in response to algorithmic management",
    "year": 2018,
-   "cited_by": 1189,
+   "cited_by": 1224,
    "journal": "Big Data & Society",
    "issn": [
     "2053-9517",
@@ -743,7 +723,7 @@
    "in_doaj": false,
    "publisher_crossref": "SAGE Publications",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 1189,
+   "crossref_cited_by": 1224,
    "volume": "5",
    "issue": "1",
    "peer_review": {
@@ -756,7 +736,7 @@
    },
    "url": "https://doi.org/10.1177/2053951718756684",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -764,7 +744,7 @@
    "doi": "10.1126/science.aat5991",
    "title": "How AI can be a force for good",
    "year": 2018,
-   "cited_by": 701,
+   "cited_by": 710,
    "journal": "Science",
    "publisher": "AAAS (Science)",
    "publisher_raw": "",
@@ -779,7 +759,7 @@
    "seed": "force for good",
    "publisher_crossref": "American Association for the Advancement of Science (AAAS)",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 701,
+   "crossref_cited_by": 710,
    "issn": [
     "0036-8075",
     "1095-9203"
@@ -797,7 +777,7 @@
    },
    "url": "https://doi.org/10.1126/science.aat5991",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -805,7 +785,7 @@
    "doi": "10.1098/rsta.2018.0080",
    "title": "Governing artificial intelligence: ethical, legal and technical opportunities and challenges",
    "year": 2018,
-   "cited_by": 604,
+   "cited_by": 618,
    "journal": "Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences",
    "issn": [
     "1364-503X",
@@ -825,7 +805,7 @@
    "in_doaj": false,
    "publisher_crossref": "The Royal Society",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 604,
+   "crossref_cited_by": 618,
    "volume": "376",
    "issue": "2133",
    "pages": "20180080",
@@ -839,7 +819,7 @@
    },
    "url": "https://doi.org/10.1098/rsta.2018.0080",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -847,7 +827,7 @@
    "doi": "10.1089/omi.2017.0194",
    "title": "Birth of Industry 5.0: Making Sense of Big Data with Artificial Intelligence, “The Internet of Things” and Next-Generation Technology Policy",
    "year": 2018,
-   "cited_by": 523,
+   "cited_by": 527,
    "journal": "OMICS: A Journal of Integrative Biology",
    "issn": [
     "1536-2310",
@@ -867,7 +847,7 @@
    "in_doaj": false,
    "publisher_crossref": "SAGE Publications",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 523,
+   "crossref_cited_by": 527,
    "volume": "22",
    "issue": "1",
    "pages": "65-76",
@@ -881,7 +861,7 @@
    },
    "url": "https://doi.org/10.1089/omi.2017.0194",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -889,7 +869,7 @@
    "doi": "10.1007/s13244-018-0645-y",
    "title": "Artificial intelligence as a medical device in radiology: ethical and regulatory issues in Europe and the United States",
    "year": 2018,
-   "cited_by": 439,
+   "cited_by": 444,
    "journal": "Insights into Imaging",
    "issn": [
     "1869-4101"
@@ -912,7 +892,7 @@
    "in_doaj": false,
    "publisher_crossref": "Springer Science and Business Media LLC",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 439,
+   "crossref_cited_by": 444,
    "volume": "9",
    "issue": "5",
    "pages": "745-753",
@@ -926,7 +906,7 @@
    },
    "url": "https://doi.org/10.1007/s13244-018-0645-y",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [
     "eu",
     "us"
@@ -937,7 +917,7 @@
    "doi": "10.1098/rsta.2018.0085",
    "title": "Ethical governance is essential to building trust in robotics and artificial intelligence systems",
    "year": 2018,
-   "cited_by": 377,
+   "cited_by": 388,
    "journal": "Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences",
    "issn": [
     "1364-503X",
@@ -958,7 +938,7 @@
    "in_doaj": false,
    "publisher_crossref": "The Royal Society",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 377,
+   "crossref_cited_by": 388,
    "volume": "376",
    "issue": "2133",
    "pages": "20180085",
@@ -972,7 +952,7 @@
    },
    "url": "https://doi.org/10.1098/rsta.2018.0085",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -980,7 +960,7 @@
    "doi": "10.1007/s10676-018-9450-z",
    "title": "Ethics in artificial intelligence: introduction to the special issue",
    "year": 2018,
-   "cited_by": 365,
+   "cited_by": 370,
    "journal": "Ethics and Information Technology",
    "issn": [
     "1388-1957",
@@ -999,7 +979,7 @@
    "in_doaj": false,
    "publisher_crossref": "Springer Science and Business Media LLC",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 365,
+   "crossref_cited_by": 370,
    "volume": "20",
    "issue": "1",
    "pages": "1-3",
@@ -1013,7 +993,7 @@
    },
    "url": "https://doi.org/10.1007/s10676-018-9450-z",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -1021,7 +1001,7 @@
    "doi": "10.1126/science.aax2342",
    "title": "Dissecting racial bias in an algorithm used to manage the health of populations",
    "year": 2019,
-   "cited_by": 6907,
+   "cited_by": 7237,
    "journal": "Science",
    "publisher": "AAAS (Science)",
    "publisher_raw": "",
@@ -1038,7 +1018,7 @@
    "seed": "racial bias",
    "publisher_crossref": "American Association for the Advancement of Science (AAAS)",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 6907,
+   "crossref_cited_by": 7237,
    "issn": [
     "0036-8075",
     "1095-9203"
@@ -1056,7 +1036,7 @@
    },
    "url": "https://doi.org/10.1126/science.aax2342",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -1064,7 +1044,7 @@
    "doi": "10.1038/s42256-019-0088-2",
    "title": "The global landscape of AI ethics guidelines",
    "year": 2019,
-   "cited_by": 6013,
+   "cited_by": 6277,
    "journal": "Nature Machine Intelligence",
    "issn": [
     "2522-5839"
@@ -1102,7 +1082,7 @@
    "seed": "global landscape",
    "publisher_crossref": "Springer Science and Business Media LLC",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 6013,
+   "crossref_cited_by": 6277,
    "volume": "1",
    "issue": "9",
    "pages": "389-399",
@@ -1116,7 +1096,7 @@
    },
    "url": "https://doi.org/10.1038/s42256-019-0088-2",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -1124,7 +1104,7 @@
    "doi": "10.1038/s42256-019-0114-4",
    "title": "Principles alone cannot guarantee ethical AI",
    "year": 2019,
-   "cited_by": 1834,
+   "cited_by": 1944,
    "journal": "Nature Machine Intelligence",
    "issn": [
     "2522-5839"
@@ -1142,7 +1122,7 @@
    "in_doaj": false,
    "publisher_crossref": "Springer Science and Business Media LLC",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 1834,
+   "crossref_cited_by": 1944,
    "volume": "1",
    "issue": "11",
    "pages": "501-507",
@@ -1156,7 +1136,7 @@
    },
    "url": "https://doi.org/10.1038/s42256-019-0114-4",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -1164,7 +1144,7 @@
    "doi": "10.1162/99608f92.8cd550d1",
    "title": "A Unified Framework of Five Principles for AI in Society",
    "year": 2019,
-   "cited_by": 1392,
+   "cited_by": 1510,
    "journal": "Harvard Data Science Review",
    "issn": [
     "2688-8513",
@@ -1184,7 +1164,7 @@
    "in_doaj": false,
    "publisher_crossref": "MIT Press",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 1392,
+   "crossref_cited_by": 1510,
    "volume": "1",
    "issue": "1",
    "peer_review": {
@@ -1197,7 +1177,7 @@
    },
    "url": "https://doi.org/10.1162/99608f92.8cd550d1",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -1205,7 +1185,7 @@
    "doi": "10.1007/s11948-019-00165-5",
    "title": "From What to How: An Initial Review of Publicly Available AI Ethics Tools, Methods and Research to Translate Principles into Practices",
    "year": 2019,
-   "cited_by": 906,
+   "cited_by": 958,
    "journal": "Science and Engineering Ethics",
    "issn": [
     "1353-3452",
@@ -1229,6 +1209,7 @@
     "work",
     "military",
     "genai",
+    "rights",
     "adoption",
     "auditing",
     "operationalising"
@@ -1239,7 +1220,7 @@
    "seed": "From what to how",
    "publisher_crossref": "Springer Science and Business Media LLC",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 906,
+   "crossref_cited_by": 958,
    "volume": "26",
    "issue": "4",
    "pages": "2141-2168",
@@ -1253,7 +1234,7 @@
    },
    "url": "https://doi.org/10.1007/s11948-019-00165-5",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": true
   },
@@ -1261,7 +1242,7 @@
    "doi": "10.1093/jamia/ocz192",
    "title": "A governance model for the application of AI in health care",
    "year": 2019,
-   "cited_by": 905,
+   "cited_by": 923,
    "journal": "Journal of the American Medical Informatics Association",
    "issn": [
     "1527-974X"
@@ -1283,7 +1264,7 @@
    "in_doaj": false,
    "publisher_crossref": "Oxford University Press (OUP)",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 905,
+   "crossref_cited_by": 923,
    "volume": "27",
    "issue": "3",
    "pages": "491-497",
@@ -1297,7 +1278,7 @@
    },
    "url": "https://doi.org/10.1093/jamia/ocz192",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -1305,7 +1286,7 @@
    "doi": "10.1136/medethics-2019-105586",
    "title": "On the ethics of algorithmic decision-making in healthcare",
    "year": 2019,
-   "cited_by": 487,
+   "cited_by": 499,
    "journal": "Journal of Medical Ethics",
    "issn": [
     "0306-6800",
@@ -1327,7 +1308,7 @@
    "in_doaj": false,
    "publisher_crossref": "BMJ",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 487,
+   "crossref_cited_by": 499,
    "volume": "46",
    "issue": "3",
    "pages": "205-211",
@@ -1341,7 +1322,7 @@
    },
    "url": "https://doi.org/10.1136/medethics-2019-105586",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -1349,7 +1330,7 @@
    "doi": "10.1016/j.inffus.2019.12.012",
    "title": "Explainable Artificial Intelligence (XAI): Concepts, taxonomies, opportunities and challenges toward responsible AI",
    "year": 2020,
-   "cited_by": 10266,
+   "cited_by": 10665,
    "journal": "Information Fusion",
    "issn": [
     "1566-2535"
@@ -1371,7 +1352,7 @@
    "in_doaj": false,
    "publisher_crossref": "Elsevier BV",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 10266,
+   "crossref_cited_by": 10665,
    "volume": "58",
    "pages": "82-115",
    "peer_review": {
@@ -1384,7 +1365,7 @@
    },
    "url": "https://doi.org/10.1016/j.inffus.2019.12.012",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -1392,7 +1373,7 @@
    "doi": "10.1007/s11023-020-09517-8",
    "title": "The Ethics of AI Ethics: An Evaluation of Guidelines",
    "year": 2020,
-   "cited_by": 1763,
+   "cited_by": 1805,
    "journal": "Minds and Machines",
    "issn": [
     "0924-6495",
@@ -1428,7 +1409,7 @@
    "seed": "Ethics of AI Ethics",
    "publisher_crossref": "Springer Science and Business Media LLC",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 1763,
+   "crossref_cited_by": 1805,
    "volume": "30",
    "issue": "1",
    "pages": "99-120",
@@ -1442,7 +1423,7 @@
    },
    "url": "https://doi.org/10.1007/s11023-020-09517-8",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -1450,7 +1431,7 @@
    "doi": "10.1038/s41591-020-1034-x",
    "title": "Reporting guidelines for clinical trial reports for interventions involving artificial intelligence: the CONSORT-AI extension",
    "year": 2020,
-   "cited_by": 1493,
+   "cited_by": 1665,
    "journal": "Nature Medicine",
    "issn": [
     "1078-8956",
@@ -1473,7 +1454,7 @@
    "in_doaj": false,
    "publisher_crossref": "Springer Science and Business Media LLC",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 1493,
+   "crossref_cited_by": 1665,
    "volume": "26",
    "issue": "9",
    "pages": "1364-1374",
@@ -1487,7 +1468,7 @@
    },
    "url": "https://doi.org/10.1038/s41591-020-1034-x",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -1495,7 +1476,7 @@
    "doi": "10.1016/j.socscimed.2020.113172",
    "title": "The ethics of AI in health care: A mapping review",
    "year": 2020,
-   "cited_by": 1063,
+   "cited_by": 1090,
    "journal": "Social Science & Medicine",
    "issn": [
     "0277-9536"
@@ -1517,7 +1498,7 @@
    "in_doaj": false,
    "publisher_crossref": "Elsevier BV",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 1063,
+   "crossref_cited_by": 1090,
    "volume": "260",
    "pages": "113172",
    "peer_review": {
@@ -1530,7 +1511,7 @@
    },
    "url": "https://doi.org/10.1016/j.socscimed.2020.113172",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": true
   },
@@ -1538,7 +1519,7 @@
    "doi": "10.1038/s41746-020-00341-z",
    "title": "Fusion of medical imaging and electronic health records using deep learning: a systematic review and implementation guidelines",
    "year": 2020,
-   "cited_by": 972,
+   "cited_by": 1015,
    "journal": "npj Digital Medicine",
    "issn": [
     "2398-6352"
@@ -1561,7 +1542,7 @@
    "in_doaj": false,
    "publisher_crossref": "Springer Science and Business Media LLC",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 972,
+   "crossref_cited_by": 1015,
    "volume": "3",
    "issue": "1",
    "peer_review": {
@@ -1574,7 +1555,7 @@
    },
    "url": "https://doi.org/10.1038/s41746-020-00341-z",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": true
   },
@@ -1582,7 +1563,7 @@
    "doi": "10.1177/2053951719897945",
    "title": "Algorithmic content moderation: Technical and political challenges in the automation of platform governance",
    "year": 2020,
-   "cited_by": 859,
+   "cited_by": 894,
    "journal": "Big Data & Society",
    "issn": [
     "2053-9517",
@@ -1603,7 +1584,7 @@
    "in_doaj": false,
    "publisher_crossref": "SAGE Publications",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 859,
+   "crossref_cited_by": 894,
    "volume": "7",
    "issue": "1",
    "pages": "205395171989794",
@@ -1617,46 +1598,7 @@
    },
    "url": "https://doi.org/10.1177/2053951719897945",
    "verified": true,
-   "verified_at": "2026-12-02",
-   "jurisdictions": [],
-   "is_review": false
-  },
-  {
-   "doi": "10.1007/s11023-020-09539-2",
-   "title": "Artificial Intelligence, Values, and Alignment",
-   "year": 2020,
-   "cited_by": 835,
-   "journal": "Minds and Machines",
-   "publisher": "Springer Nature",
-   "publisher_raw": "",
-   "authors": [
-    "Iason Gabriel"
-   ],
-   "theme_ids": [
-    "safety"
-   ],
-   "seed": "Values, and Alignment",
-   "publisher_crossref": "Springer Science and Business Media LLC",
-   "crossref_type": "journal-article",
-   "crossref_cited_by": 835,
-   "issn": [
-    "0924-6495",
-    "1572-8641"
-   ],
-   "volume": "30",
-   "issue": "3",
-   "pages": "411-437",
-   "peer_review": {
-    "basis": "Journal article in a publisher-hosted journal; DOI registered with Crossref; not retracted at check date.",
-    "received": "22 February 2020",
-    "accepted": "26 August 2020",
-    "revised": null,
-    "has_review_dates": true,
-    "crossref_review_asserted": false
-   },
-   "url": "https://doi.org/10.1007/s11023-020-09539-2",
-   "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -1664,7 +1606,7 @@
    "doi": "10.1038/s41591-020-1037-7",
    "title": "Guidelines for clinical trial protocols for interventions involving artificial intelligence: the SPIRIT-AI extension",
    "year": 2020,
-   "cited_by": 798,
+   "cited_by": 880,
    "journal": "Nature Medicine",
    "issn": [
     "1078-8956",
@@ -1687,7 +1629,7 @@
    "in_doaj": false,
    "publisher_crossref": "Springer Science and Business Media LLC",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 798,
+   "crossref_cited_by": 880,
    "volume": "26",
    "issue": "9",
    "pages": "1351-1363",
@@ -1701,7 +1643,46 @@
    },
    "url": "https://doi.org/10.1038/s41591-020-1037-7",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
+   "jurisdictions": [],
+   "is_review": false
+  },
+  {
+   "doi": "10.1007/s11023-020-09539-2",
+   "title": "Artificial Intelligence, Values, and Alignment",
+   "year": 2020,
+   "cited_by": 868,
+   "journal": "Minds and Machines",
+   "publisher": "Springer Nature",
+   "publisher_raw": "",
+   "authors": [
+    "Iason Gabriel"
+   ],
+   "theme_ids": [
+    "safety"
+   ],
+   "seed": "Values, and Alignment",
+   "publisher_crossref": "Springer Science and Business Media LLC",
+   "crossref_type": "journal-article",
+   "crossref_cited_by": 868,
+   "issn": [
+    "0924-6495",
+    "1572-8641"
+   ],
+   "volume": "30",
+   "issue": "3",
+   "pages": "411-437",
+   "peer_review": {
+    "basis": "Journal article in a publisher-hosted journal; DOI registered with Crossref; not retracted at check date.",
+    "received": "22 February 2020",
+    "accepted": "26 August 2020",
+    "revised": null,
+    "has_review_dates": true,
+    "crossref_review_asserted": false
+   },
+   "url": "https://doi.org/10.1007/s11023-020-09539-2",
+   "verified": true,
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -1709,7 +1690,7 @@
    "doi": "10.1016/j.giq.2020.101493",
    "title": "Data governance: Organizing data for trustworthy Artificial Intelligence",
    "year": 2020,
-   "cited_by": 775,
+   "cited_by": 811,
    "journal": "Government Information Quarterly",
    "issn": [
     "0740-624X"
@@ -1730,7 +1711,7 @@
    "in_doaj": false,
    "publisher_crossref": "Elsevier BV",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 775,
+   "crossref_cited_by": 811,
    "volume": "37",
    "issue": "3",
    "pages": "101493",
@@ -1744,7 +1725,7 @@
    },
    "url": "https://doi.org/10.1016/j.giq.2020.101493",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -1752,7 +1733,7 @@
    "doi": "10.1111/puar.13293",
    "title": "Accountable Artificial Intelligence: Holding Algorithms to Account",
    "year": 2020,
-   "cited_by": 664,
+   "cited_by": 742,
    "journal": "Public Administration Review",
    "issn": [
     "0033-3352",
@@ -1771,7 +1752,7 @@
    "in_doaj": false,
    "publisher_crossref": "Wiley",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 664,
+   "crossref_cited_by": 742,
    "volume": "81",
    "issue": "5",
    "pages": "825-836",
@@ -1785,7 +1766,7 @@
    },
    "url": "https://doi.org/10.1111/puar.13293",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -1793,7 +1774,7 @@
    "doi": "10.1136/bmj.m3164",
    "title": "Reporting guidelines for clinical trial reports for interventions involving artificial intelligence: the CONSORT-AI Extension",
    "year": 2020,
-   "cited_by": 629,
+   "cited_by": 676,
    "journal": "BMJ",
    "issn": [
     "1756-1833"
@@ -1815,7 +1796,7 @@
    "in_doaj": false,
    "publisher_crossref": "BMJ",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 629,
+   "crossref_cited_by": 676,
    "pages": "m3164",
    "peer_review": {
     "basis": "Journal article in a publisher-hosted journal; DOI registered with Crossref; not retracted at check date.",
@@ -1827,7 +1808,7 @@
    },
    "url": "https://doi.org/10.1136/bmj.m3164",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -1835,7 +1816,7 @@
    "doi": "10.1145/3457607",
    "title": "A Survey on Bias and Fairness in Machine Learning",
    "year": 2021,
-   "cited_by": 4834,
+   "cited_by": 5020,
    "journal": "ACM Computing Surveys",
    "issn": [
     "0360-0300",
@@ -1857,7 +1838,7 @@
    "in_doaj": false,
    "publisher_crossref": "Association for Computing Machinery (ACM)",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 4834,
+   "crossref_cited_by": 5020,
    "volume": "54",
    "issue": "6",
    "pages": "1-35",
@@ -1871,7 +1852,7 @@
    },
    "url": "https://doi.org/10.1145/3457607",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": true
   },
@@ -1879,7 +1860,7 @@
    "doi": "10.1016/j.ijinfomgt.2019.08.002",
    "title": "Artificial Intelligence (AI): Multidisciplinary perspectives on emerging challenges, opportunities, and agenda for research, practice and policy",
    "year": 2021,
-   "cited_by": 3827,
+   "cited_by": 3940,
    "journal": "International Journal of Information Management",
    "issn": [
     "0268-4012"
@@ -1900,7 +1881,7 @@
    "in_doaj": false,
    "publisher_crossref": "Elsevier BV",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 3827,
+   "crossref_cited_by": 3940,
    "volume": "57",
    "pages": "101994",
    "peer_review": {
@@ -1913,7 +1894,7 @@
    },
    "url": "https://doi.org/10.1016/j.ijinfomgt.2019.08.002",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -1921,7 +1902,7 @@
    "doi": "10.1007/s43681-021-00096-7",
    "title": "Artificial intelligence in education: Addressing ethical challenges in K-12 settings",
    "year": 2021,
-   "cited_by": 1377,
+   "cited_by": 1439,
    "journal": "AI and Ethics",
    "issn": [
     "2730-5953",
@@ -1942,7 +1923,7 @@
    "in_doaj": false,
    "publisher_crossref": "Springer Science and Business Media LLC",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 1377,
+   "crossref_cited_by": 1439,
    "volume": "2",
    "issue": "3",
    "pages": "431-440",
@@ -1956,7 +1937,7 @@
    },
    "url": "https://doi.org/10.1007/s43681-021-00096-7",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -1964,7 +1945,7 @@
    "doi": "10.1136/bmjopen-2020-048008",
    "title": "Protocol for development of a reporting guideline (TRIPOD-AI) and risk of bias tool (PROBAST-AI) for diagnostic and prognostic prediction model studies based on artificial intelligence",
    "year": 2021,
-   "cited_by": 845,
+   "cited_by": 867,
    "journal": "BMJ Open",
    "issn": [
     "2044-6055",
@@ -1988,7 +1969,7 @@
    "in_doaj": false,
    "publisher_crossref": "BMJ",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 845,
+   "crossref_cited_by": 867,
    "volume": "11",
    "issue": "7",
    "pages": "e048008",
@@ -2002,7 +1983,7 @@
    },
    "url": "https://doi.org/10.1136/bmjopen-2020-048008",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -2010,7 +1991,7 @@
    "doi": "10.1016/j.jbi.2020.103655",
    "title": "The role of explainability in creating trustworthy artificial intelligence for health care: A comprehensive survey of the terminology, design choices, and evaluation strategies",
    "year": 2021,
-   "cited_by": 803,
+   "cited_by": 831,
    "journal": "Journal of Biomedical Informatics",
    "issn": [
     "1532-0464"
@@ -2032,7 +2013,7 @@
    "in_doaj": false,
    "publisher_crossref": "Elsevier BV",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 803,
+   "crossref_cited_by": 831,
    "volume": "113",
    "pages": "103655",
    "peer_review": {
@@ -2045,7 +2026,7 @@
    },
    "url": "https://doi.org/10.1016/j.jbi.2020.103655",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": true
   },
@@ -2053,7 +2034,7 @@
    "doi": "10.1016/j.giq.2021.101577",
    "title": "Implications of the use of artificial intelligence in public governance: A systematic literature review and a research agenda",
    "year": 2021,
-   "cited_by": 755,
+   "cited_by": 811,
    "journal": "Government Information Quarterly",
    "issn": [
     "0740-624X"
@@ -2073,7 +2054,7 @@
    "in_doaj": false,
    "publisher_crossref": "Elsevier BV",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 755,
+   "crossref_cited_by": 811,
    "volume": "38",
    "issue": "3",
    "pages": "101577",
@@ -2087,7 +2068,7 @@
    },
    "url": "https://doi.org/10.1016/j.giq.2021.101577",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": true
   },
@@ -2095,7 +2076,7 @@
    "doi": "10.1016/j.patter.2021.100205",
    "title": "Algorithmic injustice: a relational ethics approach",
    "year": 2021,
-   "cited_by": 651,
+   "cited_by": 682,
    "journal": "Patterns",
    "issn": [
     "2666-3899"
@@ -2114,7 +2095,7 @@
    "in_doaj": false,
    "publisher_crossref": "Elsevier BV",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 651,
+   "crossref_cited_by": 682,
    "volume": "2",
    "issue": "2",
    "pages": "100205",
@@ -2128,7 +2109,7 @@
    },
    "url": "https://doi.org/10.1016/j.patter.2021.100205",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -2136,7 +2117,7 @@
    "doi": "10.1007/s13347-021-00460-9",
    "title": "The European Legislation on AI: a Brief Analysis of its Philosophical Approach",
    "year": 2021,
-   "cited_by": 136,
+   "cited_by": 140,
    "journal": "Philosophy & Technology",
    "publisher": "Springer Nature",
    "publisher_raw": "",
@@ -2149,7 +2130,7 @@
    "seed": "European legislation on AI",
    "publisher_crossref": "Springer Science and Business Media LLC",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 136,
+   "crossref_cited_by": 140,
    "issn": [
     "2210-5433",
     "2210-5441"
@@ -2167,7 +2148,7 @@
    },
    "url": "https://doi.org/10.1007/s13347-021-00460-9",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -2175,7 +2156,7 @@
    "doi": "10.1038/s41591-022-01772-9",
    "title": "Reporting guideline for the early-stage clinical evaluation of decision support systems driven by artificial intelligence: DECIDE-AI",
    "year": 2022,
-   "cited_by": 1311,
+   "cited_by": 1588,
    "journal": "Nature Medicine",
    "issn": [
     "1078-8956",
@@ -2199,7 +2180,7 @@
    "in_doaj": false,
    "publisher_crossref": "Springer Science and Business Media LLC",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 1311,
+   "crossref_cited_by": 1588,
    "volume": "28",
    "issue": "5",
    "pages": "924-933",
@@ -2213,7 +2194,7 @@
    },
    "url": "https://doi.org/10.1038/s41591-022-01772-9",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -2221,7 +2202,7 @@
    "doi": "10.1007/s40593-021-00239-1",
    "title": "Ethics of AI in Education: Towards a Community-Wide Framework",
    "year": 2022,
-   "cited_by": 1308,
+   "cited_by": 1431,
    "journal": "International Journal of Artificial Intelligence in Education",
    "issn": [
     "1560-4292"
@@ -2243,7 +2224,7 @@
    "in_doaj": false,
    "publisher_crossref": "Elsevier BV",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 1308,
+   "crossref_cited_by": 1431,
    "volume": "32",
    "issue": "3",
    "pages": "504-526",
@@ -2257,7 +2238,7 @@
    },
    "url": "https://doi.org/10.1007/s40593-021-00239-1",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -2265,7 +2246,7 @@
    "doi": "10.1007/s10639-022-11316-w",
    "title": "Ethical principles for artificial intelligence in education",
    "year": 2022,
-   "cited_by": 1181,
+   "cited_by": 1225,
    "journal": "Education and Information Technologies",
    "issn": [
     "1360-2357",
@@ -2288,7 +2269,7 @@
    "in_doaj": false,
    "publisher_crossref": "Springer Science and Business Media LLC",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 1181,
+   "crossref_cited_by": 1225,
    "volume": "28",
    "issue": "4",
    "pages": "4221-4241",
@@ -2302,7 +2283,7 @@
    },
    "url": "https://doi.org/10.1007/s10639-022-11316-w",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -2310,7 +2291,7 @@
    "doi": "10.1136/bmj-2022-070904",
    "title": "Reporting guideline for the early stage clinical evaluation of decision support systems driven by artificial intelligence: DECIDE-AI",
    "year": 2022,
-   "cited_by": 775,
+   "cited_by": 930,
    "journal": "BMJ",
    "issn": [
     "1756-1833"
@@ -2333,7 +2314,7 @@
    "in_doaj": false,
    "publisher_crossref": "BMJ",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 775,
+   "crossref_cited_by": 930,
    "volume": "377",
    "pages": "e070904",
    "peer_review": {
@@ -2346,7 +2327,7 @@
    },
    "url": "https://doi.org/10.1136/bmj-2022-070904",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -2354,7 +2335,7 @@
    "doi": "10.1145/3491209",
    "title": "Trustworthy Artificial Intelligence: A Review",
    "year": 2022,
-   "cited_by": 703,
+   "cited_by": 726,
    "journal": "ACM Computing Surveys",
    "issn": [
     "0360-0300",
@@ -2376,7 +2357,7 @@
    "in_doaj": false,
    "publisher_crossref": "Association for Computing Machinery (ACM)",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 703,
+   "crossref_cited_by": 726,
    "volume": "55",
    "issue": "2",
    "pages": "1-38",
@@ -2390,7 +2371,7 @@
    },
    "url": "https://doi.org/10.1145/3491209",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": true
   },
@@ -2398,7 +2379,7 @@
    "doi": "10.1145/3494672",
    "title": "A Review on Fairness in Machine Learning",
    "year": 2022,
-   "cited_by": 593,
+   "cited_by": 607,
    "journal": "ACM Computing Surveys",
    "issn": [
     "0360-0300",
@@ -2418,7 +2399,7 @@
    "in_doaj": false,
    "publisher_crossref": "Association for Computing Machinery (ACM)",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 593,
+   "crossref_cited_by": 607,
    "volume": "55",
    "issue": "3",
    "pages": "1-44",
@@ -2432,7 +2413,7 @@
    },
    "url": "https://doi.org/10.1145/3494672",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": true
   },
@@ -2440,7 +2421,7 @@
    "doi": "10.1038/s42256-022-00516-1",
    "title": "Advances, challenges and opportunities in creating data for trustworthy AI",
    "year": 2022,
-   "cited_by": 562,
+   "cited_by": 568,
    "journal": "Nature Machine Intelligence",
    "issn": [
     "2522-5839"
@@ -2461,7 +2442,7 @@
    "in_doaj": false,
    "publisher_crossref": "Springer Science and Business Media LLC",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 562,
+   "crossref_cited_by": 568,
    "volume": "4",
    "issue": "8",
    "pages": "669-677",
@@ -2475,7 +2456,7 @@
    },
    "url": "https://doi.org/10.1038/s42256-022-00516-1",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -2483,7 +2464,7 @@
    "doi": "10.1038/s41746-021-00549-7",
    "title": "Guidelines and quality criteria for artificial intelligence-based prediction models in healthcare: a scoping review",
    "year": 2022,
-   "cited_by": 493,
+   "cited_by": 508,
    "journal": "npj Digital Medicine",
    "issn": [
     "2398-6352"
@@ -2505,7 +2486,7 @@
    "in_doaj": false,
    "publisher_crossref": "Springer Science and Business Media LLC",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 493,
+   "crossref_cited_by": 508,
    "volume": "5",
    "issue": "1",
    "peer_review": {
@@ -2518,7 +2499,7 @@
    },
    "url": "https://doi.org/10.1038/s41746-021-00549-7",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": true
   },
@@ -2526,7 +2507,7 @@
    "doi": "10.1016/j.ijinfomgt.2023.102642",
    "title": "Opinion Paper: “So what if ChatGPT wrote it?” Multidisciplinary perspectives on opportunities, challenges and implications of generative conversational AI for research, practice and policy",
    "year": 2023,
-   "cited_by": 4374,
+   "cited_by": 4627,
    "journal": "International Journal of Information Management",
    "issn": [
     "0268-4012"
@@ -2548,7 +2529,7 @@
    "in_doaj": false,
    "publisher_crossref": "Elsevier BV",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 4374,
+   "crossref_cited_by": 4627,
    "volume": "71",
    "pages": "102642",
    "peer_review": {
@@ -2561,7 +2542,7 @@
    },
    "url": "https://doi.org/10.1016/j.ijinfomgt.2023.102642",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -2569,7 +2550,7 @@
    "doi": "10.1016/j.iotcps.2023.04.003",
    "title": "ChatGPT: A comprehensive review on background, applications, key challenges, bias, ethics, limitations and future scope",
    "year": 2023,
-   "cited_by": 2158,
+   "cited_by": 2188,
    "journal": "Internet of Things and Cyber-Physical Systems",
    "issn": [
     "2667-3452"
@@ -2589,7 +2570,7 @@
    "in_doaj": false,
    "publisher_crossref": "Elsevier BV",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 2158,
+   "crossref_cited_by": 2188,
    "volume": "3",
    "pages": "121-154",
    "peer_review": {
@@ -2602,7 +2583,7 @@
    },
    "url": "https://doi.org/10.1016/j.iotcps.2023.04.003",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": true
   },
@@ -2610,7 +2591,7 @@
    "doi": "10.1016/j.inffus.2023.101805",
    "title": "Explainable Artificial Intelligence (XAI): What we know and what is left to attain Trustworthy Artificial Intelligence",
    "year": 2023,
-   "cited_by": 1840,
+   "cited_by": 1926,
    "journal": "Information Fusion",
    "issn": [
     "1566-2535"
@@ -2631,7 +2612,7 @@
    "in_doaj": false,
    "publisher_crossref": "Elsevier BV",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 1840,
+   "crossref_cited_by": 1926,
    "volume": "99",
    "pages": "101805",
    "peer_review": {
@@ -2644,7 +2625,7 @@
    },
    "url": "https://doi.org/10.1016/j.inffus.2023.101805",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -2652,7 +2633,7 @@
    "doi": "10.1186/s41239-023-00408-3",
    "title": "A comprehensive AI policy education framework for university teaching and learning",
    "year": 2023,
-   "cited_by": 1527,
+   "cited_by": 1663,
    "journal": "International Journal of Educational Technology in Higher Education",
    "issn": [
     "2365-9440"
@@ -2672,7 +2653,7 @@
    "in_doaj": false,
    "publisher_crossref": "Springer Science and Business Media LLC",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 1527,
+   "crossref_cited_by": 1663,
    "volume": "20",
    "issue": "1",
    "peer_review": {
@@ -2685,49 +2666,7 @@
    },
    "url": "https://doi.org/10.1186/s41239-023-00408-3",
    "verified": true,
-   "verified_at": "2026-12-02",
-   "jurisdictions": [],
-   "is_review": false
-  },
-  {
-   "doi": "10.1038/s41746-023-00873-0",
-   "title": "The imperative for regulatory oversight of large language models (or generative AI) in healthcare",
-   "year": 2023,
-   "cited_by": 1080,
-   "journal": "npj Digital Medicine",
-   "issn": [
-    "2398-6352"
-   ],
-   "publisher": "Springer Nature",
-   "publisher_raw": "Springer Science and Business Media LLC",
-   "authors": [
-    "Bertalan Meskó",
-    "Eric J. Topol"
-   ],
-   "theme_ids": [
-    "governance",
-    "health",
-    "genai"
-   ],
-   "oa": false,
-   "openalex": null,
-   "in_doaj": false,
-   "publisher_crossref": "Springer Science and Business Media LLC",
-   "crossref_type": "journal-article",
-   "crossref_cited_by": 1080,
-   "volume": "6",
-   "issue": "1",
-   "peer_review": {
-    "basis": "Journal article in a publisher-hosted journal; DOI registered with Crossref; not retracted at check date.",
-    "received": "7 April 2023",
-    "accepted": "26 June 2023",
-    "revised": null,
-    "has_review_dates": true,
-    "crossref_review_asserted": false
-   },
-   "url": "https://doi.org/10.1038/s41746-023-00873-0",
-   "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -2735,7 +2674,7 @@
    "doi": "10.1016/j.chb.2022.107468",
    "title": "Towards Intelligent-TPACK: An empirical study on teachers’ professional knowledge to ethically integrate artificial intelligence (AI)-based tools into education",
    "year": 2023,
-   "cited_by": 1051,
+   "cited_by": 1174,
    "journal": "Computers in Human Behavior",
    "issn": [
     "0747-5632"
@@ -2755,7 +2694,7 @@
    "in_doaj": false,
    "publisher_crossref": "Elsevier BV",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 1051,
+   "crossref_cited_by": 1174,
    "volume": "138",
    "pages": "107468",
    "peer_review": {
@@ -2768,15 +2707,61 @@
    },
    "url": "https://doi.org/10.1016/j.chb.2022.107468",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
+  },
+  {
+   "doi": "10.1111/bjet.13370",
+   "title": "Practical and ethical challenges of large language models in education: A systematic scoping review",
+   "year": 2023,
+   "cited_by": 1132,
+   "journal": "British Journal of Educational Technology",
+   "issn": [
+    "0007-1013",
+    "1467-8535"
+   ],
+   "publisher": "Wiley",
+   "publisher_raw": "Wiley",
+   "authors": [
+    "Lixiang Yan",
+    "Lele Sha",
+    "Linxuan Zhao",
+    "Yuheng Li"
+   ],
+   "theme_ids": [
+    "principles",
+    "genai",
+    "education"
+   ],
+   "oa": false,
+   "openalex": null,
+   "in_doaj": false,
+   "publisher_crossref": "Wiley",
+   "crossref_type": "journal-article",
+   "crossref_cited_by": 1132,
+   "volume": "55",
+   "issue": "1",
+   "pages": "90-112",
+   "peer_review": {
+    "basis": "Journal article in a publisher-hosted journal; DOI registered with Crossref; not retracted at check date.",
+    "received": "2023-03-09",
+    "accepted": "2023-07-22",
+    "revised": null,
+    "has_review_dates": true,
+    "crossref_review_asserted": false
+   },
+   "url": "https://doi.org/10.1111/bjet.13370",
+   "verified": true,
+   "verified_at": "2027-01-01",
+   "jurisdictions": [],
+   "is_review": true
   },
   {
    "doi": "10.1038/s41551-023-01056-8",
    "title": "Algorithmic fairness in artificial intelligence for medicine and healthcare",
    "year": 2023,
-   "cited_by": 814,
+   "cited_by": 867,
    "journal": "Nature Biomedical Engineering",
    "issn": [
     "2157-846X"
@@ -2798,7 +2783,7 @@
    "in_doaj": false,
    "publisher_crossref": "Springer Science and Business Media LLC",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 814,
+   "crossref_cited_by": 867,
    "volume": "7",
    "issue": "6",
    "pages": "719-742",
@@ -2812,7 +2797,7 @@
    },
    "url": "https://doi.org/10.1038/s41551-023-01056-8",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -2820,7 +2805,7 @@
    "doi": "10.1002/asi.24750",
    "title": "ChatGPT and a new academic reality: Artificial Intelligence‐written research papers and the ethics of the large language models in scholarly publishing",
    "year": 2023,
-   "cited_by": 809,
+   "cited_by": 822,
    "journal": "Journal of the Association for Information Science and Technology",
    "issn": [
     "2330-1635",
@@ -2844,7 +2829,7 @@
    "in_doaj": false,
    "publisher_crossref": "Wiley",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 809,
+   "crossref_cited_by": 822,
    "volume": "74",
    "issue": "5",
    "pages": "570-581",
@@ -2858,7 +2843,7 @@
    },
    "url": "https://doi.org/10.1002/asi.24750",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -2866,7 +2851,7 @@
    "doi": "10.1016/j.inffus.2023.101896",
    "title": "Connecting the dots in trustworthy Artificial Intelligence: From AI principles, ethics, and key requirements to responsible AI systems and regulation",
    "year": 2023,
-   "cited_by": 779,
+   "cited_by": 808,
    "journal": "Information Fusion",
    "issn": [
     "1566-2535"
@@ -2889,7 +2874,7 @@
    "in_doaj": false,
    "publisher_crossref": "Elsevier BV",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 779,
+   "crossref_cited_by": 808,
    "volume": "99",
    "pages": "101896",
    "peer_review": {
@@ -2902,7 +2887,7 @@
    },
    "url": "https://doi.org/10.1016/j.inffus.2023.101896",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -2910,7 +2895,7 @@
    "doi": "10.1016/j.inffus.2023.03.008",
    "title": "A systematic review of trustworthy and explainable artificial intelligence in healthcare: Assessment of quality, bias risk, and data fusion",
    "year": 2023,
-   "cited_by": 696,
+   "cited_by": 716,
    "journal": "Information Fusion",
    "issn": [
     "1566-2535"
@@ -2933,7 +2918,7 @@
    "in_doaj": false,
    "publisher_crossref": "Elsevier BV",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 696,
+   "crossref_cited_by": 716,
    "volume": "96",
    "pages": "156-191",
    "peer_review": {
@@ -2946,7 +2931,7 @@
    },
    "url": "https://doi.org/10.1016/j.inffus.2023.03.008",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": true
   },
@@ -2954,7 +2939,7 @@
    "doi": "10.1016/j.heliyon.2024.e26297",
    "title": "Ethical and regulatory challenges of AI technologies in healthcare: A narrative review",
    "year": 2024,
-   "cited_by": 1119,
+   "cited_by": 1158,
    "journal": "Heliyon",
    "issn": [
     "2405-8440"
@@ -2977,7 +2962,7 @@
    "in_doaj": false,
    "publisher_crossref": "Elsevier BV",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 1119,
+   "crossref_cited_by": 1158,
    "volume": "10",
    "issue": "4",
    "pages": "e26297",
@@ -2991,7 +2976,7 @@
    },
    "url": "https://doi.org/10.1016/j.heliyon.2024.e26297",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": true
   },
@@ -2999,7 +2984,7 @@
    "doi": "10.1186/s41239-023-00436-z",
    "title": "A meta systematic review of artificial intelligence in higher education: a call for increased ethics, collaboration, and rigour",
    "year": 2024,
-   "cited_by": 953,
+   "cited_by": 1104,
    "journal": "International Journal of Educational Technology in Higher Education",
    "issn": [
     "2365-9440"
@@ -3022,7 +3007,7 @@
    "in_doaj": false,
    "publisher_crossref": "Springer Science and Business Media LLC",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 953,
+   "crossref_cited_by": 1104,
    "volume": "21",
    "issue": "1",
    "peer_review": {
@@ -3035,7 +3020,7 @@
    },
    "url": "https://doi.org/10.1186/s41239-023-00436-z",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": true
   },
@@ -3043,7 +3028,7 @@
    "doi": "10.1162/coli_a_00524",
    "title": "Bias and Fairness in Large Language Models: A Survey",
    "year": 2024,
-   "cited_by": 798,
+   "cited_by": 844,
    "journal": "Computational Linguistics",
    "issn": [
     "0891-2017",
@@ -3066,7 +3051,7 @@
    "in_doaj": false,
    "publisher_crossref": "MIT Press",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 798,
+   "crossref_cited_by": 844,
    "volume": "50",
    "issue": "3",
    "pages": "1097-1179",
@@ -3080,7 +3065,7 @@
    },
    "url": "https://doi.org/10.1162/coli_a_00524",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": true
   },
@@ -3088,7 +3073,7 @@
    "doi": "10.1016/j.jclepro.2023.140527",
    "title": "Navigating the confluence of artificial intelligence and education for sustainable development in the era of industry 4.0: Challenges, opportunities, and ethical dimensions",
    "year": 2024,
-   "cited_by": 623,
+   "cited_by": 639,
    "journal": "Journal of Cleaner Production",
    "issn": [
     "0959-6526"
@@ -3110,7 +3095,7 @@
    "in_doaj": false,
    "publisher_crossref": "Elsevier BV",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 623,
+   "crossref_cited_by": 639,
    "volume": "437",
    "pages": "140527",
    "peer_review": {
@@ -3123,7 +3108,7 @@
    },
    "url": "https://doi.org/10.1016/j.jclepro.2023.140527",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -3131,7 +3116,7 @@
    "doi": "10.1186/s13012-024-01357-9",
    "title": "Generative AI in healthcare: an implementation science informed translational path on application, integration and governance",
    "year": 2024,
-   "cited_by": 594,
+   "cited_by": 622,
    "journal": "Implementation Science",
    "issn": [
     "1748-5908"
@@ -3152,7 +3137,7 @@
    "in_doaj": false,
    "publisher_crossref": "Springer Science and Business Media LLC",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 594,
+   "crossref_cited_by": 622,
    "volume": "19",
    "issue": "1",
    "peer_review": {
@@ -3165,7 +3150,7 @@
    },
    "url": "https://doi.org/10.1186/s13012-024-01357-9",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -3173,7 +3158,7 @@
    "doi": "10.1186/s41239-024-00444-7",
    "title": "Is it harmful or helpful? Examining the causes and consequences of generative AI usage among university students",
    "year": 2024,
-   "cited_by": 533,
+   "cited_by": 584,
    "journal": "International Journal of Educational Technology in Higher Education",
    "issn": [
     "2365-9440"
@@ -3194,7 +3179,7 @@
    "in_doaj": false,
    "publisher_crossref": "Springer Science and Business Media LLC",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 533,
+   "crossref_cited_by": 584,
    "volume": "21",
    "issue": "1",
    "peer_review": {
@@ -3207,7 +3192,7 @@
    },
    "url": "https://doi.org/10.1186/s41239-024-00444-7",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -3215,7 +3200,7 @@
    "doi": "10.1145/3616865",
    "title": "Fairness in Machine Learning: A Survey",
    "year": 2024,
-   "cited_by": 500,
+   "cited_by": 523,
    "journal": "ACM Computing Surveys",
    "issn": [
     "0360-0300",
@@ -3235,7 +3220,7 @@
    "in_doaj": false,
    "publisher_crossref": "Association for Computing Machinery (ACM)",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 500,
+   "crossref_cited_by": 523,
    "volume": "56",
    "issue": "7",
    "pages": "1-38",
@@ -3249,7 +3234,7 @@
    },
    "url": "https://doi.org/10.1145/3616865",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": true
   },
@@ -3257,7 +3242,7 @@
    "doi": "10.1016/j.ijinfomgt.2023.102700",
    "title": "The ethics of ChatGPT – Exploring the ethical issues of an emerging technology",
    "year": 2024,
-   "cited_by": 444,
+   "cited_by": 455,
    "journal": "International Journal of Information Management",
    "issn": [
     "0268-4012"
@@ -3277,7 +3262,7 @@
    "in_doaj": false,
    "publisher_crossref": "Elsevier BV",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 444,
+   "crossref_cited_by": 455,
    "volume": "74",
    "pages": "102700",
    "peer_review": {
@@ -3290,7 +3275,7 @@
    },
    "url": "https://doi.org/10.1016/j.ijinfomgt.2023.102700",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -3298,7 +3283,7 @@
    "doi": "10.1038/s41746-024-01157-x",
    "title": "The ethics of ChatGPT in medicine and healthcare: a systematic review on Large Language Models (LLMs)",
    "year": 2024,
-   "cited_by": 424,
+   "cited_by": 442,
    "journal": "npj Digital Medicine",
    "issn": [
     "2398-6352"
@@ -3319,7 +3304,7 @@
    "in_doaj": false,
    "publisher_crossref": "Springer Science and Business Media LLC",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 424,
+   "crossref_cited_by": 442,
    "volume": "7",
    "issue": "1",
    "peer_review": {
@@ -3332,7 +3317,7 @@
    },
    "url": "https://doi.org/10.1038/s41746-024-01157-x",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": true
   },
@@ -3340,7 +3325,7 @@
    "doi": "10.1109/access.2024.3387941",
    "title": "ChatGPT for Robotics: Design Principles and Model Abilities",
    "year": 2024,
-   "cited_by": 411,
+   "cited_by": 430,
    "journal": "IEEE Access",
    "issn": [
     "2169-3536"
@@ -3362,7 +3347,7 @@
    "in_doaj": false,
    "publisher_crossref": "Institute of Electrical and Electronics Engineers (IEEE)",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 411,
+   "crossref_cited_by": 430,
    "volume": "12",
    "pages": "55682-55696",
    "peer_review": {
@@ -3375,7 +3360,7 @@
    },
    "url": "https://doi.org/10.1109/access.2024.3387941",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -3383,7 +3368,7 @@
    "doi": "10.1093/pnasnexus/pgae191",
    "title": "The impact of generative artificial intelligence on socioeconomic inequalities and policy making",
    "year": 2024,
-   "cited_by": 401,
+   "cited_by": 420,
    "journal": "PNAS Nexus",
    "issn": [
     "2752-6542"
@@ -3405,7 +3390,7 @@
    "in_doaj": false,
    "publisher_crossref": "Oxford University Press (OUP)",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 401,
+   "crossref_cited_by": 420,
    "volume": "3",
    "issue": "6",
    "peer_review": {
@@ -3418,7 +3403,7 @@
    },
    "url": "https://doi.org/10.1093/pnasnexus/pgae191",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -3426,7 +3411,7 @@
    "doi": "10.1016/j.artmed.2024.102830",
    "title": "Trustworthy clinical AI solutions: A unified review of uncertainty quantification in Deep Learning models for medical image analysis",
    "year": 2024,
-   "cited_by": 314,
+   "cited_by": 346,
    "journal": "Artificial Intelligence in Medicine",
    "issn": [
     "0933-3657"
@@ -3447,7 +3432,7 @@
    "in_doaj": false,
    "publisher_crossref": "Elsevier BV",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 314,
+   "crossref_cited_by": 346,
    "volume": "150",
    "pages": "102830",
    "peer_review": {
@@ -3460,56 +3445,15 @@
    },
    "url": "https://doi.org/10.1016/j.artmed.2024.102830",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": true
-  },
-  {
-   "doi": "10.1057/s41599-024-03432-4",
-   "title": "Exploring the impact of artificial intelligence on higher education: The dynamics of ethical, social, and educational implications",
-   "year": 2024,
-   "cited_by": 295,
-   "journal": "Humanities and Social Sciences Communications",
-   "issn": [
-    "2662-9992"
-   ],
-   "publisher": "Springer Nature",
-   "publisher_raw": "Springer Science and Business Media LLC",
-   "authors": [
-    "Abdulrahman M. Al-Zahrani",
-    "Talal M. Alasmari"
-   ],
-   "theme_ids": [
-    "principles",
-    "education"
-   ],
-   "oa": false,
-   "openalex": null,
-   "in_doaj": false,
-   "publisher_crossref": "Springer Science and Business Media LLC",
-   "crossref_type": "journal-article",
-   "crossref_cited_by": 295,
-   "volume": "11",
-   "issue": "1",
-   "peer_review": {
-    "basis": "Journal article in a publisher-hosted journal; DOI registered with Crossref; not retracted at check date.",
-    "received": "4 December 2023",
-    "accepted": "3 July 2024",
-    "revised": null,
-    "has_review_dates": true,
-    "crossref_review_asserted": false
-   },
-   "url": "https://doi.org/10.1057/s41599-024-03432-4",
-   "verified": true,
-   "verified_at": "2026-12-02",
-   "jurisdictions": [],
-   "is_review": false
   },
   {
    "doi": "10.1016/j.caeai.2024.100326",
    "title": "Generative AI in higher education: Seeing ChatGPT through universities' policies, resources, and guidelines",
    "year": 2024,
-   "cited_by": 289,
+   "cited_by": 324,
    "journal": "Computers and Education: Artificial Intelligence",
    "issn": [
     "2666-920X"
@@ -3533,7 +3477,7 @@
    "in_doaj": false,
    "publisher_crossref": "Elsevier BV",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 289,
+   "crossref_cited_by": 324,
    "volume": "7",
    "pages": "100326",
    "peer_review": {
@@ -3546,7 +3490,48 @@
    },
    "url": "https://doi.org/10.1016/j.caeai.2024.100326",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
+   "jurisdictions": [],
+   "is_review": false
+  },
+  {
+   "doi": "10.1057/s41599-024-03432-4",
+   "title": "Exploring the impact of artificial intelligence on higher education: The dynamics of ethical, social, and educational implications",
+   "year": 2024,
+   "cited_by": 310,
+   "journal": "Humanities and Social Sciences Communications",
+   "issn": [
+    "2662-9992"
+   ],
+   "publisher": "Springer Nature",
+   "publisher_raw": "Springer Science and Business Media LLC",
+   "authors": [
+    "Abdulrahman M. Al-Zahrani",
+    "Talal M. Alasmari"
+   ],
+   "theme_ids": [
+    "principles",
+    "education"
+   ],
+   "oa": false,
+   "openalex": null,
+   "in_doaj": false,
+   "publisher_crossref": "Springer Science and Business Media LLC",
+   "crossref_type": "journal-article",
+   "crossref_cited_by": 310,
+   "volume": "11",
+   "issue": "1",
+   "peer_review": {
+    "basis": "Journal article in a publisher-hosted journal; DOI registered with Crossref; not retracted at check date.",
+    "received": "4 December 2023",
+    "accepted": "3 July 2024",
+    "revised": null,
+    "has_review_dates": true,
+    "crossref_review_asserted": false
+   },
+   "url": "https://doi.org/10.1057/s41599-024-03432-4",
+   "verified": true,
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -3554,7 +3539,7 @@
    "doi": "10.1145/3703155",
    "title": "A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions",
    "year": 2025,
-   "cited_by": 2617,
+   "cited_by": 2888,
    "journal": "ACM Transactions on Information Systems",
    "issn": [
     "1046-8188",
@@ -3577,7 +3562,7 @@
    "in_doaj": false,
    "publisher_crossref": "Association for Computing Machinery (ACM)",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 2617,
+   "crossref_cited_by": 2888,
    "volume": "43",
    "issue": "2",
    "pages": "1-55",
@@ -3591,7 +3576,7 @@
    },
    "url": "https://doi.org/10.1145/3703155",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": true
   },
@@ -3599,7 +3584,7 @@
    "doi": "10.1136/bmj-2024-081554",
    "title": "FUTURE-AI: international consensus guideline for trustworthy and deployable artificial intelligence in healthcare",
    "year": 2025,
-   "cited_by": 999,
+   "cited_by": 1212,
    "journal": "BMJ",
    "issn": [
     "1756-1833"
@@ -3621,7 +3606,7 @@
    "in_doaj": false,
    "publisher_crossref": "BMJ",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 999,
+   "crossref_cited_by": 1212,
    "volume": "388",
    "pages": "e081554",
    "peer_review": {
@@ -3634,7 +3619,7 @@
    },
    "url": "https://doi.org/10.1136/bmj-2024-081554",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -3642,7 +3627,7 @@
    "doi": "10.1038/s41591-024-03425-5",
    "title": "The TRIPOD-LLM reporting guideline for studies using large language models",
    "year": 2025,
-   "cited_by": 826,
+   "cited_by": 967,
    "journal": "Nature Medicine",
    "issn": [
     "1078-8956",
@@ -3665,7 +3650,7 @@
    "in_doaj": false,
    "publisher_crossref": "Springer Science and Business Media LLC",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 826,
+   "crossref_cited_by": 967,
    "volume": "31",
    "issue": "1",
    "pages": "60-69",
@@ -3679,7 +3664,7 @@
    },
    "url": "https://doi.org/10.1038/s41591-024-03425-5",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -3687,7 +3672,7 @@
    "doi": "10.1016/j.jsis.2024.101885",
    "title": "Responsible artificial intelligence governance: A review and research framework",
    "year": 2025,
-   "cited_by": 672,
+   "cited_by": 762,
    "journal": "The Journal of Strategic Information Systems",
    "issn": [
     "0963-8687"
@@ -3709,7 +3694,7 @@
    "in_doaj": false,
    "publisher_crossref": "Elsevier BV",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 672,
+   "crossref_cited_by": 762,
    "volume": "34",
    "issue": "2",
    "pages": "101885",
@@ -3723,51 +3708,50 @@
    },
    "url": "https://doi.org/10.1016/j.jsis.2024.101885",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": true
   },
   {
-   "doi": "10.1016/j.modpat.2024.100686",
-   "title": "Ethical and Bias Considerations in Artificial Intelligence/Machine Learning",
+   "doi": "10.1073/pnas.2422633122",
+   "title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics",
    "year": 2025,
-   "cited_by": 571,
-   "journal": "Modern Pathology",
+   "cited_by": 746,
+   "journal": "Proceedings of the National Academy of Sciences",
    "issn": [
-    "0893-3952"
+    "0027-8424",
+    "1091-6490"
    ],
-   "publisher": "Elsevier",
-   "publisher_raw": "Elsevier BV",
+   "publisher": "PNAS",
+   "publisher_raw": "National Academy of Sciences",
    "authors": [
-    "Matthew G. Hanna",
-    "Liron Pantanowitz",
-    "Brian Jackson",
-    "Octavia Palmer"
+    "Hamsa Bastani",
+    "Osbert Bastani",
+    "Alp Sungu",
+    "Haosen Ge"
    ],
    "theme_ids": [
-    "principles",
-    "bias"
+    "genai"
    ],
    "oa": false,
    "openalex": null,
    "in_doaj": false,
-   "publisher_crossref": "Elsevier BV",
+   "publisher_crossref": "National Academy of Sciences",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 571,
-   "volume": "38",
-   "issue": "3",
-   "pages": "100686",
+   "crossref_cited_by": 746,
+   "volume": "122",
+   "issue": "26",
    "peer_review": {
     "basis": "Journal article in a publisher-hosted journal; DOI registered with Crossref; not retracted at check date.",
-    "received": null,
-    "accepted": null,
+    "received": "2024-11-03",
+    "accepted": "2025-05-05",
     "revised": null,
-    "has_review_dates": false,
+    "has_review_dates": true,
     "crossref_review_asserted": false
    },
-   "url": "https://doi.org/10.1016/j.modpat.2024.100686",
+   "url": "https://doi.org/10.1073/pnas.2422633122",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -3775,7 +3759,7 @@
    "doi": "10.1038/s41591-025-03953-8",
    "title": "The STARD-AI reporting guideline for diagnostic accuracy studies using artificial intelligence",
    "year": 2025,
-   "cited_by": 561,
+   "cited_by": 709,
    "journal": "Nature Medicine",
    "issn": [
     "1078-8956",
@@ -3798,7 +3782,7 @@
    "in_doaj": false,
    "publisher_crossref": "Springer Science and Business Media LLC",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 561,
+   "crossref_cited_by": 709,
    "volume": "31",
    "issue": "10",
    "pages": "3283-3289",
@@ -3812,50 +3796,51 @@
    },
    "url": "https://doi.org/10.1038/s41591-025-03953-8",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
   {
-   "doi": "10.1073/pnas.2422633122",
-   "title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics",
+   "doi": "10.1016/j.modpat.2024.100686",
+   "title": "Ethical and Bias Considerations in Artificial Intelligence/Machine Learning",
    "year": 2025,
-   "cited_by": 479,
-   "journal": "Proceedings of the National Academy of Sciences",
+   "cited_by": 592,
+   "journal": "Modern Pathology",
    "issn": [
-    "0027-8424",
-    "1091-6490"
+    "0893-3952"
    ],
-   "publisher": "PNAS",
-   "publisher_raw": "National Academy of Sciences",
+   "publisher": "Elsevier",
+   "publisher_raw": "Elsevier BV",
    "authors": [
-    "Hamsa Bastani",
-    "Osbert Bastani",
-    "Alp Sungu",
-    "Haosen Ge"
+    "Matthew G. Hanna",
+    "Liron Pantanowitz",
+    "Brian Jackson",
+    "Octavia Palmer"
    ],
    "theme_ids": [
-    "genai"
+    "principles",
+    "bias"
    ],
    "oa": false,
    "openalex": null,
    "in_doaj": false,
-   "publisher_crossref": "National Academy of Sciences",
+   "publisher_crossref": "Elsevier BV",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 479,
-   "volume": "122",
-   "issue": "26",
+   "crossref_cited_by": 592,
+   "volume": "38",
+   "issue": "3",
+   "pages": "100686",
    "peer_review": {
     "basis": "Journal article in a publisher-hosted journal; DOI registered with Crossref; not retracted at check date.",
-    "received": "2024-11-03",
-    "accepted": "2025-05-05",
+    "received": null,
+    "accepted": null,
     "revised": null,
-    "has_review_dates": true,
+    "has_review_dates": false,
     "crossref_review_asserted": false
    },
-   "url": "https://doi.org/10.1073/pnas.2422633122",
+   "url": "https://doi.org/10.1016/j.modpat.2024.100686",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -3863,7 +3848,7 @@
    "doi": "10.1016/j.caeai.2024.100348",
    "title": "Generative AI in higher education: A global perspective of institutional adoption policies and guidelines",
    "year": 2025,
-   "cited_by": 478,
+   "cited_by": 546,
    "journal": "Computers and Education: Artificial Intelligence",
    "issn": [
     "2666-920X"
@@ -3888,7 +3873,7 @@
    "in_doaj": false,
    "publisher_crossref": "Elsevier BV",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 478,
+   "crossref_cited_by": 546,
    "volume": "8",
    "pages": "100348",
    "peer_review": {
@@ -3901,7 +3886,7 @@
    },
    "url": "https://doi.org/10.1016/j.caeai.2024.100348",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -3909,7 +3894,7 @@
    "doi": "10.1007/s43681-024-00653-w",
    "title": "AI governance: a systematic literature review",
    "year": 2025,
-   "cited_by": 380,
+   "cited_by": 428,
    "journal": "AI and Ethics",
    "issn": [
     "2730-5953",
@@ -3930,7 +3915,7 @@
    "in_doaj": false,
    "publisher_crossref": "Springer Science and Business Media LLC",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 380,
+   "crossref_cited_by": 428,
    "volume": "5",
    "issue": "3",
    "pages": "3265-3279",
@@ -3944,7 +3929,7 @@
    },
    "url": "https://doi.org/10.1007/s43681-024-00653-w",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": true
   },
@@ -3952,7 +3937,7 @@
    "doi": "10.1016/j.chbah.2025.100121",
    "title": "Generative artificial intelligence in higher education: Evidence from an analysis of institutional policies and guidelines",
    "year": 2025,
-   "cited_by": 360,
+   "cited_by": 394,
    "journal": "Computers in Human Behavior: Artificial Humans",
    "issn": [
     "2949-8821"
@@ -3976,7 +3961,7 @@
    "in_doaj": false,
    "publisher_crossref": "Elsevier BV",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 360,
+   "crossref_cited_by": 394,
    "volume": "3",
    "pages": "100121",
    "peer_review": {
@@ -3989,7 +3974,7 @@
    },
    "url": "https://doi.org/10.1016/j.chbah.2025.100121",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -3997,7 +3982,7 @@
    "doi": "10.1038/s41746-026-02418-7",
    "title": "Advancing healthcare AI governance through a comprehensive maturity model based on systematic review",
    "year": 2026,
-   "cited_by": 62,
+   "cited_by": 76,
    "journal": "npj Digital Medicine",
    "issn": [
     "2398-6352"
@@ -4019,7 +4004,7 @@
    "in_doaj": false,
    "publisher_crossref": "Springer Science and Business Media LLC",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 62,
+   "crossref_cited_by": 76,
    "volume": "9",
    "issue": "1",
    "peer_review": {
@@ -4032,7 +4017,7 @@
    },
    "url": "https://doi.org/10.1038/s41746-026-02418-7",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": true
   },
@@ -4040,7 +4025,7 @@
    "doi": "10.1016/j.caeai.2026.100572",
    "title": "Scaffolding critical thinking with generative AI: Design principles for integrating large language models in higher education",
    "year": 2026,
-   "cited_by": 57,
+   "cited_by": 70,
    "journal": "Computers and Education: Artificial Intelligence",
    "issn": [
     "2666-920X"
@@ -4061,7 +4046,7 @@
    "in_doaj": false,
    "publisher_crossref": "Elsevier BV",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 57,
+   "crossref_cited_by": 70,
    "volume": "10",
    "pages": "100572",
    "peer_review": {
@@ -4074,7 +4059,47 @@
    },
    "url": "https://doi.org/10.1016/j.caeai.2026.100572",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
+   "jurisdictions": [],
+   "is_review": false
+  },
+  {
+   "doi": "10.1177/13621688261422129",
+   "title": "Empowering the autonomous learner: How AI-assisted language learning environments shape self-regulation, autonomy, and self-directed behaviors",
+   "year": 2026,
+   "cited_by": 68,
+   "journal": "Language Teaching Research",
+   "issn": [
+    "1362-1688",
+    "1477-0954"
+   ],
+   "publisher": "SAGE",
+   "publisher_raw": "SAGE Publications",
+   "authors": [
+    "Lei Yang"
+   ],
+   "theme_ids": [
+    "governance",
+    "environment",
+    "education"
+   ],
+   "oa": false,
+   "openalex": null,
+   "in_doaj": false,
+   "publisher_crossref": "SAGE Publications",
+   "crossref_type": "journal-article",
+   "crossref_cited_by": 68,
+   "peer_review": {
+    "basis": "Journal article in a publisher-hosted journal; DOI registered with Crossref; not retracted at check date.",
+    "received": null,
+    "accepted": null,
+    "revised": null,
+    "has_review_dates": false,
+    "crossref_review_asserted": false
+   },
+   "url": "https://doi.org/10.1177/13621688261422129",
+   "verified": true,
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -4082,7 +4107,7 @@
    "doi": "10.1016/j.identj.2025.109322",
    "title": "Artificial Intelligence in Dentistry: A Concise Review of Reporting Checklists and Guidelines",
    "year": 2026,
-   "cited_by": 55,
+   "cited_by": 58,
    "journal": "International Dental Journal",
    "issn": [
     "0020-6539"
@@ -4104,7 +4129,7 @@
    "in_doaj": false,
    "publisher_crossref": "Elsevier BV",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 55,
+   "crossref_cited_by": 58,
    "volume": "76",
    "issue": "1",
    "pages": "109322",
@@ -4118,92 +4143,50 @@
    },
    "url": "https://doi.org/10.1016/j.identj.2025.109322",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": true
   },
   {
-   "doi": "10.1177/13621688261422129",
-   "title": "Empowering the autonomous learner: How AI-assisted language learning environments shape self-regulation, autonomy, and self-directed behaviors",
+   "doi": "10.1007/s43681-026-01147-7",
+   "title": "Designing meaningful human oversight in AI",
    "year": 2026,
-   "cited_by": 54,
-   "journal": "Language Teaching Research",
+   "cited_by": 57,
+   "journal": "AI and Ethics",
    "issn": [
-    "1362-1688",
-    "1477-0954"
+    "2730-5953",
+    "2730-5961"
    ],
-   "publisher": "SAGE",
-   "publisher_raw": "SAGE Publications",
+   "publisher": "Springer Nature",
+   "publisher_raw": "Springer Science and Business Media LLC",
    "authors": [
-    "Lei Yang"
+    "Liming Zhu",
+    "Qinghua Lu",
+    "Ming Ding",
+    "Sung Une Lee"
    ],
    "theme_ids": [
-    "governance",
-    "environment",
-    "education"
+    "principles"
    ],
    "oa": false,
    "openalex": null,
    "in_doaj": false,
-   "publisher_crossref": "SAGE Publications",
+   "publisher_crossref": "Springer Science and Business Media LLC",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 54,
+   "crossref_cited_by": 57,
+   "volume": "6",
+   "issue": "3",
    "peer_review": {
     "basis": "Journal article in a publisher-hosted journal; DOI registered with Crossref; not retracted at check date.",
-    "received": null,
-    "accepted": null,
+    "received": "5 November 2025",
+    "accepted": "15 April 2026",
     "revised": null,
-    "has_review_dates": false,
+    "has_review_dates": true,
     "crossref_review_asserted": false
    },
-   "url": "https://doi.org/10.1177/13621688261422129",
+   "url": "https://doi.org/10.1007/s43681-026-01147-7",
    "verified": true,
-   "verified_at": "2026-12-02",
-   "jurisdictions": [],
-   "is_review": false
-  },
-  {
-   "doi": "10.1016/j.inffus.2025.103812",
-   "title": "A design framework for operationalizing trustworthy artificial intelligence in healthcare: Requirements, tradeoffs and challenges for its clinical adoption",
-   "year": 2026,
-   "cited_by": 48,
-   "journal": "Information Fusion",
-   "issn": [
-    "1566-2535"
-   ],
-   "publisher": "Elsevier",
-   "publisher_raw": "Elsevier BV",
-   "authors": [
-    "Pedro A. Moreno-Sánchez",
-    "Javier Del Ser",
-    "Mark van Gils",
-    "Jussi Hernesniemi"
-   ],
-   "theme_ids": [
-    "principles",
-    "health",
-    "adoption",
-    "operationalising"
-   ],
-   "oa": false,
-   "openalex": null,
-   "in_doaj": false,
-   "publisher_crossref": "Elsevier BV",
-   "crossref_type": "journal-article",
-   "crossref_cited_by": 48,
-   "volume": "127",
-   "pages": "103812",
-   "peer_review": {
-    "basis": "Journal article in a publisher-hosted journal; DOI registered with Crossref; not retracted at check date.",
-    "received": null,
-    "accepted": null,
-    "revised": null,
-    "has_review_dates": false,
-    "crossref_review_asserted": false
-   },
-   "url": "https://doi.org/10.1016/j.inffus.2025.103812",
-   "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
   },
@@ -4211,7 +4194,7 @@
    "doi": "10.1186/s12912-025-04253-9",
    "title": "Applications, attitudes and ethical considerations of Generative Artificial Intelligence (Gen AI) in nursing education: a scoping review",
    "year": 2026,
-   "cited_by": 46,
+   "cited_by": 57,
    "journal": "BMC Nursing",
    "issn": [
     "1472-6955"
@@ -4235,7 +4218,7 @@
    "in_doaj": false,
    "publisher_crossref": "Springer Science and Business Media LLC",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 46,
+   "crossref_cited_by": 57,
    "volume": "25",
    "issue": "1",
    "peer_review": {
@@ -4248,37 +4231,41 @@
    },
    "url": "https://doi.org/10.1186/s12912-025-04253-9",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": true
   },
   {
-   "doi": "10.1016/j.ject.2025.07.001",
-   "title": "A comprehensive review of Artificial Intelligence regulation: Weighing ethical principles and innovation",
+   "doi": "10.1016/j.inffus.2025.103812",
+   "title": "A design framework for operationalizing trustworthy artificial intelligence in healthcare: Requirements, tradeoffs and challenges for its clinical adoption",
    "year": 2026,
-   "cited_by": 43,
-   "journal": "Journal of Economy and Technology",
+   "cited_by": 53,
+   "journal": "Information Fusion",
    "issn": [
-    "2949-9488"
+    "1566-2535"
    ],
    "publisher": "Elsevier",
    "publisher_raw": "Elsevier BV",
    "authors": [
-    "Daniel Oliveira Cajueiro",
-    "Victor Rafael Rezende Celestino"
+    "Pedro A. Moreno-Sánchez",
+    "Javier Del Ser",
+    "Mark van Gils",
+    "Jussi Hernesniemi"
    ],
    "theme_ids": [
     "principles",
-    "governance"
+    "health",
+    "adoption",
+    "operationalising"
    ],
    "oa": false,
    "openalex": null,
    "in_doaj": false,
    "publisher_crossref": "Elsevier BV",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 43,
-   "volume": "4",
-   "pages": "77-91",
+   "crossref_cited_by": 53,
+   "volume": "127",
+   "pages": "103812",
    "peer_review": {
     "basis": "Journal article in a publisher-hosted journal; DOI registered with Crossref; not retracted at check date.",
     "received": null,
@@ -4287,17 +4274,17 @@
     "has_review_dates": false,
     "crossref_review_asserted": false
    },
-   "url": "https://doi.org/10.1016/j.ject.2025.07.001",
+   "url": "https://doi.org/10.1016/j.inffus.2025.103812",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
-   "is_review": true
+   "is_review": false
   },
   {
    "doi": "10.1016/j.compind.2025.104409",
    "title": "Towards trustworthy artificial intelligence for decision-making: A lifecycle perspective on knowledge- and data-driven artificial intelligence systems",
    "year": 2026,
-   "cited_by": 42,
+   "cited_by": 49,
    "journal": "Computers in Industry",
    "issn": [
     "0166-3615"
@@ -4317,7 +4304,7 @@
    "in_doaj": false,
    "publisher_crossref": "Elsevier BV",
    "crossref_type": "journal-article",
-   "crossref_cited_by": 42,
+   "crossref_cited_by": 49,
    "volume": "174",
    "pages": "104409",
    "peer_review": {
@@ -4330,9 +4317,50 @@
    },
    "url": "https://doi.org/10.1016/j.compind.2025.104409",
    "verified": true,
-   "verified_at": "2026-12-02",
+   "verified_at": "2027-01-01",
    "jurisdictions": [],
    "is_review": false
+  },
+  {
+   "doi": "10.1016/j.ject.2025.07.001",
+   "title": "A comprehensive review of Artificial Intelligence regulation: Weighing ethical principles and innovation",
+   "year": 2026,
+   "cited_by": 46,
+   "journal": "Journal of Economy and Technology",
+   "issn": [
+    "2949-9488"
+   ],
+   "publisher": "Elsevier",
+   "publisher_raw": "Elsevier BV",
+   "authors": [
+    "Daniel Oliveira Cajueiro",
+    "Victor Rafael Rezende Celestino"
+   ],
+   "theme_ids": [
+    "principles",
+    "governance"
+   ],
+   "oa": false,
+   "openalex": null,
+   "in_doaj": false,
+   "publisher_crossref": "Elsevier BV",
+   "crossref_type": "journal-article",
+   "crossref_cited_by": 46,
+   "volume": "4",
+   "pages": "77-91",
+   "peer_review": {
+    "basis": "Journal article in a publisher-hosted journal; DOI registered with Crossref; not retracted at check date.",
+    "received": null,
+    "accepted": null,
+    "revised": null,
+    "has_review_dates": false,
+    "crossref_review_asserted": false
+   },
+   "url": "https://doi.org/10.1016/j.ject.2025.07.001",
+   "verified": true,
+   "verified_at": "2027-01-01",
+   "jurisdictions": [],
+   "is_review": true
   }
  ]
 }
