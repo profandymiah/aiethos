@@ -1,14 +1,23 @@
 {
-  "run_at": "2026-12-31T14:37:14.033Z",
+  "run_at": "2027-01-01T15:00:35.599Z",
   "changed": [
+    {
+      "id": "sg-model-framework",
+      "title": "Model AI Governance Framework",
+      "url": "https://www.pdpc.gov.sg/help-and-resources/2020/01/model-ai-governance-framework",
+      "jurisdiction": "SG",
+      "priority": "high",
+      "chars_before": 12800,
+      "chars_after": 12800
+    },
     {
       "id": "cn-cac",
       "title": "Cyberspace Administration of China (English site)",
       "url": "https://www.cac.gov.cn/",
       "jurisdiction": "CN",
       "priority": "medium",
-      "chars_before": 5253,
-      "chars_after": 5210
+      "chars_before": 5210,
+      "chars_after": 5209
     },
     {
       "id": "vn-gov",
@@ -16,8 +25,8 @@
       "url": "https://xaydungchinhsach.chinhphu.vn/",
       "jurisdiction": "VN",
       "priority": "low",
-      "chars_before": 28329,
-      "chars_after": 29042
+      "chars_before": 29042,
+      "chars_after": 27511
     },
     {
       "id": "br-pl2338",
@@ -34,8 +43,17 @@
       "url": "https://www.federalregister.gov/documents/2025/01/31/2025-02172/removing-barriers-to-american-leadership-in-artificial-intelligence",
       "jurisdiction": "US",
       "priority": "high",
-      "chars_before": 13884,
-      "chars_after": 1239
+      "chars_before": 1239,
+      "chars_after": 13739
+    },
+    {
+      "id": "us-ca-ccpa-adm",
+      "title": "California CPPA automated decision-making technology regulations",
+      "url": "https://cppa.ca.gov/regulations/",
+      "jurisdiction": "US",
+      "priority": "high",
+      "chars_before": 3175,
+      "chars_after": 3220
     },
     {
       "id": "kr-ai-basic-act",
@@ -43,8 +61,8 @@
       "url": "https://elaw.klri.re.kr/eng_service/main.do",
       "jurisdiction": "KR",
       "priority": "high",
-      "chars_before": 2142,
-      "chars_after": 2148
+      "chars_before": 2148,
+      "chars_after": 2207
     }
   ],
   "new": [],
@@ -86,10 +104,10 @@
       "error": "empty response"
     },
     {
-      "id": "us-ca-sb53",
-      "title": "California SB 53 (Transparency in Frontier AI Act)",
-      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53",
-      "error": "HTTP 403"
+      "id": "uk-dua-act",
+      "title": "Data (Use and Access) Act 2025",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/18/contents",
+      "error": "HTTP 503"
     },
     {
       "id": "au-industry-ai",
@@ -125,6 +143,12 @@
       "id": "us-ny-raise",
       "title": "New York RAISE Act (frontier AI safety)",
       "url": "https://www.nysenate.gov/legislation/bills/2025/S6953",
+      "error": "empty response"
+    },
+    {
+      "id": "cn-labelling",
+      "title": "Measures for Labeling AI-Generated Synthetic Content (translation)",
+      "url": "https://www.chinalawtranslate.com/en/ai-labeling/",
       "error": "empty response"
     },
     {

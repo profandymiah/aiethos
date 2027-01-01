@@ -77,7 +77,7 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-31T14:47:36.741Z"
+    "last_checked": "2027-01-01T15:11:18.801Z"
   },
   "uk-bills": {
     "ids": [
@@ -88,10 +88,18 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-31T14:47:36.741Z"
+    "last_checked": "2027-01-01T15:11:18.801Z"
   },
   "govuk-ai": {
     "ids": [
+      "https://www.gov.uk/government/publications/employment-rights-bill-factsheets",
+      "https://www.gov.uk/government/publications/wild-birds-licence-to-kill-or-take-to-prevent-serious-damage-gl42",
+      "https://www.gov.uk/government/publications/wild-birds-licence-to-kill-or-take-for-public-health-or-safety-gl41",
+      "https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-3-sponsor-duties-and-compliance",
+      "https://www.gov.uk/government/publications/skilled-worker-visa-caseworker-guidance",
+      "https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-2-sponsor-a-worker",
+      "https://www.gov.uk/government/publications/zimbabwe-country-policy-and-information-notes",
+      "https://www.gov.uk/government/publications/powers-and-operational-procedure-caseworker-guidance",
       "https://www.gov.uk/government/news/2026-wraps-with-the-lowest-small-boat-arrivals-in-6-years",
       "https://www.gov.uk/guidance/check-genuine-hmrc-contact-that-uses-more-than-one-communication-method",
       "https://www.gov.uk/employment-tribunal-decisions/a-hughes-v-pacifica-appliance-services-ltd-6022182-slash-2025",
@@ -248,7 +256,6 @@
       "https://www.gov.uk/government/statistics/pre-release-access-to-statistics-order-2008",
       "https://www.gov.uk/government/publications/cotcomcoc-annual-report-2025",
       "https://www.gov.uk/government/publications/withdrawn-maa-regulatory-notices-rn",
-      "https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-3-sponsor-duties-and-compliance",
       "https://www.gov.uk/government/publications/food-standards-agency-december-2026-board-meeting",
       "https://www.gov.uk/government/publications/uk-switzerland-fta-chapter-9-digital",
       "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
@@ -315,7 +322,6 @@
       "https://www.gov.uk/government/news/man-arrested-for-waste-dumping-at-notorious-kidlington-site",
       "https://www.gov.uk/government/publications/meeting-minutes-august-2026",
       "https://www.gov.uk/government/publications/dptac-main-committee-meeting-minutes",
-      "https://www.gov.uk/government/publications/employment-rights-bill-factsheets",
       "https://www.gov.uk/government/publications/updates-to-the-illegal-content-and-protection-of-children-codes-of-practice",
       "https://www.gov.uk/government/publications/pearson-investigation-into-supported-exempt-accommodation-in-birmingham-terms-of-reference",
       "https://www.gov.uk/government/news/landmark-study-into-uk-government-policy-during-the-troubles-launched-as-thousands-more-archival-records-made-available-online",
@@ -451,7 +457,6 @@
       "https://www.gov.uk/government/groups/taxpayer-data-standards-forum",
       "https://www.gov.uk/government/publications/dcms-sectors-soft-power-evidence-review-and-theory-of-change",
       "https://www.gov.uk/government/publications/uk-national-screening-committee-register-of-interests",
-      "https://www.gov.uk/government/publications/powers-and-operational-procedure-caseworker-guidance",
       "https://www.gov.uk/government/consultations/draft-national-policy-statement-for-data-centres",
       "https://www.gov.uk/government/publications/countryside-stewardship-higher-tier-csht",
       "https://www.gov.uk/government/publications/cyber-security-and-resilience-network-and-information-systems-bill-factsheets",
@@ -522,7 +527,7 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-31T14:47:36.741Z"
+    "last_checked": "2027-01-01T15:11:18.801Z"
   },
   "ec-ai-news": {
     "ids": [
@@ -555,13 +560,13 @@
     ],
     "page_hash": null,
     "initialised": true,
-    "last_checked": "2026-12-31T14:47:36.741Z"
+    "last_checked": "2027-01-01T15:11:18.801Z"
   },
   "oecd-ai-news": {
     "ids": [],
-    "page_hash": "3715bb5661e197c4b7035d39cc91e1e7986cec269b8eea1670999ee966ff1b2c",
+    "page_hash": "fa2fc30af3a562ebf9cbc3a78ed2f09dc58a2d549c50f474bb66bb519ed27314",
     "initialised": true,
-    "last_checked": "2026-12-31T14:47:36.741Z"
+    "last_checked": "2027-01-01T15:11:18.801Z"
   },
   "coe-ai-news": {
     "ids": [],
@@ -572,18 +577,18 @@
     "ids": [],
     "page_hash": "0ee6ad043e1548a3b66d371c459d0f060c3a8f136d39c9c66fa18ecc792b1be0",
     "initialised": true,
-    "last_checked": "2026-12-31T14:47:36.741Z"
+    "last_checked": "2027-01-01T15:11:18.801Z"
   },
   "nist-ai-news": {
     "ids": [],
-    "page_hash": "41b46e2258f8ed7c1fcdbd56de89bf6c1d8a0e008c53057f7d299b6094c25607",
+    "page_hash": "b387d4b03090e65855a2ee883cfd177699c280a4cfea353b382bbccffec9b8d9",
     "initialised": true,
-    "last_checked": "2026-12-31T14:47:36.741Z"
+    "last_checked": "2027-01-01T15:11:18.801Z"
   },
   "regulations-ai": {
     "ids": [],
-    "page_hash": "f7c89b1834dfc1c80e0ee1698dad63f9cad9e487ff60a2eaeb8762e83d90180b",
+    "page_hash": "25ceca2cb8ad7d52c695595ac847a9636282205a85067fd090112e7618696c62",
     "initialised": true,
-    "last_checked": "2026-12-31T14:47:36.741Z"
+    "last_checked": "2027-01-01T15:11:18.801Z"
   }
 }
